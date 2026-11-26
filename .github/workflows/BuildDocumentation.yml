@@ -3,6 +3,10 @@ name: Build Documentation
 on:
   workflow_dispatch:
 
+  push:
+    branches:
+      - feature/docusaurus-poc
+      
   pull_request:
     branches:
       - main

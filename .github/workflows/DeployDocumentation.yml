@@ -3,6 +3,10 @@ name: Deploy Documentation
 on:
   workflow_dispatch:
 
+  push:
+    branches:
+      - feature/docusaurus-poc
+
 permissions:
   contents: read
 
