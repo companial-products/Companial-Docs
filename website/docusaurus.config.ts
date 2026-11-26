@@ -1,0 +1,123 @@
+import {themes as prismThemes} from 'prism-react-renderer';
+import type {Config} from '@docusaurus/types';
+import type * as Preset from '@docusaurus/preset-classic';
+import path from 'node:path';
+import normalizeHeadings from './plugins/normalize-headings';
+
+const baseUrl = '/Companial-Docs/';
+
+const config: Config = {
+  title: 'Companial Docs',
+  tagline: 'Companial Product Documentation',
+  favicon: 'img/favicon.ico',
+
+  future: {
+    v4: true,
+  },
+
+  url: 'https://companial-products.github.io',
+  baseUrl,
+
+  organizationName: 'companial-products',
+  projectName: 'Companial-Docs',
+
+  onBrokenLinks: 'throw',
+
+  i18n: {
+    defaultLocale: 'en',
+    locales: ['en'],
+  },
+
+  markdown: {
+    format: 'detect',
+
+    preprocessor: ({filePath, fileContent}) => {
+      const repoRoot = path.resolve(__dirname, '..');
+
+      return fileContent.replace(
+        /(<img\b[^>]*?\bsrc\s*=\s*)(["'])([^"']+)\2/gi,
+        (match, prefix, quote, src) => {
+          if (/^(?:[a-z][a-z0-9+.-]*:|\/|#)/i.test(src)) {
+            return match;
+          }
+
+          const absolutePath = path.resolve(
+            path.dirname(filePath),
+            src
+          );
+
+          const relativePath = path
+            .relative(repoRoot, absolutePath)
+            .replace(/\\/g, '/');
+
+          const imageUrl = `${baseUrl}doc-images/${
+            relativePath.split('/').map(encodeURIComponent).join('/')
+          }`;
+
+          return `${prefix}${quote}${imageUrl}${quote}`;
+        }
+      );
+    },
+  },
+
+  presets: [
+    [
+      'classic',
+      {
+        docs: {
+          path: '..',
+          include: [
+            'Localization-for-Brazil/**/*.md',
+            'Localization-for-Ireland/**/*.md',
+            'Localization-for-Poland/**/*.md',
+          ],
+          sidebarPath: './sidebars.ts',
+
+          beforeDefaultRemarkPlugins: [
+            normalizeHeadings,
+          ],
+        },
+        blog: false,
+        theme: {
+          customCss: './src/css/custom.css',
+        },
+      } satisfies Preset.Options,
+    ],
+  ],
+
+  themeConfig: {
+    image: 'img/docusaurus-social-card.jpg',
+
+    colorMode: {
+      respectPrefersColorScheme: true,
+    },
+
+    navbar: {
+      title: 'Companial Docs',
+      logo: {
+        alt: 'Companial Logo',
+        src: 'img/logo.svg',
+      },
+      items: [
+        {
+          type: 'docSidebar',
+          sidebarId: 'tutorialSidebar',
+          position: 'left',
+          label: 'Documentation',
+        },
+      ],
+    },
+
+    footer: {
+      style: 'dark',
+      copyright: `Copyright © ${new Date().getFullYear()} Companial.`,
+    },
+
+    prism: {
+      theme: prismThemes.github,
+      darkTheme: prismThemes.dracula,
+    },
+  } satisfies Preset.ThemeConfig,
+};
+
+export default config;
