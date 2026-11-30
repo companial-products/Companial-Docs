@@ -16,6 +16,8 @@
 
 ## Localization for Poland (en, pl)
 
-- User Manual – [English (en)](Localization-for-Poland/User-Manual/en/Localization-for-Poland_User-Manual-Main.md) | [Polski (pl)](Localization-for-Poland/User-Manual/pl/Localization-for-Poland_User-Manual-Main.md)
-- KSeF User Manual – [English (en)](Localization-for-Poland/User-Manual/en/Localization-for-Poland_User-Manual-KSeF.md) | [Polski (pl)](Localization-for-Poland/User-Manual/pl/Localization-for-Poland_User-Manual-KSeF.md)
-
+- Feature List – [English (en)](Localization-for-Poland/Feature-List/en/Localization-for-Poland_Feature-List.md) | [Polski (pl)](Localization-for-Poland/Feature-List/pl/Localization-for-Poland_Feature-List.md)
+- Installation Manual – [English (en)](Localization-for-Poland/Installation-Manual/en/Localization-for-Poland_Installation-Manual.md) | [Polski (pl)](Localization-for-Poland/Installation-Manual/pl/Localization-for-Poland_Installation-Manual.md)
+- User Manual – [English (en)](Localization-for-Poland/User-Manual/en/Localization-for-Poland_User-Manual.md) | [Polski (pl)](Localization-for-Poland/User-Manual/pl/Localization-for-Poland_User-Manual.md)
+- Release Notes – [English (en)](Localization-for-Poland/Release-Notes/en/) | [Polski (pl)](Localization-for-Poland/Release-Notes/pl/)
+  - Latest: [Version 3.0.25.0 – English](Localization-for-Poland/Release-Notes/en/Localization-for-Poland_Release-Notes_v3.0.25.0.md) | [Polski](Localization-for-Poland/Release-Notes/pl/Localization-for-Poland_Release-Notes_v3.0.25.0.md)
