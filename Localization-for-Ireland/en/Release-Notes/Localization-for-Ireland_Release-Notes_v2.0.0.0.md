@@ -1,3 +1,7 @@
+# Version 2.0.0.0 – September 16<sup>th</sup>, 2026
+
+This release introduces significant new capabilities that help Irish businesses improve company data accuracy and manage important VAT requirements directly in Business Central. Users can retrieve company information from the Companies Registration Office CORE service, configure accounting for VAT on moneys received, and manage Section 56 authorizations and zero-rated sales. Supporting documentation and setup materials have also been updated to support the new functionalities.
+
 Localization for Ireland
 
 <figure>
@@ -9,29 +13,11 @@ companial.com
 
 ## Contents
 
-- [Currently in R&D](#currently-in-rd)
 - [Version 2.0.0.0 – September 16th, 2026](#version-2000--september-16th-2026)
   - [Documentation](#documentation)
   - [Prerequisites](#prerequisites)
   - [Changes](#changes)
-
-# Currently in R&D
-
-The Companial Partner community plays a key role in shaping the future development of Localization for Ireland. Product investments and priorities are influenced by Partner feedback, market requirements, customer needs, and evolving regulatory requirements. The following areas are currently under active research and development and represent our present focus. Scope and priorities may evolve as new feedback and requirements emerge.
-
-- Enhanced Reporting Requirements support
-
-- Integration for Eircode look-up
-
-- Relevant Contracts Tax support
-
-- Professional Services Withholding tax support
-
-If you or your Customers have feedback or feature suggestions on the Irish Localisation, please do not hesitate to reach out via <localizationIE@companial.com>.
-
-# Version 2.0.0.0 – September 16<sup>th</sup>, 2026
-
-This release introduces significant new capabilities that help Irish businesses improve company data accuracy and manage important VAT requirements directly in Business Central. Users can retrieve company information from the Companies Registration Office CORE service, configure accounting for VAT on moneys received, and manage Section 56 authorizations and zero-rated sales. Supporting documentation and setup materials have also been updated to support the new functionalities.
+- [Currently in R&D](#currently-in-rd)
 
 ## Documentation
 
@@ -70,3 +56,17 @@ Customer Cards include a Section 56 Authorization section with Certificate No., 
 Sales Orders and Sales Invoices display the customer’s Section 56 authorization details. These details are copied when the Sell-to Customer No. is entered and remain available on posted sales invoices.
 
 VAT Setup includes the VAT56B Default Product Posting Group and Update VAT56B Posting Group on Release settings. The configured VAT product posting group must have VAT Posting Setup records with VAT % set to zero. When a sales document for a customer with a valid Section 56 authorization is released, the sales lines are updated automatically or after confirmation, according to the VAT Setup setting.
+
+# Currently in R&D
+
+The Companial Partner community plays a key role in shaping the future development of Localization for Ireland. Product investments and priorities are influenced by Partner feedback, market requirements, customer needs, and evolving regulatory requirements. The following areas are currently under active research and development and represent our present focus. Scope and priorities may evolve as new feedback and requirements emerge.
+
+- Enhanced Reporting Requirements support
+
+- Integration for Eircode look-up
+
+- Relevant Contracts Tax support
+
+- Professional Services Withholding tax support
+
+If you or your Customers have feedback or feature suggestions on the Irish Localisation, please do not hesitate to reach out via <localizationIE@companial.com>.

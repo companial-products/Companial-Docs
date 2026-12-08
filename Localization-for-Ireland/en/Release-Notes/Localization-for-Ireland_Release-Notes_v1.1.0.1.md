@@ -1,3 +1,7 @@
+# Release version 1.1.0.1 – July 20<sup>th</sup>, 2026
+
+This release introduces usability and configuration improvements across Localization for Ireland based on Pilot Partner feedback. Key updates include enhancements to VAT3 reporting, improved discoverability of localisation guidance through Copilot and contextual help, and updated product documentation.
+
 Localization for Ireland
 
 <figure>
@@ -13,10 +17,6 @@ companial.com
    - [Documentation](#documentation)
    - [Prerequisites](#prerequisites)
    - [Changes](#changes)
-
-# Release version 1.1.0.1 – July 20<sup>th</sup>, 2026
-
-This release introduces usability and configuration improvements across Localization for Ireland based on Pilot Partner feedback. Key updates include enhancements to VAT3 reporting, improved discoverability of localisation guidance through Copilot and contextual help, and updated product documentation.
 
 ## Documentation
 
