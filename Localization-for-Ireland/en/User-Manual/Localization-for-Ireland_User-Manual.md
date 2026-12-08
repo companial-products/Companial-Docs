@@ -4,7 +4,7 @@
 
 - [Document history](#document-history)
 - [Introduction](#introduction)
-- [License Activation & User Assignment](#license-activation-user-assignment)
+- [License Activation & User Assignment](#license-activation--user-assignment)
 - [Permission Sets](#permission-sets)
   - [Initial Setup](#initial-setup)
     - [VAT Report Setup](#vat-report-setup)
