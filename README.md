@@ -4,6 +4,8 @@
 
 ### Português – Brasil
 
+- [Feature List](Localization-for-Brazil/pt-br/Feature-List/Localization-for-Brazil_Feature-List.md)
+- [Installation Manual](Localization-for-Brazil/pt-br/Installation-Manual/Localization-for-Brazil_Installation-Manual.md)
 - User Manual (Português – Brasil) – [Contents (main page)](Localization-for-Brazil/pt-br/User-Manual/Localization-for-Brazil_User-Manual_Contents.md)
 - Release Notes (Português – Brasil) – [All release notes](Localization-for-Brazil/pt-br/Release-Notes/) | [Latest: November 2026](Localization-for-Brazil/pt-br/Release-Notes/Localization-for-Brazil_Release-Notes_2026-11.md)
 
