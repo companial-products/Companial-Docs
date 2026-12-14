@@ -20,7 +20,7 @@ function HomepageHeader() {
         <div className={styles.buttons}>
           <Link
             className="button button--secondary button--lg"
-            to="/docs/Localization-for-Ireland/Feature-List/en/Localization-for-Ireland_Feature-List">
+            to="/docs/Localization-for-Ireland/en/Feature-List/Localization-for-Ireland_Feature-List">
             Docusaurus Tutorial - 5min ⏱️
           </Link>
         </div>

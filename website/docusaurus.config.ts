@@ -1,8 +1,9 @@
-import {themes as prismThemes} from 'prism-react-renderer';
-import type {Config} from '@docusaurus/types';
+import { themes as prismThemes } from 'prism-react-renderer';
+import type { Config } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import path from 'node:path';
 import normalizeHeadings from './plugins/normalize-headings';
+import { products } from './products';
 
 const baseUrl = '/Companial-Docs/';
 
@@ -31,7 +32,7 @@ const config: Config = {
   markdown: {
     format: 'detect',
 
-    preprocessor: ({filePath, fileContent}) => {
+    preprocessor: ({ filePath, fileContent }) => {
       const repoRoot = path.resolve(__dirname, '..');
 
       return fileContent.replace(
@@ -50,9 +51,8 @@ const config: Config = {
             .relative(repoRoot, absolutePath)
             .replace(/\\/g, '/');
 
-          const imageUrl = `${baseUrl}doc-images/${
-            relativePath.split('/').map(encodeURIComponent).join('/')
-          }`;
+          const imageUrl = `${baseUrl}doc-images/${relativePath.split('/').map(encodeURIComponent).join('/')
+            }`;
 
           return `${prefix}${quote}${imageUrl}${quote}`;
         }
@@ -66,11 +66,9 @@ const config: Config = {
       {
         docs: {
           path: '..',
-          include: [
-            'Localization-for-Brazil/**/*.md',
-            'Localization-for-Ireland/**/*.md',
-            'Localization-for-Poland/**/*.md',
-          ],
+          include: products.map(
+            product => `${product.folder}/**/*.md`
+          ),
           sidebarPath: './sidebars.ts',
 
           beforeDefaultRemarkPlugins: [
@@ -98,14 +96,16 @@ const config: Config = {
         alt: 'Companial Logo',
         src: 'img/logo.svg',
       },
-      items: [
-        {
-          type: 'docSidebar',
-          sidebarId: 'tutorialSidebar',
-          position: 'left',
-          label: 'Documentation',
-        },
-      ],
+      items: products.map(product => ({
+        type: 'dropdown' as const,
+        label: product.label,
+        position: 'left' as const,
+        items: product.languages.map(language => ({
+          type: 'docSidebar' as const,
+          sidebarId: `${product.id}-${language.code}`,
+          label: language.label,
+        })),
+      })),
     },
 
     footer: {
