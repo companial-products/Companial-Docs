@@ -5,7 +5,7 @@ on:
 
   push:
     branches:
-      - feature/docusaurus-poc
+      - main
       
   pull_request:
     branches:

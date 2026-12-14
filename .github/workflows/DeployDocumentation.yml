@@ -5,7 +5,7 @@ on:
 
   push:
     branches:
-      - feature/docusaurus-poc
+      - main
 
 permissions:
   contents: read
