@@ -87,30 +87,44 @@ const config: Config = {
     image: 'img/docusaurus-social-card.jpg',
 
     colorMode: {
-      respectPrefersColorScheme: true,
+      defaultMode: 'dark',
+      disableSwitch: true,
+      respectPrefersColorScheme: false,
     },
-
     navbar: {
       title: 'Companial Docs',
       logo: {
         alt: 'Companial Logo',
-        src: 'img/logo.svg',
+        src: 'img/Companial-Logo-Sec-Light-Digital.png',
       },
-      items: products.map(product => ({
-        type: 'dropdown' as const,
-        label: product.label,
-        position: 'left' as const,
-        items: product.languages.map(language => ({
-          type: 'docSidebar' as const,
-          sidebarId: `${product.id}-${language.code}`,
-          label: language.label,
+      items: [
+        ...products.map(product => ({
+          type: 'dropdown' as const,
+          label: product.label,
+          position: 'left' as const,
+          activeBaseRegex: `/docs/${product.folder}(/|$)`,
+          items: product.languages.map(language => ({
+            type: 'doc' as const,
+            docId: `${product.folder}/${language.code}/Feature-List/${product.folder}_Feature-List`,
+            label: language.label,
+          })),
         })),
-      })),
+        {
+          href: 'https://companial.com',
+          label: 'Companial.com',
+          position: 'right',
+        },
+      ],
     },
 
     footer: {
       style: 'dark',
-      copyright: `Copyright © ${new Date().getFullYear()} Companial.`,
+      links: [
+        {
+          label: 'Companial.com',
+          href: 'https://companial.com',
+        },
+      ],
     },
 
     prism: {
