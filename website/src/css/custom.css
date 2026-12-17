@@ -1,34 +1,124 @@
-/**
- * Any CSS included here will be global. The classic template
- * bundles Infima by default. Infima is a CSS framework designed to
- * work well for content-centric websites.
- */
+@font-face {
+  font-family: 'LT Superior';
+  src: url('../../static/fonts/LTSuperior-Light.otf') format('opentype');
+  font-weight: 300;
+  font-display: swap;
+}
 
-/* You can override the default Infima variables here. */
+@font-face {
+  font-family: 'LT Superior';
+  src: url('../../static/fonts/LTSuperior-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'LT Superior';
+  src: url('../../static/fonts/LTSuperior-SemiBold.otf') format('opentype');
+  font-weight: 600;
+  font-display: swap;
+}
+
 :root {
-  --ifm-color-primary: #2e8555;
-  --ifm-color-primary-dark: #29784c;
-  --ifm-color-primary-darker: #277148;
-  --ifm-color-primary-darkest: #205d3b;
-  --ifm-color-primary-light: #33925d;
-  --ifm-color-primary-lighter: #359962;
-  --ifm-color-primary-lightest: #3cad6e;
+  /* Companial brand colours */
+  --companial-purple: #1d0428;
+  --companial-orange: #fd9317;
+  --companial-lilac: #eacefa;
+
+  /* Typography */
+  --ifm-font-family-base: 'LT Superior', Arial, sans-serif;
+  --ifm-heading-font-family: var(--ifm-font-family-base);
+  --ifm-font-weight-base: 400;
+  --ifm-line-height-base: 1.6;
+  --ifm-heading-line-height: 1.2;
+  --ifm-heading-font-weight: 600;
   --ifm-code-font-size: 95%;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
 }
 
-/* For readability concerns, you should choose a lighter palette in dark mode. */
+/* Dark mode */
 [data-theme='dark'] {
-  --ifm-color-primary: #25c2a0;
-  --ifm-color-primary-dark: #21af90;
-  --ifm-color-primary-darker: #1fa588;
-  --ifm-color-primary-darkest: #1a8870;
-  --ifm-color-primary-light: #29d5b0;
-  --ifm-color-primary-lighter: #32d8b4;
-  --ifm-color-primary-lightest: #4fddbf;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+  --ifm-color-primary: var(--companial-orange);
+  --ifm-color-primary-dark: #e48515;
+  --ifm-color-primary-darker: #d77d14;
+  --ifm-color-primary-darkest: #b16710;
+  --ifm-color-primary-light: #fda234;
+  --ifm-color-primary-lighter: #fdaa47;
+  --ifm-color-primary-lightest: #fdbe78;
+
+  --ifm-background-color: var(--companial-purple);
+  --ifm-background-surface-color: var(--companial-purple);
+  --ifm-font-color-base: var(--companial-lilac);
+  --ifm-heading-color: var(--companial-lilac);
+
+  --ifm-navbar-background-color: var(--companial-purple);
+  --ifm-navbar-link-color: var(--companial-lilac);
+  --ifm-navbar-link-hover-color: var(--companial-orange);
+
+  --ifm-menu-color: var(--companial-lilac);
+  --ifm-menu-color-active: var(--companial-orange);
+  --ifm-dropdown-background-color: var(--companial-purple);
+
+  --ifm-toc-border-color: rgba(234, 206, 250, 0.2);
+  --docusaurus-highlighted-code-line-bg: rgba(234, 206, 250, 0.1);
 }
 
+/* Typography */
+body {
+  letter-spacing: -0.02em;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  letter-spacing: -0.04em;
+}
+
+h1 {
+  font-weight: 300;
+}
+
+/* Footer */
+.footer--dark {
+  --ifm-footer-background-color: var(--companial-purple);
+  --ifm-footer-color: var(--companial-lilac);
+  --ifm-footer-link-color: var(--companial-lilac);
+  --ifm-footer-link-hover-color: var(--companial-orange);
+}
+
+/* Landing page hero */
+.hero--primary {
+  --ifm-hero-background-color: var(--companial-purple);
+  --ifm-hero-text-color: var(--companial-lilac);
+}
+
+/* Highlight active product */
 .navbar__item.dropdown:has(.dropdown__link--active) > .navbar__link {
   color: var(--ifm-navbar-link-hover-color);
+}
+
+/* Navbar branding and logo clear space */
+.navbar {
+  --ifm-navbar-height: 4rem;
+  --ifm-navbar-padding-horizontal: 1.25rem;
+
+  border-bottom: 1px solid rgba(234, 206, 250, 0.12);
+}
+
+.navbar__logo {
+  height: 2rem;
+  margin-right: 0.75rem;
+}
+
+.navbar__logo img {
+  height: 100%;
+  width: auto;
+  object-fit: contain;
+}
+
+.navbar__title {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+/* Footer separation */
+.footer {
+  border-top: 1px solid rgba(234, 206, 250, 0.12);
 }

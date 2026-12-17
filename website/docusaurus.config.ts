@@ -10,7 +10,7 @@ const baseUrl = '/Companial-Docs/';
 const config: Config = {
   title: 'Companial Docs',
   tagline: 'Companial Product Documentation',
-  favicon: 'img/favicon.ico',
+  favicon: 'img/Companial-Icon-Color-Digital.svg',
 
   future: {
     v4: true,
@@ -92,10 +92,10 @@ const config: Config = {
       respectPrefersColorScheme: false,
     },
     navbar: {
-      title: 'Companial Docs',
+      title: 'Docs',
       logo: {
         alt: 'Companial Logo',
-        src: 'img/Companial-Logo-Sec-Light-Digital.png',
+        src: 'img/Companial-Logo-Pri-Light-Digital.svg',
       },
       items: [
         ...products.map(product => ({
