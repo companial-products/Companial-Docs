@@ -25,11 +25,11 @@
 - [Feature List](Localization-for-Poland/en/Feature-List/Localization-for-Poland_Feature-List.md)
 - [Installation Manual](Localization-for-Poland/en/Installation-Manual/Localization-for-Poland_Installation-Manual.md)
 - [User Manual](Localization-for-Poland/en/User-Manual/Localization-for-Poland_User-Manual.md)
-- Release Notes (English) – [All release notes](Localization-for-Poland/en/Release-Notes/) | [Latest: Version 3.0.25.0](Localization-for-Poland/en/Release-Notes/Localization-for-Poland_Release-Notes_v3.0.25.0.md)
+- Release Notes (English) – [All release notes](Localization-for-Poland/en/Release-Notes/) | [Latest: Version 3.0.26.0](Localization-for-Poland/en/Release-Notes/Localization-for-Poland_Release-Notes_v3.0.26.0.md)
 
 ### Polski
 
 - [Feature List](Localization-for-Poland/pl/Feature-List/Localization-for-Poland_Feature-List.md)
 - [Installation Manual](Localization-for-Poland/pl/Installation-Manual/Localization-for-Poland_Installation-Manual.md)
 - [User Manual](Localization-for-Poland/pl/User-Manual/Localization-for-Poland_User-Manual.md)
-- Release Notes (Polski) – [All release notes](Localization-for-Poland/pl/Release-Notes/) | [Latest: Version 3.0.25.0](Localization-for-Poland/pl/Release-Notes/Localization-for-Poland_Release-Notes_v3.0.25.0.md)
+- Release Notes (Polski) – [All release notes](Localization-for-Poland/pl/Release-Notes/) | [Latest: Version 3.0.26.0](Localization-for-Poland/pl/Release-Notes/Localization-for-Poland_Release-Notes_v3.0.26.0.md)
