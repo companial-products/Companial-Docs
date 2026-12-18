@@ -3,7 +3,7 @@ import type { Config } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import path from 'node:path';
 import normalizeHeadings from './plugins/normalize-headings';
-import { products } from './products';
+import { products, getFeatureListDocId } from './products';
 
 const baseUrl = '/Companial-Docs/';
 
@@ -105,7 +105,7 @@ const config: Config = {
           activeBaseRegex: `/docs/${product.folder}(/|$)`,
           items: product.languages.map(language => ({
             type: 'doc' as const,
-            docId: `${product.folder}/${language.code}/Feature-List/${product.folder}_Feature-List`,
+            docId: getFeatureListDocId(product, language.code),
             label: language.label,
           })),
         })),
