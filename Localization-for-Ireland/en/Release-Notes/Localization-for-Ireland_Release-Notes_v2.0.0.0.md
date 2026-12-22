@@ -1,4 +1,4 @@
-# Version 2.0.0.0 – September 16<sup>th</sup>, 2026
+# Version 2.0.0.0 – September 16th, 2026
 
 This release introduces significant new capabilities that help Irish businesses improve company data accuracy and manage important VAT requirements directly in Business Central. Users can retrieve company information from the Companies Registration Office CORE service, configure accounting for VAT on moneys received, and manage Section 56 authorizations and zero-rated sales. Supporting documentation and setup materials have also been updated to support the new functionalities.
 
