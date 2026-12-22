@@ -5,7 +5,7 @@ This release introduces usability and configuration improvements across Localiza
 Localization for Ireland
 
 <figure>
-<img src="images/Localization-for-Ireland_Release-Notes_v1.1.0.1/image1.png" style="width:2.25in;height:0.57686in" alt="A blue and black logo Description automatically generated" />
+<img src="images/Localization-for-Ireland_Release-Notes/CompanialLogo.png" style="width:2.25in;height:0.57686in" alt="A blue and black logo Description automatically generated" />
 <figcaption><p>Microsoft Dynamics 365 Business Central</p></figcaption>
 </figure>
 
