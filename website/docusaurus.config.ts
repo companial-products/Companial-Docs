@@ -124,6 +124,18 @@ const config: Config = {
           label: 'Companial.com',
           href: 'https://companial.com',
         },
+        {
+          label: 'Privacy Policy',
+          href: 'https://companial.com/privacy-policy',
+        },
+        {
+          label: 'EULA',
+          href: 'https://companial.com/eula',
+        },
+        {
+          label: 'Terms of Service',
+          href: 'https://companial.com/terms-of-service',
+        },
       ],
     },
 
