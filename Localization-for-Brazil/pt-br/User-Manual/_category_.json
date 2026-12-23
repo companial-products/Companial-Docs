@@ -1,5 +1,9 @@
 {
   "label": "Manual do usuário",
   "collapsible": true,
-  "collapsed": true
+  "collapsed": true,
+  "link": {
+    "type": "doc",
+    "id": "Localization-for-Brazil/pt-br/User-Manual/Localization-for-Brazil_User-Manual_Contents"
+  }
 }
