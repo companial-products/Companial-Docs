@@ -71,6 +71,41 @@ const config: Config = {
           ),
           sidebarPath: './sidebars.ts',
 
+          async sidebarItemsGenerator({ defaultSidebarItemsGenerator, ...args }) {
+            const sidebarItems = await defaultSidebarItemsGenerator(args);
+
+            return sidebarItems.map(item => {
+              if (item.type !== 'category') {
+                return item;
+              }
+
+              const isReleaseNotesCategory =
+                item.items.length > 0 &&
+                item.items.every(child =>
+                  child.type === 'doc' &&
+                  child.id.toLowerCase().includes('/release-notes/')
+                );
+
+              if (!isReleaseNotesCategory) {
+                return item;
+              }
+
+              return {
+                ...item,
+                items: [...item.items].sort((a, b) => {
+                  if (a.type !== 'doc' || b.type !== 'doc') {
+                    return 0;
+                  }
+
+                  return b.id.localeCompare(a.id, 'en', {
+                    numeric: true,
+                    sensitivity: 'base',
+                  });
+                }),
+              };
+            });
+          },
+
           beforeDefaultRemarkPlugins: [
             normalizeHeadings,
           ],
