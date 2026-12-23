@@ -1,11 +1,11 @@
-# Release version 1.1.0.1 – July 20<sup>th</sup>, 2026
+# Release version 1.1.0.1 – July 20th, 2026
 
 This release introduces usability and configuration improvements across Localization for Ireland based on Pilot Partner feedback. Key updates include enhancements to VAT3 reporting, improved discoverability of localisation guidance through Copilot and contextual help, and updated product documentation.
 
 Localization for Ireland
 
 <figure>
-<img src="images/Localization-for-Ireland_Release-Notes_v1.1.0.1/image1.png" style="width:2.25in;height:0.57686in" alt="A blue and black logo Description automatically generated" />
+<img src="images/Localization-for-Ireland_Release-Notes/CompanialLogo.png" style="width:2.25in;height:0.57686in" alt="A blue and black logo Description automatically generated" />
 <figcaption><p>Microsoft Dynamics 365 Business Central</p></figcaption>
 </figure>
 

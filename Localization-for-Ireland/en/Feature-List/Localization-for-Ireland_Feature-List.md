@@ -1,4 +1,4 @@
-# **Feature list**
+# Feature list
 
 Localization for Ireland
 
