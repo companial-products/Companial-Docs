@@ -4,7 +4,7 @@
 
 Este documento descreve o processo completo de configuração e utilização da apuração de IRPJ e CSLL na Localização Brasil, para o cenário de **Lucro Presumido com Regime de Caixa**.
 
-<img src="images/IRPJ-CSLL-Regime-Caixa/IRPJ-CSLL-Regimes.png" alt="Regimes Tributários" style="zoom: 50%;" />
+![Regimes Tributários](./images/IRPJ-CSLL-Regime-Caixa/IRPJ-CSLL-Regimes.png)
 
 ## 1. Pré-requisito: Criar a DRE (Esquema de Contas)
 

@@ -1,8 +1,11 @@
 # Polska Lokalizacja – Informacje o wydaniu 3.0.24.0
 
 <figure>
-<img src="images/Localization-for-Poland_Release-Notes/CompanialLogo.png" />
+
+![](./images/Localization-for-Poland_Release-Notes/CompanialLogo.png)
+
 <figcaption><p>Microsoft Dynamics 365 Business Central</p></figcaption>
+
 </figure>
 
 ## Contents

@@ -5,8 +5,11 @@ This release introduces significant new capabilities that help Irish businesses 
 Localization for Ireland
 
 <figure>
-<img src="images/Localization-for-Ireland_Release-Notes/CompanialLogo.png" style="width:2.25in;height:0.57686in" alt="A blue and black logo Description automatically generated" />
+
+![A blue and black logo Description automatically generated](./images/Localization-for-Ireland_Release-Notes/CompanialLogo.png)
+
 <figcaption><p>Microsoft Dynamics 365 Business Central</p></figcaption>
+
 </figure>
 
 companial.com
