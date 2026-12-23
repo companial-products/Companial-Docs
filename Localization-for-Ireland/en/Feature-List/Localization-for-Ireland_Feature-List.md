@@ -3,8 +3,11 @@
 Localization for Ireland
 
 <figure>
-<img src="images/Localization-for-Ireland_Feature-List/image1.png" style="width:2.25in;height:0.57686in" alt="A blue and black logo Description automatically generated" />
+
+![A blue and black logo Description automatically generated](./images/Localization-for-Ireland_Feature-List/image1.png)
+
 <figcaption><p>Microsoft Dynamics 365 Business Central</p></figcaption>
+
 </figure>
 
 companial.com

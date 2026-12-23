@@ -6,7 +6,7 @@ A apuração avançada de IRPJ (Imposto de Renda Pessoa Jurídica) e CSLL (Contr
 
 **Importante:** o Regime de Competência pode ser utilizado tanto para empresas de **Lucro Real** quanto de **Lucro Presumido**. O que muda entre os dois regimes de tributação é a forma de cálculo da base tributável. No Lucro Real, parte-se do resultado contábil (lucro ou prejuízo). No Lucro Presumido, aplica-se um percentual de presunção sobre a receita bruta.
 
-<img src="images/IRPJ-CSLL-Regime-Competencia/IRPJ-CSLL-Regimes.png" alt="Regimes Tributários" style="zoom: 50%;" />
+![Regimes Tributários](./images/IRPJ-CSLL-Regime-Competencia/IRPJ-CSLL-Regimes.png)
 
 ## Parte 1 — Pré-requisitos
 

@@ -1,8 +1,11 @@
 # Polska Lokalizacja – Lista funkcjonalności
 
 <figure>
-<img src="images/Localization-for-Poland_Feature-List/CompanialLogo.png" />
+
+![](./images/Localization-for-Poland_Feature-List/CompanialLogo.png)
+
 <figcaption><p>Microsoft Dynamics 365 Business Central</p></figcaption>
+
 </figure>
 
 ## Uprawnienia

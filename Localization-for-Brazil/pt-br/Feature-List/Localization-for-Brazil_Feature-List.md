@@ -6,7 +6,9 @@ desenvolvida pela Arquiconsult
 Microsoft Dynamics 365 Business Central
 
 <figure>
-<img src="images/Localization-for-Brazil_Feature-List/image1.png" alt="A blue and black logo Description automatically generated" />
+
+![A blue and black logo Description automatically generated](./images/Localization-for-Brazil_Feature-List/image1.png)
+
 </figure>
 
 companial.com
