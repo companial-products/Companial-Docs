@@ -1,8 +1,11 @@
 # Localization for Poland User Manual
 
 <figure>
-<img src="images/Localization-for-Poland_User-Manual/CompanialLogo.png" style="width:2.25in;height:0.57686in" />
+
+![](./images/Localization-for-Poland_User-Manual/CompanialLogo.png)
+
 <figcaption><p>Microsoft Dynamics 365 Business Central</p></figcaption>
+
 </figure>
 
 companial.com
@@ -175,7 +178,7 @@ The document *Localization for Poland for Microsoft Dynamics 365 Business Centra
 
 System contains permission sets which allow use modifications created for Polish functionality. Each set is responsible for a certain range of functionalities.
 
-<img src="images/Localization-for-Poland_User-Manual/image2.png" alt="Obraz zawierający tekst, Czcionka, numer, linia Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, Czcionka, numer, linia Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image2.png)
 
 - **EXW ALL** – contains all permissions needed for Polish functionality (like permission SUPER)
 
@@ -213,7 +216,7 @@ To enable features, users must have one of the following permission sets:
 
 Navigate to Localization for Poland Feature Management page to view and manage features.
 
-<img src="images/Localization-for-Poland_User-Manual/image3.png"/>
+![](./images/Localization-for-Poland_User-Manual/image3.png)
 
 Fields Displayed:
 
@@ -284,7 +287,7 @@ Additional functionality in Microsoft Dynamics 365 Business Central is the abili
 
 > **Important:** If this box is checked and there are already detailed entries of exchange rate differences, it is not possible to uncheck this box at a later time.
 
-<img src="images/Localization-for-Poland_User-Manual/image4.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, linia Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, numer, linia Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image4.png)
 
 #### Calculation, posting and reporting of exchange rate differences
 
@@ -294,7 +297,7 @@ For calculating, posting and generating an exchange rate differences report, the
 
 - ***Exchange differences report –*** calculating exchange rate differences, creating report and posting calculated entries. The differences are calculated based on the FIFO valuation method. The system takes into account the rate at which the funds entering the bank account were credited (input rate) and the rate at which the outgoing transfer of funds was credited (output rate).
 
-<img src="images/Localization-for-Poland_User-Manual/image5.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image5.png)
 
 Before running the report, which is automatically filtered to the selected bank account, optionally indicate the date range for which the report is to be generated.
 
@@ -308,15 +311,15 @@ Before running the report, which is automatically filtered to the selected bank 
 
 **If a user runs the report again without specifying a start date**, the report will display **only transactions from a single day** - **the end date**.
 
-<img src="images/Localization-for-Poland_User-Manual/image6.png" />
+![](./images/Localization-for-Poland_User-Manual/image6.png)
 
 Prior to posting the document, the correctness of the generated entries can be verified using the **Preview Posting** function.
 
-<img src="images/Localization-for-Poland_User-Manual/image7.png" />
+![](./images/Localization-for-Poland_User-Manual/image7.png)
 
 Only after posting the exchange rate differences, do they appear in the report and in the ***Exchange Rate Entries*** table:
 
-<img src="images/Localization-for-Poland_User-Manual/image8.png" />
+![](./images/Localization-for-Poland_User-Manual/image8.png)
 
 The exchange rate difference report can be generated in the system, can be printed, or exported to a file.
 
@@ -352,7 +355,7 @@ This functionality enables calculation of exchange rate differences, created on 
 
 - ***Preview Posting*** - this box is checked when the user wants to test how the system will calculate exchange rate differences in a preview mode; when switched on, a simulation of the difference calculation report is generated, but no postings to accounts are created.
 
-<img src="images/Localization-for-Poland_User-Manual/image9.png" />
+![](./images/Localization-for-Poland_User-Manual/image9.png)
 
 The report is run by selecting OK.
 
@@ -366,7 +369,7 @@ In addition to postings in the chart of accounts, the system also creates entrie
 
 **→ Exchange rate adjustment registers**
 
-<img src="images/Localization-for-Poland_User-Manual/image10.png" alt="Obraz zawierający tekst, Czcionka, linia, zrzut ekranu Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, Czcionka, linia, zrzut ekranu Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image10.png)
 
 #### Balance sheet G/L
 
@@ -376,15 +379,15 @@ All three reports work on similar principles - they provide a summary of turnove
 
 **→ G/L Acc. Net Change & Balance**
 
-<img src="images/Localization-for-Poland_User-Manual/image11.png" alt="Obraz zawierający tekst, zrzut ekranu, oprogramowanie, numer Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, oprogramowanie, numer Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image11.png)
 
 **→ G/L turnover and balance**
 
-<img src="images/Localization-for-Poland_User-Manual/image12.png" alt="A screenshot of a spreadsheet Description automatically generated" />
+![A screenshot of a spreadsheet Description automatically generated](./images/Localization-for-Poland_User-Manual/image12.png)
 
 In addition, it is possible to list the turnover and balances in a layout based on the chart of accounts. Start and end dates must be filled in. This functionality also allows you to upload the data to Excel. The list and totals can be filtered by various criteria. Since the window shows accounts in a statement of turnover and balances layout, the columns do not have summaries.
 
-<img src="images/Localization-for-Poland_User-Manual/image13.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, oprogramowanie Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, numer, oprogramowanie Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image13.png)
 
 #### Balance Sheet/Profit and Loss Account
 
@@ -392,7 +395,7 @@ The primary tool for financial reporting is the functionality of the Balance She
 
 In order to configure the financial reports, you need to correctly specify the account type. This is possible by navigating to the ***Chart*** ***of Accounts*** and then to the record of the corresponding account. Here you should choose whether the account is to be included in the ***Balance Sheet*** or in the ***Income Statement***.
 
-<img src="images/Localization-for-Poland_User-Manual/image14.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, linia Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, numer, linia Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image14.png)
 
 **→ Financial Reports**
 
@@ -400,11 +403,11 @@ The added modifications allow you to configure the balance sheet based on credit
 
 To set up the balance sheet correctly, go to ***Financial Reports*** and select ***Balance Sheet***.
 
-<img src="images/Localization-for-Poland_User-Manual/image15.png" alt="Obraz zawierający tekst, numer, linia, zrzut ekranu Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, numer, linia, zrzut ekranu Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image15.png)
 
 **→ Definitions → Row definition**
 
-<img src="images/Localization-for-Poland_User-Manual/image16.png" alt="Obraz zawierający tekst, linia, numer, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, linia, numer, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image16.png)
 
 Information will then be displayed on how the values in each line are calculated. You should select:
 
@@ -424,25 +427,25 @@ Information will then be displayed on how the values in each line are calculated
 
   - **Vendor Credit** - determines the balance of transactions with vendors, displays the amount of credit
 
-<img src="images/Localization-for-Poland_User-Manual/image17.png" alt="Obraz zawierający tekst, linia, numer, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, linia, numer, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image17.png)
 
 You can also modify the definition of columns.
 
-<img src="images/Localization-for-Poland_User-Manual/image18.png" alt="Obraz zawierający tekst, linia, numer, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, linia, numer, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image18.png)
 
 You can configure what you want the column to be called - Column ***Header, Column Type, Ledger Entry Type*** or ***Amount Type***.
 
-<img src="images/Localization-for-Poland_User-Manual/image19.png" alt="Obraz zawierający tekst, linia, zrzut ekranu, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, linia, zrzut ekranu, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image19.png)
 
 Once the ***Balance Sheet** has been* properly configured, you can return to the ***Financial Report*** page and ***Recalculate** the* totals on the report, which will show you the result of the configured Balance Sheet.
 
-<img src="images/Localization-for-Poland_User-Manual/image20.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image20.png)
 
 **→ Income Statement**
 
 The second mandatory statement is the **Income Statement**. For it, the general ledger accounts defined by the type of **Income Statement** will be taken. The process of creating it is similar to the Balance Sheet. After going to Financial Reports, select **RZIS,** and in the next steps define the definition of columns and rows. After recalculation, the calculated Income Statement will appear.
 
-<img src="images/Localization-for-Poland_User-Manual/image21.png" alt="Obraz zawierający tekst, numer, linia, zrzut ekranu Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, numer, linia, zrzut ekranu Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image21.png)
 
 #### Item Journal Batches
 
@@ -450,11 +453,11 @@ This functionality assigns the set ***General Business Posting Group*** to the s
 
 **→ Item Journal Batches**
 
-<img src="images/Localization-for-Poland_User-Manual/image22.png" alt="Obraz zawierający tekst, Czcionka, linia, zrzut ekranu Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, Czcionka, linia, zrzut ekranu Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image22.png)
 
 **→ Item Journals**
 
-<img src="images/Localization-for-Poland_User-Manual/image23.png" alt="Obraz zawierający tekst, zrzut ekranu, Czcionka, numer Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, Czcionka, numer Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image23.png)
 
 ### VAT Maintenance and reporting
 
@@ -472,7 +475,7 @@ Before starting postings that result in the creation of entries shown in VAT reg
 
 - ***Allow VAT Date To*** indicate the end date of the defined period in which VAT posting will be allowed. Attempting to post VAT outside of this period will result in an error during posting and will prevent the posting from being done.
 
-<img src="images/Localization-for-Poland_User-Manual/image24.png" alt="Obraz zawierający tekst, zrzut ekranu, linia, paragon Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, linia, paragon Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image24.png)
 
 The ***VAT Date*** field has been added both for newly entered sales invoices and purchase invoices, as well as in the journals where entries are created in G/L, customer and vendor entries are created.
 
@@ -482,7 +485,7 @@ Once the transaction is posted, the ***VAT Date*** is transferred to ***VAT Entr
 
 In addition to the ***VAT Date*** in the ***VAT Entries,*** fields have been added for the vendor: name, address, postal code, city. All this data is visible in the ***Sales and Purchase VAT Entries generated*** later.
 
-<img src="images/Localization-for-Poland_User-Manual/image25.png" alt="Obraz zawierający tekst, Czcionka, linia, numer Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, Czcionka, linia, numer Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image25.png)
 
 **→ VAT Register of Sales and Purchases**
 
@@ -490,15 +493,15 @@ Selecting a date range generates a ***Sales/Purchase VAT Register*** for the spe
 
 This is a basic report for calculating the amount of output and input VAT for the selected accounting period. To adapt the report to the requirements of the Polish Value Added Tax Act, it is possible to filter the VAT entry by VAT settlement date (***VAT Date***) in the report. In addition, in the ***Filter: VAT Entries tab***, we can set the report's printout according to a number of other filters, including Country Code, VAT Business Posting Group or VAT Product Posting Group. On the ***General*** tab, we choose whether we want to generate the report for sales, purchases, or both types of transactions. The report displays the VAT base amount, the VAT amount, the unrealized VAT amount, and detailed information about the customer or vendor for each document.
 
-<img src="images/Localization-for-Poland_User-Manual/image26.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image26.png)
 
-<img src="images/Localization-for-Poland_User-Manual/image27.png" alt="A close-up of a sales register Description automatically generated" />
+![A close-up of a sales register Description automatically generated](./images/Localization-for-Poland_User-Manual/image27.png)
 
 #### Service/goods delivery date
 
 Following the provisions of Polish law, the date of delivery of goods or performance of a service must be included on invoices documenting sales. In Microsoft Dynamics 365 Business Central, this date has been added to purchase and sales documents and document printouts and it is transferred to the ***VAT Register***. In addition, it is possible to indicate settings that will retrieve the exchange rate of currency measurements or automatically set the VAT date relative to the date of execution of the service/supply of goods.
 
-<img src="images/Localization-for-Poland_User-Manual/image28.png" alt="Obraz zawierający tekst, Czcionka, numer, linia Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, Czcionka, numer, linia Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image28.png)
 
 #### Detailed VAT Entries
 
@@ -526,7 +529,7 @@ In the *Detailed **VAT Entries***, you should pay attention to two important pie
 
 - ***VAT entry number*** - specifies the number of the associated entry for this particular VAT entry.
 
-<img src="images/Localization-for-Poland_User-Manual/image29.png" />
+![](./images/Localization-for-Poland_User-Manual/image29.png)
 
 #### VAT Reverse Charge Mechanism
 
@@ -548,7 +551,7 @@ In order to correctly post purchase invoices for intra-Community acquisition of 
 
 - With the above settings, the system will create two VAT lines when posting a document/journal line: due and input. Both VAT entries will also be visible in the ***VAT Register***.
 
-<img src="images/Localization-for-Poland_User-Manual/image30.png" alt="Obraz zawierający tekst, linia, numer, Wykres Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, linia, numer, Wykres Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image30.png)
 
 ##### Posting
 
@@ -580,7 +583,7 @@ In order to be able to post only VAT on the basis of the purchase document, it i
 
 You need to define the correct combination of VAT Business Posting Group and VAT Product Posting Group, for which **Full VAT** will be selected in the ***VAT Calculation Type*** field, while the G/L account selected in the **Purchase VAT Account** field will be assigned a VAT Product Posting Group the same as the one used in the setup just defined.
 
-<img src="images/Localization-for-Poland_User-Manual/image31.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, Czcionka" /><img src="images/Localization-for-Poland_User-Manual/image32.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, Czcionka" />
+![Obraz zawierający tekst, zrzut ekranu, numer, Czcionka](./images/Localization-for-Poland_User-Manual/image31.png)![Obraz zawierający tekst, zrzut ekranu, numer, Czcionka](./images/Localization-for-Poland_User-Manual/image32.png)
 
 ##### Posting
 
@@ -646,7 +649,7 @@ The system has VAT posting control, as well - if the **Postponed VAT** functiona
 
 **→ VAT Setup**
 
-<img src="images/Localization-for-Poland_User-Manual/image33.png" alt="Obraz zawierający tekst, zrzut ekranu, linia, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, linia, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image33.png)
 
 To allow users to use postponed VAT on the ***VAT Setup*** page ***Use Postponed VAT*** option must be enabled.
 
@@ -658,13 +661,13 @@ The accounts dedicated to posting the postponed VAT amounts are configured in th
 
 - Purch. VAT Postponed Account
 
-<img src="images/Localization-for-Poland_User-Manual/image34.png" alt="Obraz zawierający tekst, zrzut ekranu, linia, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, linia, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image34.png)
 
 ##### Posting
 
 In sales and purchase documents, a Postponed VAT field is available in the header. If it is checked, the VAT entry is recorded as postponed and is posted on the account selected in VAT Posting Setup.
 
-<img src="images/Localization-for-Poland_User-Manual/image35.png" alt="A screenshot of a computer Description automatically generated" />
+![A screenshot of a computer Description automatically generated](./images/Localization-for-Poland_User-Manual/image35.png)
 
 #### VAT Postpone Worksheet
 
@@ -672,13 +675,13 @@ If you want to postpone VAT on invoice which is already posted use VAT Postpone 
 
 **→ VAT Postpone Worksheet**
 
-<img src="images/Localization-for-Poland_User-Manual/image36.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image36.png)
 
 Find invoice line which you want to postpone, then **Activate Postponed VAT** and set new **Posting date**. Now field **Postponed** on this line is checked, amount from **VAT Base** is in column **Postponed VAT Base** and amount from **VAT Amount** is already in **Postponed VAT Amount**. 
 
 In order to finish the VAT postponement process you need to use function **Realize Postponed VAT** and then enter the **New VAT Reporting Date**. After this **VAT Date** will be updated.
 
-<img src="images/Localization-for-Poland_User-Manual/image37.png" alt="Obraz zawierający tekst, linia, numer, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, linia, numer, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image37.png)
 
 #### Posting VAT from the G/L journals (Incidental Contractors)
 
@@ -688,13 +691,13 @@ A list of Incidental Contractors has been created, which can be supplemented wit
 
 **→ Incidental Contractors**
 
-<img src="images/Localization-for-Poland_User-Manual/image38.png" alt="A screenshot of a computer Description automatically generated" />
+![A screenshot of a computer Description automatically generated](./images/Localization-for-Poland_User-Manual/image38.png)
 
 In the created line of the **General Journal**, to indicate the information to the VAT register, you need to specify the value in the column **Gen. posting type**.
 
 In the VAT Amount column, expand the value (via the assist button) and fill in additional information to go into the VAT register. If the user wants to indicate an incidental contractor from the list, use the drop-down list in the TIN field or enter the contractor's data manually.
 
-<img src="images/Localization-for-Poland_User-Manual/image39.png" alt="A screenshot of a computer Description automatically generated" />
+![A screenshot of a computer Description automatically generated](./images/Localization-for-Poland_User-Manual/image39.png)
 
 ### Accounts Receivable and Accounts Payable
 
@@ -706,11 +709,11 @@ There is an option in the system to force users to complete the ***Document Rece
 
 Enable the Mandatory Document Receipt Date option.
 
-<img src="images/Localization-for-Poland_User-Manual/image40.png" alt="Obraz zawierający tekst, linia, Czcionka, numer Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, linia, Czcionka, numer Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image40.png)
 
 When this is done, users on every purchase order and invoice need to complete field ***Document Receipt Date***.
 
-<img src="images/Localization-for-Poland_User-Manual/image41.png" alt="A screenshot of a computer Description automatically generated" />
+![A screenshot of a computer Description automatically generated](./images/Localization-for-Poland_User-Manual/image41.png)
 
 #### Sales Credit Memos
 
@@ -744,7 +747,7 @@ An additional functionality is ***Correction reasons***, which is an editable li
 
 A posted sales invoice that has not been paid yet can be cancelled or corrected directly from the list of posted sales invoices. Select the invoice and, on the ***Invoice*** tab, in the ***Correct*** menu, choose the ***Correct*** or ***Cancel*** action. Both actions create a sales credit memo that reverses the original invoice and post it immediately. The user does not open this credit memo before posting, so no correction reason is selected on it.
 
-<img src="images/Localization-for-Poland_User-Manual/image42.png" />
+![](./images/Localization-for-Poland_User-Manual/image42.png)
 
 The correction reason is a required element of the KSeF structure for a corrective invoice. To make it possible to generate a KSeF document for such a credit memo, Localization for Poland automatically fills in the correction reason in the KSeF document with the value “Korekta”. No setup is required.
 
@@ -752,7 +755,7 @@ The correction reason is a required element of the KSeF structure for a correcti
 
 On the ***KSeF Invoice*** page, in the ***Correction*** section, the ***Correction Reason*** field has the value “Korekta”.
 
-<img src="images/Localization-for-Poland_User-Manual/image43.png" />
+![](./images/Localization-for-Poland_User-Manual/image43.png)
 
 If the correction requires a different reason, for example the Customer Data (KSeF2K) type for a customer data correction, use the ***Create Corrective Credit Memo*** action from the same menu. This action creates a credit memo without posting it, so you can select the appropriate correction reason in the ***Credit Memo Details*** section before posting.
 
@@ -774,15 +777,15 @@ The remaining steps are the same in both cases.
 
 - In the Adjustment ***Details*** section, check the ***Correction*** box, select the ***Type*, *Number*** (*of the* original invoice to which the adjustment applies), and ***Code,*** which indicates the reason for the correction.
 
-<img src="images/Localization-for-Poland_User-Manual/image44.png" alt="A screenshot of a computer Description automatically generated" />
+![A screenshot of a computer Description automatically generated](./images/Localization-for-Poland_User-Manual/image44.png)
 
 - In the next step, you need to go to the ***Get Before/After Lines*** functionality, located on the ribbon under the ***Home*** tab***.***
 
-<img src="images/Localization-for-Poland_User-Manual/image45.png" alt="A screenshot of a computer Description automatically generated" />
+![A screenshot of a computer Description automatically generated](./images/Localization-for-Poland_User-Manual/image45.png)
 
 - Then, in the newly opened dialog box, select the "**Get Correction Lines**" function.
 
-<img src="images/Localization-for-Poland_User-Manual/image46.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image46.png)
 
 - In the ***Sales*** Correction ***Lines*** window, two lines appear for each line from the original sales invoice: the ***Before*** line, which remains unchanged, and the ***After*** line, on which the data should be adjusted according to the reason for adjustment entered earlier (for example, the quantity or amount). Approve the changes made with the ***OK*** button.
 
@@ -802,19 +805,19 @@ The remaining steps are the same in both cases.
 
 When creating a sales credit memo for items, correction lines are not generated if neither the quantity nor the amount is changed. If the user wants such lines to appear on the document, the “**Create all Item Lines in Credit Memo”** option must be enabled on the **Sales & Receivables Setup** page.
 
-<img src="images/Localization-for-Poland_User-Manual/image47.png" />
+![](./images/Localization-for-Poland_User-Manual/image47.png)
 
 Sales correction lines (no change in quantity or unit price):
 
-<img src="images/Localization-for-Poland_User-Manual/image48.png" />
+![](./images/Localization-for-Poland_User-Manual/image48.png)
 
 Document lines with the option disabled:
 
-<img src="images/Localization-for-Poland_User-Manual/image49.png" />
+![](./images/Localization-for-Poland_User-Manual/image49.png)
 
 Document lines with the option enabled:
 
-<img src="images/Localization-for-Poland_User-Manual/image50.png" />
+![](./images/Localization-for-Poland_User-Manual/image50.png)
 
 ##### ***Customer Data Correction***
 
@@ -830,11 +833,11 @@ To create a customer data correction, update the customer data on the **Customer
 
 On the document, select a correction reason with the type **Customer Data (KSeF2K):**
 
-<img src="images/Localization-for-Poland_User-Manual/image51.png" />
+![](./images/Localization-for-Poland_User-Manual/image51.png)
 
 This correction reason is required to ensure the proper generation of the Podmiot2K section within the KSeF structure.
 
-<img src="images/Localization-for-Poland_User-Manual/image52.png" />
+![](./images/Localization-for-Poland_User-Manual/image52.png)
 
 After posting the credit memo and generating the KSeF document, the system will create an XML structure containing the Podmiot2K section, presenting the customer data in accordance with KSeF requirements.
 
@@ -868,11 +871,11 @@ To create a descriptive correction of an invoice, create a corrective sales invo
 
 Next, on the credit memo, select a correction reason of the type: **Additional Document Data (non-KSeF 2K).**
 
-<img src="images/Localization-for-Poland_User-Manual/image53.png" />
+![](./images/Localization-for-Poland_User-Manual/image53.png)
 
 This correction reason is used to introduce changes to the descriptive information of a document other than customer data. Unlike the DANE (Data) correction reason, it does not result in the generation of the Podmiot2K section within the KSeF structure.
 
-<img src="images/Localization-for-Poland_User-Manual/image54.png" />
+![](./images/Localization-for-Poland_User-Manual/image54.png)
 
 After posting the credit memo and generating the KSeF document, the system will create an XML structure containing the updated descriptive data of the document in accordance with KSeF requirements.
 
@@ -882,11 +885,11 @@ If a post-sale discount is granted to a customer for all shipments made to that 
 
 To ensure that such a document is presented correctly in the structured electronic format, a dedicated correction reason of the type **Collective Discount** must be specified on the credit memo being created.
 
-<img src="images/Localization-for-Poland_User-Manual/image55.png" />
+![](./images/Localization-for-Poland_User-Manual/image55.png)
 
 To ensure correct presentation in the general ledger, the **Sales Discount Credit Memo Account** in the **General Posting Setup** must be specified. This account will be used when the discount applies to inventory items:
 
-<img src="images/Localization-for-Poland_User-Manual/image56.png" />
+![](./images/Localization-for-Poland_User-Manual/image56.png)
 
 On the **Sales Credit Memo**, select the appropriate **Correction Reason** and specify the details of the corrected documents:
 
@@ -898,19 +901,19 @@ On the **Sales Credit Memo**, select the appropriate **Correction Reason** and s
 
 - Correction Discount % or Correction Discount Amount
 
-<img src="images/Localization-for-Poland_User-Manual/image57.png" />
+![](./images/Localization-for-Poland_User-Manual/image57.png)
 
 Next, retrieve the Before/After lines for selected period to which the discount should be applied. Do not make any changes to these lines and click OK.
 
-<img src="images/Localization-for-Poland_User-Manual/image58.png" />
+![](./images/Localization-for-Poland_User-Manual/image58.png)
 
 After returning to the Sales Credit Memo, select either **Allocate Correction Discount (%)** or **Allocate Discount Amount**, depending on the type of discount you want to grant
 
-<img src="images/Localization-for-Poland_User-Manual/image59.png" />
+![](./images/Localization-for-Poland_User-Manual/image59.png)
 
 Collective credit memo lines will be generated. For inventory items, the lines will be created using the G/L account specified in the setup:
 
-<img src="images/Localization-for-Poland_User-Manual/image60.png" />
+![](./images/Localization-for-Poland_User-Manual/image60.png)
 
 ##### ***Upward correction invoices (in plus corrections)***
 
@@ -920,7 +923,7 @@ An upward correction invoice (correction in plus) is a sales credit memo that in
 
 On the ***General*** FastTab, turn on the ***Skip Check Document Type*** field. The field is hidden by default and can be added to the page through personalization. When this field is turned on, you can post a correction document that increases the value of the original invoice without being blocked by the document type validation. The setting only needs to be configured once and applies to the entire company.
 
-<img src="images/Localization-for-Poland_User-Manual/image61.png" />
+![](./images/Localization-for-Poland_User-Manual/image61.png)
 
 **→ Sales Credit Memo**
 
@@ -930,7 +933,7 @@ On the ***General*** FastTab, turn on the ***Skip Check Document Type*** field. 
 
 - Before posting, make sure that the ***Applies-to Doc. Type*** and ***Applies-to Doc. No.*** fields on the ***General*** FastTab are empty. These fields are used to apply the document to another customer ledger entry, for example a credit memo to the original invoice. An upward correction invoice increases the amount owed by the customer in the same way as the original invoice, so it is not applied to that invoice. If these fields contain values, select the blank value in the ***Applies-to Doc. Type*** field. The ***Applies-to Doc. No.*** field should then be cleared automatically. If it still contains a value, delete it manually.
 
-<img src="images/Localization-for-Poland_User-Manual/image62.png" />
+![](./images/Localization-for-Poland_User-Manual/image62.png)
 
 If the application fields remain filled in, the following message appears when you try to post the document: "Positive must be equal to 'No' in Cust. Ledger Entry: Entry No.=…". In this case, clear the application fields and post the document again.
 
@@ -938,15 +941,15 @@ If the application fields remain filled in, the following message appears when y
 
 In Localization for Poland, the VAT rate on prepayment invoice lines is determined by the sales order lines. The ***VAT Prod. Posting Group*** on each prepayment invoice line is taken from the corresponding sales order line, not from the prepayment G/L account. As a result, each prepayment line gets the same VAT rate as the sales order line to which it relates. The same VAT product posting group and VAT rate (represented by the ***VAT %*** and ***VAT Identifier*** fields) are carried over to the prepayment deduction lines on the final invoice and to ***VAT Entries***.
 
-<img src="images/Localization-for-Poland_User-Manual/image63.png" />
+![](./images/Localization-for-Poland_User-Manual/image63.png)
 
 If the sales order lines have different VAT rates, the prepayment cannot be compressed. On the sales order, on the ***Prepayment*** FastTab, the ***Compress Prepayment*** field must be turned off.
 
-<img src="images/Localization-for-Poland_User-Manual/image64.png" />
+![](./images/Localization-for-Poland_User-Manual/image64.png)
 
 On the final invoice printout, the prepayment deduction lines are shown with the VAT rate from the prepayment invoice. In the VAT summary table, the prepayment deduction amounts are included under the corresponding VAT rate, so each VAT rate is presented on a single line.
 
-<img src="images/Localization-for-Poland_User-Manual/image65.png" />
+![](./images/Localization-for-Poland_User-Manual/image65.png)
 
 ##### ***Sales documents printouts***
 
@@ -954,7 +957,7 @@ Printouts related to sales in the system have been visually improved and adapted
 
 To assign new printouts to the respective document types, go to page **Report Selection - Sales** and then select from the list the appropriate report ID numbers for the corresponding document types.
 
-<img src="images/Localization-for-Poland_User-Manual/image66.png" alt="Obraz zawierający tekst, zrzut ekranu, Czcionka, numer Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, Czcionka, numer Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image66.png)
 
 #### Printing G/L Account number on sales documents
 
@@ -962,11 +965,11 @@ To allow users to decide whether the G/L account number should be visible on pri
 
 → **Sales & Receivables Setup**
 
-<img src="images/Localization-for-Poland_User-Manual/image67.png" />
+![](./images/Localization-for-Poland_User-Manual/image67.png)
 
 When enabled, the G/L account number will be visible in the document line on the printouts of: Pro Forma Invoice, Posted Sales Invoice, Posted Sales Credit Memo, Posted Service Invoice.
 
-<img src="images/Localization-for-Poland_User-Manual/image68.png" />
+![](./images/Localization-for-Poland_User-Manual/image68.png)
 
 #### Customer and Vendor Balance Reconciliation
 
@@ -974,11 +977,11 @@ One of the principles of inventory is to reconcile the balance of receivables fr
 
 **→ Customer Balance Reconciliation**
 
-<img src="images/Localization-for-Poland_User-Manual/image69.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image69.png)
 
 **→ Vendor Balance Reconciliation**
 
-<img src="images/Localization-for-Poland_User-Manual/image70.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, Czcionka" />
+![Obraz zawierający tekst, zrzut ekranu, numer, Czcionka](./images/Localization-for-Poland_User-Manual/image70.png)
 
 Selecting "Preview" generates a report with all open items posted to the counterparty's account for a given reconciliation date, ready to be sent to the counterparty for balance confirmation.
 
@@ -990,21 +993,21 @@ This functionality enables the use of the Split Payment mechanism on sales docum
 
 The mechanism can be activated directly on a **Sales Invoice** by enabling the ***Split Payment Mechanism*** checkbox located in the **Invoice Details** tab.
 
-<img src="images/Localization-for-Poland_User-Manual/image71.png" />
+![](./images/Localization-for-Poland_User-Manual/image71.png)
 
 Alternatively, it can be assigned to selected **payment methods** by enabling the **Split Payment Mechanism** checkbox available on the **Payment Methods** page.
 
-<img src="images/Localization-for-Poland_User-Manual/image72.png" alt="A screenshot of a social media account AI-generated content may be incorrect." />
+![A screenshot of a social media account AI-generated content may be incorrect.](./images/Localization-for-Poland_User-Manual/image72.png)
 
 Activating the checkbox will automatically enable the SP when the selected payment method is chosen on a sales invoice.
 
-<img src="images/Localization-for-Poland_User-Manual/image73.png" alt="A screenshot of a computer AI-generated content may be incorrect." />
+![A screenshot of a computer AI-generated content may be incorrect.](./images/Localization-for-Poland_User-Manual/image73.png)
 
 The checkbox value can also be changed on a **posted sales invoice** - it is visible in the **Invoice Details** tab.
 
 If the Split Payment mechanism is enabled on the sales invoice, this **information will also appear on the printout** of the posted sales invoice in the **Payment Type** field.
 
-<img src="images/Localization-for-Poland_User-Manual/image74.png" />
+![](./images/Localization-for-Poland_User-Manual/image74.png)
 
 The Split Payment mechanism is also available on **sales credit memos** and works in a similar way as on sales invoices.
 
@@ -1018,11 +1021,11 @@ As part of the Polish localization, the system allows you to enter various PKWiU
 
 Open the **PKWiU** page and fill it with codes and descriptions in accordance with the regulation of the Polish government.
 
-<img src="images/Localization-for-Poland_User-Manual/image75.png" />
+![](./images/Localization-for-Poland_User-Manual/image75.png)
 
 Next, assign the codes to items on their **item cards** in the **PKWiU Code** field.
 
-<img src="images/Localization-for-Poland_User-Manual/image76.png" />
+![](./images/Localization-for-Poland_User-Manual/image76.png)
 
 When creating a **sales document**, the PKWiU code will be retrieved from the item card and displayed in the line in the **PKWiU Code** column. If the code was not entered earlier, it can also be selected directly on the document; however, this will **not** automatically update the item card.
 
@@ -1066,7 +1069,7 @@ Click the + in the page header to start the completion:
 
 - ***SAFT file suffix*** - contains characters that are appended in the names of generated files
 
-<img src="images/Localization-for-Poland_User-Manual/image77.png" alt="A screenshot of a computer Description automatically generated" />
+![A screenshot of a computer Description automatically generated](./images/Localization-for-Poland_User-Manual/image77.png)
 
 #### Extension of the Text Filter and support for special characters
 
@@ -1092,15 +1095,15 @@ The current default text filter value applied when the **Text Filter** field is 
 
 In the VAT 7 Statement lines table, there are records grouping declaration values into specific sections. Data in this table should be generated automatically during the installation of the Localization for Poland extension. However, if this does not happen, the default settings should be initialized by selecting the **Create VAT 7 Statement lines** action.
 
-<img src="images/Localization-for-Poland_User-Manual/image78.png" alt="Obraz zawierający tekst, zrzut ekranu, linia, numer Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, linia, numer Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image78.png)
 
 ##### ***Handling Foreign Customers and VAT Country Codes***
 
 This functionality enables the automatic determination of a customer's country code for electronic reporting structures based on the customer's VAT Registration No. For foreign customers, the system analyzes the VAT number prefix and uses it as the source of the country code applied during the generation of tax-related data.
 
-<img src="images/Localization-for-Poland_User-Manual/image79.png" />
+![](./images/Localization-for-Poland_User-Manual/image79.png)
 
-<img src="images/Localization-for-Poland_User-Manual/image80.png" />
+![](./images/Localization-for-Poland_User-Manual/image80.png)
 
 As a result, the system can correctly identify the customer's tax registration country even when the customer's address country differs from the country in which the VAT number was issued.
 
@@ -1116,7 +1119,7 @@ As a result, the system can correctly identify the customer's tax registration c
 
 In the Fixed Assets section it is necessary to select the Taxable Depreciation Book and the Accounting Depreciation Book. These settings are required for JPK (SAFT) CIT purposes.
 
-<img src="images/Localization-for-Poland_User-Manual/image81.png" alt="Obraz zawierający tekst, zrzut ekranu, oprogramowanie, numer Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, oprogramowanie, numer Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image81.png)
 
 #### Examples of VAT dimensions
 
@@ -1128,11 +1131,11 @@ To see the values of created codes, edit them, delete them or add new ones, you 
 
 Select the line of interest and choose ***Dimension Values*** on the ribbon in the ***Dimension*** option. Dimension values should be completed with VAT codes before the first use, in accordance with the applicable laws. When posting purchase and sales documents, dimensions are transferred to ledger entries and then processed and transferred to VAT entries. The defined codes must appear in the SAFT file.
 
-<img src="images/Localization-for-Poland_User-Manual/image82.png" alt="Obraz zawierający tekst, Czcionka, numer, linia Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, Czcionka, numer, linia Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image82.png)
 
-<img src="images/Localization-for-Poland_User-Manual/image83.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image83.png)
 
-<img src="images/Localization-for-Poland_User-Manual/image84.png" alt="Obraz zawierający tekst, zrzut ekranu, Czcionka, numer Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, Czcionka, numer Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image84.png)
 
 #### Posting groups
 
@@ -1140,7 +1143,7 @@ For the Polish functionality, an additional field was added to the posting group
 
 **→ Customer Posting Groups**
 
-<img src="images/Localization-for-Poland_User-Manual/image85.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image85.png)
 
 Here you can define new customer posting groups and assign VDEK codes to them.
 
@@ -1148,29 +1151,29 @@ If there is a separate group of customers in the company - related/group custome
 
 Note that when you create a new customer, you must select the customer's posting group in the customer's card on the ***Invoicing*** tab, so that the corresponding VDEK code will pull in all postings on that customer in the future.
 
-<img src="images/Localization-for-Poland_User-Manual/image86.png" alt="A screenshot of a computer Description automatically generated" />
+![A screenshot of a computer Description automatically generated](./images/Localization-for-Poland_User-Manual/image86.png)
 
 As with customer posting groups, you can define vendor posting groups and assign VDEK codes to them, which are then downloaded when SAFT files are generated. On the same basis, VDEK codes are assigned for other posting groups:
 
 **→ Vendor Posting Groups**
 
-<img src="images/Localization-for-Poland_User-Manual/image87.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image87.png)
 
 **→ General Product Posting Groups**
 
-<img src="images/Localization-for-Poland_User-Manual/image88.png" alt="Obraz zawierający tekst, Czcionka, linia, zrzut ekranu Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, Czcionka, linia, zrzut ekranu Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image88.png)
 
 **→ VAT Product Posting Groups**
 
-<img src="images/Localization-for-Poland_User-Manual/image89.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image89.png)
 
 **→ General Product Posting Groups**
 
-<img src="images/Localization-for-Poland_User-Manual/image90.png" alt="Obraz zawierający tekst, Czcionka, linia, numer Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, Czcionka, linia, numer Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image90.png)
 
 **→ VAT Business Posting Groups**
 
-<img src="images/Localization-for-Poland_User-Manual/image91.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image91.png)
 
 #### VAT Posting Setup
 
@@ -1178,7 +1181,7 @@ In the VAT posting setup, assign appropriate values for the following fields. To
 
 **→ VAT Posting Setup**
 
-<img src="images/Localization-for-Poland_User-Manual/image92.png" alt="Obraz zawierający tekst, numer, zrzut ekranu, Równolegle Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, numer, zrzut ekranu, Równolegle Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image92.png)
 
 - ***Sales statement*** - in this field you can assign an item to specific columns of the sales part of the declaration. Example assignment:
 
@@ -1210,7 +1213,7 @@ When generating a SAFT file, the information in the following columns found in V
 
 For example, if you misidentify a group and book an ordinary purchase that should be in fixed assets, in the ***Purchase Statement*** field on the line for that invoice, change the code assigned in that column to one that is specific to fixed assets.
 
-<img src="images/Localization-for-Poland_User-Manual/image93.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image93.png)
 
 #### SAFT VAT file generation
 
@@ -1218,7 +1221,7 @@ SAFT VAT files are generated and sent to the IRS on a monthly and unsolicited ba
 
 **→ SAFT Setup**
 
-<img src="images/Localization-for-Poland_User-Manual/image94.png" alt="A screenshot of a computer Description automatically generated" />
+![A screenshot of a computer Description automatically generated](./images/Localization-for-Poland_User-Manual/image94.png)
 
 To generate a SAFT file you need to:
 
@@ -1234,13 +1237,13 @@ To generate a SAFT file you need to:
 
     - ***Show statement aggregation*** - a simulation of the entries that will appear in the generated file is created.
 
-<img src="images/Localization-for-Poland_User-Manual/image95.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, oprogramowanie Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, numer, oprogramowanie Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image95.png)
 
 - Stage 2 - generation of SAFT file
 
   - ***Create SAFT file*** - a SAFT file is generated based on the previously performed code update and simulated report.
 
-<img src="images/Localization-for-Poland_User-Manual/image96.png" alt="Obraz zawierający tekst, zrzut ekranu, oprogramowanie, numer Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, oprogramowanie, numer Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image96.png)
 
 - Submission of another declaration for the same month / correction of the declaration
 
@@ -1260,15 +1263,15 @@ To generate a SAFT file you need to:
 
 <u>Sample SAFT file entries</u>: the generated file contains individual documents with their numbers, marking whether they relate to purchases or sales, dates, contractors' VAT numbers as well as an indication of which column the amounts went into. The last line is the Header, which contains fields from the VAT return.
 
-<img src="images/Localization-for-Poland_User-Manual/image97.png" alt="Obraz zawierający tekst, zrzut ekranu, Czcionka, numer Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, Czcionka, numer Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image97.png)
 
-<img src="images/Localization-for-Poland_User-Manual/image98.png" alt="A screenshot of a computer screen Description automatically generated" />
+![A screenshot of a computer screen Description automatically generated](./images/Localization-for-Poland_User-Manual/image98.png)
 
 #### Generation of other SAFT files
 
 In addition to the SAFT VAT, businesses can generate other SAFT FA files, such as SAFT for ledgers, warehouse, bank or invoices. Then, as before, fill in the dates and select one of the following options. The SAFT file will be generated automatically, without any additional intervention. Such additional files are generated at the request of the Tax Office.
 
-<img src="images/Localization-for-Poland_User-Manual/image99.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, oprogramowanie Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, numer, oprogramowanie Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image99.png)
 
 #### Archiving SAFT Files
 
@@ -1280,7 +1283,7 @@ This provides the ability to reconstruct declarations, verify data and analyze c
 
 When generating a SAFT file, the user can fill in the Archive Description field.
 
-<img src="images/Localization-for-Poland_User-Manual/image100.png" />
+![](./images/Localization-for-Poland_User-Manual/image100.png)
 
 Entering a value in this field causes the data to be saved in the archive.
 
@@ -1386,13 +1389,13 @@ During the report calculation, records are entered into the SAFT Entry table, ba
 
 The declaration document is separated into five sections: Header, Sales, Purchase, Footer, and Statement parameters. Records in the Sales, Purchase, and Footer sections are generated based on VAT declaration settings. The data in the **Statement parameters** section is editable and must be completed before generating the XML file.
 
-<img src="images/Localization-for-Poland_User-Manual/image101.png" alt="Obraz zawierający tekst, zrzut ekranu, oprogramowanie, numer Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, oprogramowanie, numer Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image101.png)
 
-<img src="images/Localization-for-Poland_User-Manual/image102.png" alt="Obraz zawierający tekst, Czcionka, linia, numer Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna." />
+![Obraz zawierający tekst, Czcionka, linia, numer Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image102.png)
 
 After editing the declaration, you can export it using the function on the Actions ribbon → Create SAFT file.
 
-<img src="images/Localization-for-Poland_User-Manual/image103.png" alt="Obraz zawierający tekst, Czcionka, linia, numer Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna." />
+![Obraz zawierający tekst, Czcionka, linia, numer Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image103.png)
 
 #### SAFT (JPK) KR_PD and SAFT (JPK) ST_KR Setup
 
@@ -1402,37 +1405,37 @@ As of 1 January 2025, the provisions of the CIT Act came into force, introducing
 
 The table with the account tag dictionary is used to properly categorize G/L accounts for the purposes of JPK (SAFT) CIT. This table is generated automatically during the installation of the Localization for Poland extension. However, if this does not happen, you should run the **Create Account Tag Dictionary** function available on the ribbon.
 
-<img src="images/Localization-for-Poland_User-Manual/image104.png" alt="Obraz zawierający tekst, zrzut ekranu, oprogramowanie, Ikona komputerowa Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, oprogramowanie, Ikona komputerowa Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image104.png)
 
 **→ G/L Account Card**
 
 The classification of the G/L Account for JPK (SAFT) CIT purposes should be selected directly in the account card under the **Reporting → SAFT KR_PD** section.
 
-<img src="images/Localization-for-Poland_User-Manual/image105.png" alt="Obraz zawierający tekst, zrzut ekranu, oprogramowanie, numer Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, oprogramowanie, numer Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image105.png)
 
 **→ Fixed Asset Card**
 
 On the Fixed Asset Card, you can add information about the acquisition and/or retirement of an asset that does not result directly from accounting entries. If a fixed asset is entered through the opening balance, the system does not have information on the actual acquisition date and document. In such a case, it is necessary to complete the required information in the **SAFT** section of the asset card.
 
-<img src="images/Localization-for-Poland_User-Manual/image106.png" alt="Obraz zawierający tekst, zrzut ekranu, oprogramowanie, numer Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, oprogramowanie, numer Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image106.png)
 
 **→ FA Depreciation Books**
 
 Information about the depreciation method and the write-off frequency of fixed assets must be entered in the fixed assets depreciation book.
 
-<img src="images/Localization-for-Poland_User-Manual/image107.png" alt="Obraz zawierający tekst, zrzut ekranu, linia, Czcionka Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, linia, Czcionka Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image107.png)
 
 **→ FA Classes**
 
 Each fixed asset class must be assigned the appropriate SAFT FA Class Code (Symbol klasyfikacji środków trwałych - Classification of Fixed Assets (KŚT)) for JPK (SAFT) CIT purposes.
 
-<img src="images/Localization-for-Poland_User-Manual/image108.png" alt="Obraz zawierający tekst, linia, Czcionka, numer Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna." />
+![Obraz zawierający tekst, linia, Czcionka, numer Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image108.png)
 
 **→ FA Posting Groups**
 
 Each fixed asset posting group must be assigned the appropriate SAFT Posting Group Type for JPK (SAFT) CIT purposes.
 
-<img src="images/Localization-for-Poland_User-Manual/image109.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image109.png)
 
 ##### ***D and N prefixes in vendor and customer numbers in SAFT (JPK) KR_PD***
 
@@ -1442,7 +1445,7 @@ In the SAFT (JPK) KR_PD file (JPK/SAFT CIT), all business partners are reported 
 
 On the ***Filters*** FastTab, turn on the ***Add Contrahent Prefix KR PD*** field.
 
-<img src="images/Localization-for-Poland_User-Manual/image110.png" />
+![](./images/Localization-for-Poland_User-Manual/image110.png)
 
 When the field is turned on, the business partner number in the journal (field D_3) and in the Kontrahent section (field T_1) is preceded by a letter when the SAFT (JPK) KR_PD file is created:
 
@@ -1466,13 +1469,13 @@ On the ***ZOiS*** FastTab, set the following:
 
 - turn off the ***Show Only Posting Accounts*** field, so that synthetic accounts are also included in the trial balance.
 
-<img src="images/Localization-for-Poland_User-Manual/image111.png" />
+![](./images/Localization-for-Poland_User-Manual/image111.png)
 
 **→ G/L Account Card**
 
 The parent account is specified on the account card, on the ***Reporting*** FastTab, in the ***SAFT KR_PD*** group, in the ***SAFT Parent Account*** field. You can select an account of the ***Posting*** or ***Total*** type. The number of the selected account is exported to field S_3 in the SAFT (JPK) KR_PD file.
 
-<img src="images/Localization-for-Poland_User-Manual/image112.png" />
+![](./images/Localization-for-Poland_User-Manual/image112.png)
 
 If the ***SAFT Parent Account*** field is empty, the system suggests the nearest preceding account of the ***Begin-Total*** type in the chart of accounts as the parent account.
 
@@ -1705,7 +1708,7 @@ Additional permissions (e.g. within E-Document Services) are required to properl
 
 The KSeF Setup page is used to enter the company’s identification data and to configure settings related to the integration with the National e-Invoicing System (Krajowy System e‑Faktur – KSeF). Correct completion of the fields on this page is a prerequisite for the proper operation of all subsequent KSeF-related processes, including: generation, receiving and processing of KSeF documents.
 
-<img src="images/Localization-for-Poland_User-Manual/image113.png" alt="Obraz zawierający tekst, zrzut ekranu, Czcionka, numer Zawartość wygenerowana przez AI może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, Czcionka, numer Zawartość wygenerowana przez AI może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image113.png)
 
 ##### ***Tabs containing data visible in the structured invoice***
 
@@ -1747,7 +1750,7 @@ This tab can be completed with the company’s contact details, such as e‑mail
 
 This tab can be completed with information that the company wants to display in the invoice footer. This may include standard information placed in the invoice printout footer, such as company registration details, website address, etc. KSeF does not impose any specific requirements in this area.
 
-<img src="images/Localization-for-Poland_User-Manual/image114.png" />
+![](./images/Localization-for-Poland_User-Manual/image114.png)
 
 ##### ***KSeF System Tabs and Configuration Fields***
 
@@ -1820,7 +1823,7 @@ This tab allows configuration of parameters specific to communication with KSeF 
 
 This tab allows managing the use of **KSeF logical structure versions** in accordance with the requirements of the Ministry of Finance.
 
-<img src="images/Localization-for-Poland_User-Manual/image115.png" />
+![](./images/Localization-for-Poland_User-Manual/image115.png)
 
 ##### ***Import KSeF Visualization from an XSL File***
 
@@ -1830,7 +1833,7 @@ To import a file, select:
 
 Actions → Import Visualization XSL File
 
-<img src="images/Localization-for-Poland_User-Manual/image116.png" />
+![](./images/Localization-for-Poland_User-Manual/image116.png)
 
 #### KSeF VAT rates mapping
 
@@ -1838,13 +1841,13 @@ Actions → Import Visualization XSL File
 
 In the **KSeF VAT Rate** field, VAT rates must be assigned to the appropriate VAT posting combinations that are to be exported to KSeF in structured invoices. Each relevant VAT posting combination should have the appropriate **KSeF VAT Rate** assigned, which will be transmitted to KSeF. Selecting the value *None* means that the given posting combination will not be exported to KSeF. Correct assignment of VAT rates is required to ensure that generated invoices comply with KSeF requirements.
 
-<img src="images/Localization-for-Poland_User-Manual/image117.png" />
+![](./images/Localization-for-Poland_User-Manual/image117.png)
 
 It is possible to define the fields **Default KSeF Purchase Status** and **Default KSeF Sales Status** for the relevant posting combinations. The values from these fields will be applied to documents for which the KSeF status has not been specified. These may include, for example, documents that do not exist in KSeF. For such documents, values such as **BFK – Invoice outside KSeF** or **DI – Other document** can be selected. If a document does not have any KSeF status assigned and does not have a KSeF ID number, errors may occur during the creation of **SAFT VAT (JPK)** declarations.
 
 To define the legal basis for VAT exemption that affects the population of fields **P_19_A / P_19_B / P_19_C** in KSeF, its description must be entered in the appropriate column for the given posting combination in **VAT Posting Setup**.
 
-<img src="images/Localization-for-Poland_User-Manual/image118.png" />
+![](./images/Localization-for-Poland_User-Manual/image118.png)
 
 #### KSeF Reverse Charge
 
@@ -1881,7 +1884,7 @@ Field **P_18** is fully supported in the **FA(3)** KSeF structure. Localization 
 
 If, in **VAT Posting Setup**, at the level of VAT posting combinations, the field **KSeF Reverse Charge** is set to *True*, the system respects this setting and uses it unconditionally when generating the KSeF invoice.
 
-<img src="images/Localization-for-Poland_User-Manual/image119.png" />
+![](./images/Localization-for-Poland_User-Manual/image119.png)
 
 This means that the user can enforce the behavior of field **P_18** for specific business scenarios.
 
@@ -1915,7 +1918,7 @@ Correct country classification is required to ensure the correctness of the **XM
 
 For each country belonging to the European Union, the **EU Country/Region Code** field must be completed.
 
-<img src="images/Localization-for-Poland_User-Manual/image120.png" />
+![](./images/Localization-for-Poland_User-Manual/image120.png)
 
 #### Bank accounts setup and mechanism description
 
@@ -1978,15 +1981,15 @@ The bank account actually used on the invoice is **always transmitted to KSeF**,
 
 The **E‑Document Service** page is used, among other things, to select settings for exporting and importing files to and from KSeF. After opening the page, a **new service dedicated to KSeF** must be created by adding a new line.
 
-<img src="images/Localization-for-Poland_User-Manual/image121.png" />
+![](./images/Localization-for-Poland_User-Manual/image121.png)
 
 In the **Document Format** field, select **KSeF FA(3)** and choose **KSeF – Polish National e‑Invoicing System** in the **Service Integration** field.
 
-<img src="images/Localization-for-Poland_User-Manual/image122.png" />
+![](./images/Localization-for-Poland_User-Manual/image122.png)
 
 After selecting **Service Integration Setup**, it is possible to choose the environment: Test, Demo or Production using the **Environment** option. Based on the selected environment, the KSeF system automatically fills in the **API Base URL** field.
 
-<img src="images/Localization-for-Poland_User-Manual/image123.png" />
+![](./images/Localization-for-Poland_User-Manual/image123.png)
 
 It is also possible to download public certificates using the **Download Public Certificates** option. However, this is **not required at this stage**, as it is one of the steps performed within the **KSeF Configuration Wizard**, which is described in subsequent chapters of this guide. Public certificates can be downloaded multiple times and are overwritten each time.
 
@@ -1996,7 +1999,7 @@ The **Importing** section contains the **Automatic processing** field. It specif
 
 If the **Automatic processing** field is set to **Yes**, the system directly creates a purchase invoice or a purchase order from the e-document, provided that it recognizes the document data and maps its lines. If it is set to **No**, the system creates only the e-document, and the purchase document is created in the next step, as described in the Processing purchase invoices section.
 
-<img src="images/Localization-for-Poland_User-Manual/image124.png" />
+![](./images/Localization-for-Poland_User-Manual/image124.png)
 
 The **Automatic processing** field works independently of the settings for automatic creation of purchase document headers on the **KSeF Setup** page and on the vendor card (**Create KSeF Headers** field), which are described in the Automatic Creation of Purchase Document Headers section. If purchase documents should be created only according to these settings, set the **Automatic processing** field to **No**.
 
@@ -2004,11 +2007,11 @@ The **Automatic processing** field works independently of the settings for autom
 
 To correctly use KSeF functionality that requires a KSeF certificate, the **certificate must first be generated in the KSeF Taxpayer Application** (Aplikacja Podatnika KSeF), assigning it a name and a password.
 
-<img src="images/Localization-for-Poland_User-Manual/image125.png" alt="Obraz zawierający tekst, zrzut ekranu, Czcionka, numer Zawartość wygenerowana przez AI może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, Czcionka, numer Zawartość wygenerowana przez AI może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image125.png)
 
 After generating the certificate, it must be downloaded. Two files will be downloaded: one in **.crt** format and the other in **.key** format.
 
-<img src="images/Localization-for-Poland_User-Manual/image126.png" alt="Obraz zawierający tekst, Czcionka, linia, zrzut ekranu Zawartość wygenerowana przez AI może być niepoprawna." />
+![Obraz zawierający tekst, Czcionka, linia, zrzut ekranu Zawartość wygenerowana przez AI może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image126.png)
 
 **\*The following steps should be performed by an IT administrator or with their assistance.**
 
@@ -2018,11 +2021,11 @@ After generating the certificate, it must be downloaded. Two files will be downl
 
 - If **OpenSSL** is already installed, you need to open the **Windows PowerShell** tool.
 
-<img src="images/Localization-for-Poland_User-Manual/image127.png" alt="Obraz zawierający tekst, zrzut ekranu, oprogramowanie, Czcionka Zawartość wygenerowana przez AI może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, oprogramowanie, Czcionka Zawartość wygenerowana przez AI może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image127.png)
 
 - After opening the **Windows PowerShell** tool, the user will be able to enter commands
 
-<img src="images/Localization-for-Poland_User-Manual/image128.png" alt="Obraz zawierający tekst, zrzut ekranu, Czcionka Zawartość wygenerowana przez AI może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, Czcionka Zawartość wygenerowana przez AI może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image128.png)
 
 - Navigate to the folder where openssl.exe is located, for example:
 
@@ -2042,59 +2045,59 @@ After generating the certificate, it must be downloaded. Two files will be downl
 
 >While typing the password, it will not be visible in any form: not as letters, digits, or special characters, nor as dots, asterisks or any other symbols that usually appear in password input fields.
 
-<img src="images/Localization-for-Poland_User-Manual/image129.png" alt="Obraz zawierający tekst, Czcionka, zrzut ekranu, Grafika Zawartość wygenerowana przez AI może być niepoprawna." />
+![Obraz zawierający tekst, Czcionka, zrzut ekranu, Grafika Zawartość wygenerowana przez AI może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image129.png)
 
 - After completing the above steps, an additional file in .pem format will appear in the folder where the certificate files downloaded from the KSeF Taxpayer Application were previously stored.
 
-<img src="images/Localization-for-Poland_User-Manual/image130.png" alt="Obraz zawierający tekst, zrzut ekranu, linia, Czcionka Zawartość wygenerowana przez AI może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, linia, Czcionka Zawartość wygenerowana przez AI może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image130.png)
 
 - Next, in Microsoft Business Central, go to the **E-Document Services** page, select the **KSEF** entry, then choose the **Set up service integration** option, followed by the **Configuration Wizard.**
 
-<img src="images/Localization-for-Poland_User-Manual/image131.png" />
+![](./images/Localization-for-Poland_User-Manual/image131.png)
 
-<img src="images/Localization-for-Poland_User-Manual/image132.png" /><img src="images/Localization-for-Poland_User-Manual/image133.png" />
+![](./images/Localization-for-Poland_User-Manual/image132.png)![](./images/Localization-for-Poland_User-Manual/image133.png)
 
 - In the **KSeF Environment Configuration Wizard** go to the step 'Import the ECDSA signing certificate'. In the Certificate Action field, select **Import New Certificate**, and click Next.
 
-<img src="images/Localization-for-Poland_User-Manual/image134.png" />
+![](./images/Localization-for-Poland_User-Manual/image134.png)
 
 - In the next step select **Click here to load certificate file.** and select the certificate file with the .crt extension, then choose **Next**.
 
-<img src="images/Localization-for-Poland_User-Manual/image135.png" />
+![](./images/Localization-for-Poland_User-Manual/image135.png)
 
 - In the next step, use the option **Click here** **to load the private key file**, select the certificate file in .pem format, and choose **Next.**
 
-<img src="images/Localization-for-Poland_User-Manual/image136.png" />
+![](./images/Localization-for-Poland_User-Manual/image136.png)
 
 - The user will be informed that the Certificate has been successfully imported.
 
-<img src="images/Localization-for-Poland_User-Manual/image137.png" />
+![](./images/Localization-for-Poland_User-Manual/image137.png)
 
 - Next, the public certificates must be downloaded by clicking \>\> **Click here to download public certificates.** After this, the user will be informed that the public certificates have been successfully downloaded.
 
-<img src="images/Localization-for-Poland_User-Manual/image138.png" />
+![](./images/Localization-for-Poland_User-Manual/image138.png)
 
 - In the final step, the user must confirm the completion of the configuration. A message will be displayed indicating that the KSeF environment has been successfully configured.
 
-<img src="images/Localization-for-Poland_User-Manual/image139.png" />
+![](./images/Localization-for-Poland_User-Manual/image139.png)
 
 #### Managing KSeF Connection Sessions and Official Receipt Confirmation (UPO)
 
 Using the **Session Management** action takes the user to the **session manager view**, where all connection sessions and their statuses can be reviewed. During the process of sending a KSeF file, the system establishes a session. Based on this session, the system sends the file, retrieves the Official Receipt Confirmation (Urzędowe Potwierdzenie Odbioru – UPO), and stores it in this view. The session management view allows the user to check, among other things: the session environment, session type, session status and status code, the total number of files sent within the session and how many of them were sent successfully, unsuccessfully or whether the session has been completed.
 
-<img src="images/Localization-for-Poland_User-Manual/image140.png" />
+![](./images/Localization-for-Poland_User-Manual/image140.png)
 
 To access the UPO preview, select the appropriate session in the **KSeF Session Management** view and choose the **View UPO** action**.**
 
-<img src="images/Localization-for-Poland_User-Manual/image141.png" />
+![](./images/Localization-for-Poland_User-Manual/image141.png)
 
 UPO for sent KSeF documents can also be checked from the level of a specific document on the **KSeF – Invoice** page, in the **UPO** section. This section contains information about whether the UPO has been processed, when it was sent, and the encoded UPO number.
 
-<img src="images/Localization-for-Poland_User-Manual/image142.png" />
+![](./images/Localization-for-Poland_User-Manual/image142.png)
 
 In the **Session** section, the user can check the session number in which a given document was sent, as well as the date and time of sending.
 
-<img src="images/Localization-for-Poland_User-Manual/image143.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Zawartość wygenerowana przez AI może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Zawartość wygenerowana przez AI może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image143.png)
 
 If the **UPO** and **Session** sections are not visible to the user, they must be added using the **Personalize** option.
 
@@ -2104,11 +2107,11 @@ Documents sent with the **Send as Batch** action are transmitted in sessions tha
 
 The process of generating and sending documents to the National e‑Invoicing System (KSeF) begins with issuing a sales invoice or a sales credit memo. A document can be created from the following pages: **Posted Sales Invoice, Posted Sales Invoices, KSeF – Invoice List, Sales Order, Sales Return Order, or Sales Credit Memo**. The invoice is issued in the standard way, by completing all required fields and posting the document. Posting the document itself does not automatically send it to KSeF, unless automatic sending to KSeF has been configured to run each time an invoice is posted. In all cases, posting and sending to KSeF are completely separate processes in Business Central.
 
-<img src="images/Localization-for-Poland_User-Manual/image144.png" />
+![](./images/Localization-for-Poland_User-Manual/image144.png)
 
-<img src="images/Localization-for-Poland_User-Manual/image145.png" />
+![](./images/Localization-for-Poland_User-Manual/image145.png)
 
-<img src="images/Localization-for-Poland_User-Manual/image146.png" />
+![](./images/Localization-for-Poland_User-Manual/image146.png)
 
 #### Additional fields on Posted Sales Invoices
 
@@ -2138,23 +2141,23 @@ After posting the invoice, a KSeF document must be created. To do this, from the
 
 **Create KSeF document** – if the KSeF document does not exist, it must be generated using this option. If a KSeF document already exists, running this action creates a new document and deletes the previous one, provided that the document has not yet been sent.
 
-<img src="images/Localization-for-Poland_User-Manual/image147.png" />
+![](./images/Localization-for-Poland_User-Manual/image147.png)
 
 After selecting **Open KSeF document** or **Create KSeF document**, the **KSeF – Invoice** page opens. This page presents the data of the document prepared for sending to KSeF. The form contains information retrieved from the source invoice and additional elements from the XML structure sent to KSeF.
 
 The **KSeF – Invoice** page can also be accessed from the **KSeF – Invoice List** page by selecting a document and clicking its number in the **No.** column.
 
-<img src="images/Localization-for-Poland_User-Manual/image148.png" />
+![](./images/Localization-for-Poland_User-Manual/image148.png)
 
 On the **KSeF – Invoice** page, selected fields can be edited before sending the document. The data shown corresponds to the structure of the XML file that will be transmitted to the KSeF system.
 
 If the **Create and Edit** processing option was selected, the KSeF document initially receives status **New**. In this case, the user can change the document status to **Ready to Send** or **Cancelled** by selecting **Actions → Status**.
 
-<img src="images/Localization-for-Poland_User-Manual/image149.png" />
+![](./images/Localization-for-Poland_User-Manual/image149.png)
 
 Additionally, from the **KSeF – Invoice** page, operations related to the XML file are also available, including creation of the XML document, export of the file, import of an external file, validation of the structure and preview of the XML file.
 
-<img src="images/Localization-for-Poland_User-Manual/image150.png" />
+![](./images/Localization-for-Poland_User-Manual/image150.png)
 
 #### KSeF document preview and XML file verification before posting the invoice
 
@@ -2164,11 +2167,11 @@ To check the KSeF document before posting:
 
 - on the **Sales Invoice** page, on the **Home** tab, expand the **Post** menu and choose **Preview Posting**,
 
-<img src="images/Localization-for-Poland_User-Manual/image151.png" />
+![](./images/Localization-for-Poland_User-Manual/image151.png)
 
 - the **Posting Preview** page opens. Below the G/L entries and VAT entries there is the **Related Entries** part, which contains the **KSeF Header** row. Click the number in the **No. of Entries** column in this row,
 
-<img src="images/Localization-for-Poland_User-Manual/image152.png" />
+![](./images/Localization-for-Poland_User-Manual/image152.png)
 
 - the **KSeF Invoice (Preview)** page opens with the KSeF document data that will be included in the XML file. The **Actions → XML** menu contains the following actions:
 
@@ -2178,15 +2181,15 @@ To check the KSeF document before posting:
 
 - **Verify XML** - checks whether the XML file complies with the FA(3) structure schema.
 
-<img src="images/Localization-for-Poland_User-Manual/image153.png" />
+![](./images/Localization-for-Poland_User-Manual/image153.png)
 
 The **Preview** action opens the **KSeF Document Preview** window with the invoice visualization generated from the XML file data. This is an auxiliary visualization - only the XML file is the legally binding document. The visualization can be saved as a PDF file with the **Download PDF** button at the bottom of the window.
 
-<img src="images/Localization-for-Poland_User-Manual/image154.png" />
+![](./images/Localization-for-Poland_User-Manual/image154.png)
 
 The verification does not run automatically during the posting preview - you must run it manually with the **Verify XML** action. If the file is correct, the system displays the message “Verification OK!”.
 
-<img src="images/Localization-for-Poland_User-Manual/image155.png" />
+![](./images/Localization-for-Poland_User-Manual/image155.png)
 
 If the file contains errors, the system displays an error message describing the affected element. In this case, close the preview, correct the data on the sales invoice or in its source (e.g. **Company Information**, the customer card, **KSeF Setup**) and then run **Preview Posting** again.
 
@@ -2198,9 +2201,9 @@ Verification before posting does not replace verification in KSeF. After the doc
 
 If the **Edit Document Processing Method Allowed** option is enabled in **KSeF Setup**, then on the sales invoice or posted sales invoice that has not yet been sent to KSeF, the **KSeF Document Processing** field includes the **Skip in KSeF** option. This option allows the document to be excluded from the KSeF sending process.
 
-<img src="images/Localization-for-Poland_User-Manual/image156.png" />
+![](./images/Localization-for-Poland_User-Manual/image156.png)
 
-<img src="images/Localization-for-Poland_User-Manual/image157.png" />
+![](./images/Localization-for-Poland_User-Manual/image157.png)
 
 It is also possible to define the document processing method on the customer card. For a selected customer, it can be specified that documents should be skipped in KSeF. In this case, the **Skip in KSeF** option is automatically applied to all invoices issued for that customer.
 
@@ -2222,7 +2225,7 @@ The **Podmiot2K** section:
 
 - ensures compliance of the document with the requirements of the KSeF FA(3) structure.
 
-<img src="images/Localization-for-Poland_User-Manual/image158.png" />
+![](./images/Localization-for-Poland_User-Manual/image158.png)
 
 ##### ***Issuing customer data correction for KSeF***
 
@@ -2272,22 +2275,22 @@ The list view allows quick verification of document statuses and includes, among
 
 - **Customer No. / Customer Name / Customer Address / Customer Country Code** – customer identification data.
 
-<img src="images/Localization-for-Poland_User-Manual/image159.png" />
+![](./images/Localization-for-Poland_User-Manual/image159.png)
 
 This view allows monitoring all invoices reported to KSeF in one place, controlling their statuses, and identifying documents that require sending.
 
 If a document has status **Validation Error**, it means that the document did not pass validation.\
 The error description can be viewed by opening the document on the **KSeF – Invoice** page, in the **Error Details** section.
 
-<img src="images/Localization-for-Poland_User-Manual/image160.png" />
+![](./images/Localization-for-Poland_User-Manual/image160.png)
 
-<img src="images/Localization-for-Poland_User-Manual/image161.png" />
+![](./images/Localization-for-Poland_User-Manual/image161.png)
 
 #### KSeF - Invoice List – QR Code II
 
 On the **KSeF – Invoice List** page, an additional action **Generate QR Code II for Work Date** is available. This action allows generating **QR Code II** for all KSeF documents at once, based on the work date.
 
-<img src="images/Localization-for-Poland_User-Manual/image162.png" />
+![](./images/Localization-for-Poland_User-Manual/image162.png)
 
 If an invoice does not have a **KSeF ID** (offline mode), it must be printed manually.\
 Otherwise, the document would be sent without the **QR Code II**.
@@ -2302,7 +2305,7 @@ Before sending documents as a batch for the first time, check the setting of the
 
 When this field is enabled, the ZIP archive sent in a batch session is saved in the database. The archive contains the XML file of each invoice in the package and can later be downloaded from the **KSeF Batch Files** page. Information about the package itself and its parts is saved regardless of this setting.
 
-<img src="images/Localization-for-Poland_User-Manual/image163.png" />
+![](./images/Localization-for-Poland_User-Manual/image163.png)
 
 To send documents as a batch:
 
@@ -2310,15 +2313,15 @@ To send documents as a batch:
 
 - choose the **Send as Batch** action,
 
-<img src="images/Localization-for-Poland_User-Manual/image164.png" />
+![](./images/Localization-for-Poland_User-Manual/image164.png)
 
 - wait for the processing to complete - the **Processing Invoice Data** window remains open during this process, do not close it,
 
-<img src="images/Localization-for-Poland_User-Manual/image165.png" />
+![](./images/Localization-for-Poland_User-Manual/image165.png)
 
 - when processing is complete, the system displays a message with the result. If all documents have been accepted, the following message appears: “All documents have been sent as a batch and UPO downloaded successfully.”.
 
-<img src="images/Localization-for-Poland_User-Manual/image166.png" />
+![](./images/Localization-for-Poland_User-Manual/image166.png)
 
 Documents accepted by KSeF receive a **KSeF ID,** just as they do when sent individually. However, the **KSeF Reference No.** field is not populated for documents sent as a batch. Therefore, if this field is empty on a document sent as part of a batch, this is expected behavior..
 
@@ -2330,15 +2333,15 @@ Batch sessions are shown on the **KSeF Session Management** page with the **Batc
 
 **→ KSeF Connection Setup → Session Management**
 
-<img src="images/Localization-for-Poland_User-Manual/image167.png" />
+![](./images/Localization-for-Poland_User-Manual/image167.png)
 
 The **KSeF Batch Files** page showsinformation including the session reference number, the environment, the package creation date and the upload completion date, the number of invoices and the number of parts and uploaded parts. To view the details of individual parts, choose **Navigate** → **Batch Parts**.
 
-<img src="images/Localization-for-Poland_User-Manual/image168.png" />
+![](./images/Localization-for-Poland_User-Manual/image168.png)
 
 The **Download Batch File** action on the **Home** tab allows you to download the ZIP archive containing the XML files of the invoices sent in the package. The archive is available if the **Store Batch File** field was enabled at the time of sending.
 
-<img src="images/Localization-for-Poland_User-Manual/image169.png" />
+![](./images/Localization-for-Poland_User-Manual/image169.png)
 
 ### Automatic Sending of Documents to KSeF
 
@@ -2525,7 +2528,7 @@ In the module for receiving and processing documents from KSeF, the system enabl
 
 To be able to download purchase invoices from KSeF, it is necessary to first configure the connection settings on the **KSeF Connection Setup** page. The generated authorization token must be pasted there. In the **Receiving** section, it is required to indicate for which entity invoices will be retrieved. For purchase invoices, **Entity 2 (Podmiot 2)** must be selected.
 
-<img src="images/Localization-for-Poland_User-Manual/image170.png" />
+![](./images/Localization-for-Poland_User-Manual/image170.png)
 
 In the **Initial Sync Days** field, there is an option to specify the number of days from which synchronization should start during the first document download. This makes it possible to define how many days back the system will check and retrieve purchase invoices from KSeF. The **Query Page Size** field specifies how many documents will be retrieved and checked during a single API call. If the field is set to the value **0**, the default number of **100** documents is used.
 
@@ -2533,13 +2536,13 @@ In the **Initial Sync Days** field, there is an option to specify the number of 
 
 To send a request to retrieve invoices from KSeF, go to the **E-Document Services** page and select the **Receive** action.
 
-<img src="images/Localization-for-Poland_User-Manual/image171.png" />
+![](./images/Localization-for-Poland_User-Manual/image171.png)
 
 Alternatively, you can use the **E-Documents** menu and select **Receive KSeF Documents**. In both cases, the system starts the communication process with KSeF and retrieves available documents according to the connection settings and the synchronization range defined in the configuration.
 
-<img src="images/Localization-for-Poland_User-Manual/image172.png" />
+![](./images/Localization-for-Poland_User-Manual/image172.png)
 
-<img src="images/Localization-for-Poland_User-Manual/image173.png" />
+![](./images/Localization-for-Poland_User-Manual/image173.png)
 
 Downloaded documents will be visible on the **Inbound E-Documents** page.
 
@@ -2561,25 +2564,25 @@ The **Package Import Mode** field specifies how the downloaded package is proces
 
 The **Package Import Up To Date/Time** field is populated automatically by the system. It shows the date and time up to which invoices were imported during the most recent package import.
 
-<img src="images/Localization-for-Poland_User-Manual/image174.png" />
+![](./images/Localization-for-Poland_User-Manual/image174.png)
 
 The package import is started with the **Receive KSeF Documents in parcels** action, available on the **E-Documents** page (**Home** tab), on the e-document card (in the **Receive KSeF Documents** action menu) and on the **E-Document Services** page.
 
-<img src="images/Localization-for-Poland_User-Manual/image175.png" />
+![](./images/Localization-for-Poland_User-Manual/image175.png)
 
 After running the action, specify the date range in the **From Date/Time** and **To Date/Time** fields in the **Import KSeF Package** window. If the **To Date/Time** field is left blank, the system imports all invoices available in KSeF from the start date and time up to the time when the import request is sent.
 
-<img src="images/Localization-for-Poland_User-Manual/image176.png" />
+![](./images/Localization-for-Poland_User-Manual/image176.png)
 
 When the import is complete, the system displays a summary: the number of processed packages, the number of invoices in the packages, the number of new e-documents, the number of invoices imported previously and the number of invoices skipped because of a missing XML file. Invoices that have already been imported as e-documents are not created again.
 
-<img src="images/Localization-for-Poland_User-Manual/image177.png" />
+![](./images/Localization-for-Poland_User-Manual/image177.png)
 
 Each import is registered on the **KSeF Package Imports** page together with the export reference number, status, start and end dates and the date range it covered. On this page, you can also start a new import with the **Import Package** action and use the **Navigate** tab to go to the related **E-Documents**.
 
 **→ KSeF Package Imports**
 
-<img src="images/Localization-for-Poland_User-Manual/image178.png" />
+![](./images/Localization-for-Poland_User-Manual/image178.png)
 
 The created e-documents are processed in the same way as documents retrieved using the **Receive** action, as described in the Processing purchase invoices section.
 
@@ -2589,23 +2592,23 @@ After opening a selected document from the **Inbound E-Documents** page, the use
 
 This view displays the key **header data** taken from the invoice, such as: document number, KSeF number, issue date, due date, net amount, gross amount, currency code, vendor number and name, as well as the **received purchase document line data**.
 
-<img src="images/Localization-for-Poland_User-Manual/image179.png" />
+![](./images/Localization-for-Poland_User-Manual/image179.png)
 
 To process the entire invoice - both the header and the lines - it is necessary to create mappings that link line descriptions to the appropriate general ledger accounts using the **Map Text to Account** function.
 
- <img src="images/Localization-for-Poland_User-Manual/image180.png" />
+ ![](./images/Localization-for-Poland_User-Manual/image180.png)
 
 If any of the invoice lines are not mapped correctly, an error will appear during document processing and will be displayed in the **Error Messages** section.
 
-<img src="images/Localization-for-Poland_User-Manual/image181.png" />
+![](./images/Localization-for-Poland_User-Manual/image181.png)
 
 Next, select **Reprocess Document**. If no errors are detected during reprocessing, the system will create a purchase invoice based on the processed e‑document.
 
-<img src="images/Localization-for-Poland_User-Manual/image182.png" />
+![](./images/Localization-for-Poland_User-Manual/image182.png)
 
 After successful processing, the document status is automatically changed to **“Processed”**. In the document view, a link to the created purchase invoice will also appear, containing the completed header information and invoice lines.
 
-<img src="images/Localization-for-Poland_User-Manual/image183.png" /> 
+![](./images/Localization-for-Poland_User-Manual/image183.png) 
 
 ##### ***Corrections with “Before/After” Lines – Behavior during KSeF import***
 
@@ -2641,15 +2644,15 @@ the solution includes a mechanism that omits document lines when creating the pu
 
 To create only the purchase invoice header without the lines, select **Create Purchase Document** on the e‑document. After selecting this option, you will be able to choose the document type - **Purchase Invoice**, **Purchase Order** or **Purchase Credit Memo**. Once the selection is confirmed, the system will create a document with the header information filled in. Invoice lines are skipped and are not processed within this mode.
 
-<img src="images/Localization-for-Poland_User-Manual/image184.png" /> 
+![](./images/Localization-for-Poland_User-Manual/image184.png) 
 
-<img src="images/Localization-for-Poland_User-Manual/image185.png" /> 
+![](./images/Localization-for-Poland_User-Manual/image185.png) 
 
 #### Automatic Creation of Purchase Document Headers
 
 For large volumes of incoming documents, manually creating a header for each document becomes inefficient. To automate this process, specify how imported documents should be processed on the **KSeF Setup** page:
 
-<img src="images/Localization-for-Poland_User-Manual/image186.png" />
+![](./images/Localization-for-Poland_User-Manual/image186.png)
 
 The following options are available in the **Processing Inbound Documents** field:
 
@@ -2661,7 +2664,7 @@ The following options are available in the **Processing Inbound Documents** fiel
 
 If purchase documents should be created automatically only for selected vendors, choose the By Vendor Setup option. Then, on the relevant vendor card, set the **Create KSeF Headers** field to **Automatic**:
 
-<img src="images/Localization-for-Poland_User-Manual/image187.png" />
+![](./images/Localization-for-Poland_User-Manual/image187.png)
 
 To automatically create purchase document headers for documents that have already been imported, select the Create Purchase Documents action on the E-Documents page.
 
@@ -2671,19 +2674,19 @@ Purchase document headers are created according to the settings above if the **A
 
 On the e-document, the **Preview** option is available, which allows visualization of the KSeF invoice based on data from the structured XML invoice. Additionally, the user can display the XML file itself.
 
-<img src="images/Localization-for-Poland_User-Manual/image188.png" />
+![](./images/Localization-for-Poland_User-Manual/image188.png)
 
 #### KSeF Preview on Purchase Invoice
 
 PDF preview of KSeF document is also available from the Purchase Invoice page. To open it, go to the Prepare section and select **KSeF Preview**.
 
-<img src="images/Localization-for-Poland_User-Manual/image189.png" />
+![](./images/Localization-for-Poland_User-Manual/image189.png)
 
 #### KSeF Preview on Posted Purchase Invoice
 
 On the Posted Purchase Invoice page, go to the Invoice section and select KSeF Preview.
 
-<img src="images/Localization-for-Poland_User-Manual/image190.png" />
+![](./images/Localization-for-Poland_User-Manual/image190.png)
 
 #### Monitoring KSeF Documents Imports
 
@@ -2695,13 +2698,13 @@ To improve the reliability of the KSeF document synchronization process and faci
 
 To enable KSeF import logging, go to the KSeF Setup page and set the Log E-Document Import field to True. After this option is enabled, the system records detailed information about the process of importing documents from KSeF.
 
-<img src="images/Localization-for-Poland_User-Manual/image191.png" />
+![](./images/Localization-for-Poland_User-Manual/image191.png)
 
 ##### ***KSeF Receive Log***
 
 A new page, KSeF Receive Log, has been added to allow users to review and analyze document synchronization activities.
 
-<img src="images/Localization-for-Poland_User-Manual/image192.png" />
+![](./images/Localization-for-Poland_User-Manual/image192.png)
 
 The following information is recorded for each operation:
 
@@ -2787,7 +2790,7 @@ The field: **Partner 3 Internal ID** on the Customer Card is used to store the c
 
 The value from this field is transferred to the NSEI into the **\<Podmiot3\>** section.
 
-<img src="images/Localization-for-Poland_User-Manual/image193.png" />
+![](./images/Localization-for-Poland_User-Manual/image193.png)
 
 #### Incorrect Active Sessions
 
@@ -2823,15 +2826,15 @@ These reports work on similar principles - they provide a summary of turnover an
 
 **→ Customer statement of transactions and balances**
 
-<img src="images/Localization-for-Poland_User-Manual/image194.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image194.png)
 
-<img src="images/Localization-for-Poland_User-Manual/image195.png" alt="A screenshot of a computer screen Description automatically generated" />
+![A screenshot of a computer screen Description automatically generated](./images/Localization-for-Poland_User-Manual/image195.png)
 
 **→ Vendor Balance Sheet**
 
-<img src="images/Localization-for-Poland_User-Manual/image196.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image196.png)
 
-<img src="images/Localization-for-Poland_User-Manual/image197.png" alt="A close-up of a document Description automatically generated" />
+![A close-up of a document Description automatically generated](./images/Localization-for-Poland_User-Manual/image197.png)
 
 #### Importing currency exchange rates from the NBP (Polish National Bank)
 
@@ -2845,17 +2848,17 @@ All currencies entered into the system appear in the window.
 
 - To see the details of a currency, select the desired currency (click on the line of the currency) and select the View option on the ribbon. To edit - the Edit option, or in the currency line click on the pencil icon, which introduces the editing option.
 
-  <img src="images/Localization-for-Poland_User-Manual/image198.png" alt="Obraz zawierający tekst, Czcionka, linia, numer Opis wygenerowany automatycznie" />
+  ![Obraz zawierający tekst, Czcionka, linia, numer Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image198.png)
 
 - The currency card provide a description of the currencies, their codes, account numbers of realized and unrealized gains and losses, rounding accuracy and much more.
 
-  <img src="images/Localization-for-Poland_User-Manual/image199.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie" />
+  ![Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image199.png)
 
 - To see the history of exchange rates for a given currency, select the line of the selected currency (hover over it with the cursor) and select ***Exchange Rates*** on the ribbon under ***Home***. Then, sorting them in descending order, you will get a list of exchange rates for the selected currency from the current day to the oldest.
 
-  <img src="images/Localization-for-Poland_User-Manual/image200.png" alt="Obraz zawierający tekst, Czcionka, numer, linia Opis wygenerowany automatycznie" />
+  ![Obraz zawierający tekst, Czcionka, numer, linia Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image200.png)
 
-  <img src="images/Localization-for-Poland_User-Manual/image201.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, Równolegle Opis wygenerowany automatycznie" />
+  ![Obraz zawierający tekst, zrzut ekranu, numer, Równolegle Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image201.png)
 
 - If we do not have an up-to-date list of exchange rates in the system, we can update it by selecting Exchange ***Rate Service*** or ***'...' on the*** ribbon and running the ***Update NBP Exchange Rate*** function.
 
@@ -2863,13 +2866,13 @@ All currencies entered into the system appear in the window.
 
 - After the operation is completed, the system will inform us in a message that the import of courses has been completed.
 
-  <img src="images/Localization-for-Poland_User-Manual/image202.png" alt="Obraz zawierający tekst, Czcionka, numer, linia Opis wygenerowany automatycznie" />
+  ![Obraz zawierający tekst, Czcionka, numer, linia Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image202.png)
 
-  <img src="images/Localization-for-Poland_User-Manual/image203.png" alt="Obraz zawierający tekst, Czcionka, linia, zrzut ekranu Opis wygenerowany automatycznie" />
+  ![Obraz zawierający tekst, Czcionka, linia, zrzut ekranu Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image203.png)
 
 It is also possible to set up a job queue that will automatically update currency rates based on NBP data. To do this, you will need create a new job queue entry to run 72271786 - EXW EX Imp. Curr. Exch. Rates codeunit.
 
-<img src="images/Localization-for-Poland_User-Manual/image204.png" alt="Obraz zawierający tekst, zrzut ekranu, Czcionka, linia Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, Czcionka, linia Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image204.png)
 
 #### Annual depreciation plan
 
@@ -2881,9 +2884,9 @@ In order to plan depreciation allowances for the year, it is possible to generat
 
 In the settings before generating the report, you need to specify the year you want the report to cover. In addition, in the ***Filter: Fixed Asset*** tab we can use appropriate filters to personalize the report. Among other things, we can generate a depreciation schedule for one fixed asset or several fixed assets - filtering by their number and separating the individual numbers with a vertical line.
 
-<img src="images/Localization-for-Poland_User-Manual/image205.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image205.png)
 
-<img src="images/Localization-for-Poland_User-Manual/image206.png" alt="A screenshot of a calendar Description automatically generated" />
+![A screenshot of a calendar Description automatically generated](./images/Localization-for-Poland_User-Manual/image206.png)
 
 ### VAT – Maintenance and reporting
 
@@ -2895,7 +2898,7 @@ Verification of VAT status is done for a given vendor or customer from the level
 
 The current status that the vendor has in the entity's books can be checked in the ***Invoicing*** tab, where two fields have been added: ***VAT Status*** and ***VAT Status Date***. They indicate the VAT status of a given vendor as of the date of verification.
 
-<img src="images/Localization-for-Poland_User-Manual/image207.png" alt="A screenshot of a computer Description automatically generated" />
+![A screenshot of a computer Description automatically generated](./images/Localization-for-Poland_User-Manual/image207.png)
 
 To check or update VAT status, select the ***Verify VAT Status*** tab from the ***Home page*** ribbon**.**
 
@@ -2905,7 +2908,7 @@ The VAT status verification functionality is also available from the purchase an
 
 It is possible to configure a job queue based on code unit EXW PLX VAT Status Verify Vend. which will automatically verify vendor vat status based on the settings:
 
-<img src="images/Localization-for-Poland_User-Manual/image208.png" alt="A screenshot of a computer Description automatically generated" />
+![A screenshot of a computer Description automatically generated](./images/Localization-for-Poland_User-Manual/image208.png)
 
 Similarly, you can verify **Customer VAT Status**. However, there is no way to automate this process.
 
@@ -2919,17 +2922,17 @@ To carry out the verification, go to the vendor card and then enter the Bank Acc
 
 To start, select the ***Verify Bank Account*** function.
 
-<img src="images/Localization-for-Poland_User-Manual/image209.png" alt="Obraz zawierający tekst, zrzut ekranu, linia, numer Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, linia, numer Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image209.png)
 
 The **Last Verification Date** field will suggest the current date, and the **Last Status** field will show the verification status. The basic status is Unverified, while after verification it may change to Notified, Not Reported or Not Applicable depending on the result of verification.
 
 The user can check the bank account verification history by opening the ***Bank Account Verification Register.*** A list of performed actions with their date and status will be displayed.
 
-<img src="images/Localization-for-Poland_User-Manual/image210.png" alt="A screenshot of a computer Description automatically generated" />
+![A screenshot of a computer Description automatically generated](./images/Localization-for-Poland_User-Manual/image210.png)
 
 Similarly to the solution for verifying the VAT status of a vendor, it is possible to set up a job queue, whose task will be to automatically verify the status of the vendor bank account. When and at what intervals this will take place depends on the settings on the card of job queue. Codeunit responsible for this is EXW PLX VTR Verify Vend. Bank.
 
-<img src="images/Localization-for-Poland_User-Manual/image211.png" alt="A screenshot of a computer Description automatically generated" />
+![A screenshot of a computer Description automatically generated](./images/Localization-for-Poland_User-Manual/image211.png)
 
 Analogously, **Customer Bank Accounts** can be verified. However, there is no way to automate this process there.
 
@@ -2945,7 +2948,7 @@ The first step is to go to **Purchases and Payables Setup** and assign the appro
 
 **→ Purchases & Payables Setup → Number series → VIES Statement Nos.**
 
-<img src="images/Localization-for-Poland_User-Manual/image212.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image212.png)
 
 The next step is to go to ***VAT Posting Setup***, where the user should indicate for which combinations of ***VAT Bus. Posting Groups*** and ***VAT Prod. Posting Groups*** the entries should be added to the Sales (***EU Sales***), Purchases (***EU Purchases***) or Services (***EU Services***) table in the VIES Statement.
 
@@ -2959,7 +2962,7 @@ This mechanism is consistent with VAT-EU reporting requirements and the validati
 
 **→ VAT Posting Setup**
 
-<img src="images/Localization-for-Poland_User-Manual/image213.png" alt="Obraz zawierający tekst, numer, zrzut ekranu, Równolegle Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, numer, zrzut ekranu, Równolegle Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image213.png)
 
 ##### ***Inclusion of Transactions in the VAT-EU Declaration***
 
@@ -2975,7 +2978,7 @@ To generate a VIES Statement, use search function to go to the ***VIES Statement
 
 **→ VIES Statement**
 
-<img src="images/Localization-for-Poland_User-Manual/image214.png" alt="Obraz zawierający tekst, Czcionka, numer, linia Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, Czcionka, numer, linia Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image214.png)
 
 On the statement, select how it would be generated:
 
@@ -2989,15 +2992,15 @@ On the statement, select how it would be generated:
 
 - **Year** - specifies the year of data taken for the declaration
 
-  <img src="images/Localization-for-Poland_User-Manual/image215.png" alt="Obraz zawierający tekst, linia, Czcionka, numer Opis wygenerowany automatycznie" />
+  ![Obraz zawierający tekst, linia, Czcionka, numer Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image215.png)
 
 After the initial configuration of the statement, select ***Actions -\> Create statement lines***.
 
-<img src="images/Localization-for-Poland_User-Manual/image216.png" alt="Obraz zawierający tekst, linia, Czcionka, numer Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, linia, Czcionka, numer Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image216.png)
 
 The system retrieves data from VAT entries for the specified period and assigns it to the appropriate declaration lines. The data is presented by country, enabling user to verify it before submission.
 
-<img src="images/Localization-for-Poland_User-Manual/image217.png" alt="A screenshot of a computer Description automatically generated" />
+![A screenshot of a computer Description automatically generated](./images/Localization-for-Poland_User-Manual/image217.png)
 
 Once correctness verified use ***Release*** button from the Actions tab and generate an XML file using the ***Create XML File*** button.
 
@@ -3009,7 +3012,7 @@ The functionality has been extended to support the generation of an XML file for
 
 On the VIES Statement Header page, user can select Correction in the Statement Type field. Once the statement has been prepared and released, an XML file can be generated using the Create XML File action available in the Actions menu.
 
-<img src="images/Localization-for-Poland_User-Manual/image218.png" />
+![](./images/Localization-for-Poland_User-Manual/image218.png)
 
 The generated XML file complies with the requirements for VAT-UE correction reporting and can be used for electronic submission to the tax authority.
 
@@ -3017,7 +3020,7 @@ The generated XML file complies with the requirements for VAT-UE correction repo
 
 To ensure the correct presentation of corrected values, two additional columns are available in the Delivery of Goods and Purchase of Goods sections:
 
-<img src="images/Localization-for-Poland_User-Manual/image219.png" />
+![](./images/Localization-for-Poland_User-Manual/image219.png)
 
 **Amount (LCY) Before** - displays the original transaction amount reported before the correction was made.
 
@@ -3035,11 +3038,11 @@ This is a functionality that makes it easy to set up new and update existing con
 
 After creating a new customer or vendor or to update an existing one, you need to fill in the VAT number in the ***Invoicing** tab on the* card of the respective vendor, and then go to the function in the ***Home*** tab on the ribbon at the top, where you select the action ***Get data from REGON service***.
 
-<img src="images/Localization-for-Poland_User-Manual/image220.png" alt="A screenshot of a computer Description automatically generated" />
+![A screenshot of a computer Description automatically generated](./images/Localization-for-Poland_User-Manual/image220.png)
 
 A new window appears on the screen with the address data of the recognized vendor or customer. After acceptance with the ***OK*** button, the system will ask whether to update the customer/vendor data. After re-approval, the system will update the vendor's card with the data downloaded from the REGON service.
 
-<img src="images/Localization-for-Poland_User-Manual/image221.png" alt="A screenshot of a computer Description automatically generated" />
+![A screenshot of a computer Description automatically generated](./images/Localization-for-Poland_User-Manual/image221.png)
 
 ##### ***Incidental contractors***
 
@@ -3073,10 +3076,10 @@ To properly configure the system, you must first complete the setup of Microsoft
 
 **→ VAT Reports Configuration**
 
-<img src="images/Localization-for-Poland_User-Manual/image222.png" alt="A screenshot of a computer AI-generated content may be incorrect." />
+![A screenshot of a computer AI-generated content may be incorrect.](./images/Localization-for-Poland_User-Manual/image222.png)
 
 After preparing the report for the selected period, choose **Create File**, then provide the necessary data to correctly generate the file, i.e. declaration type, tax office code and contact details of the person generating the document.
 
-<img src="images/Localization-for-Poland_User-Manual/image223.png" alt="A screenshot of a computer AI-generated content may be incorrect." />
+![A screenshot of a computer AI-generated content may be incorrect.](./images/Localization-for-Poland_User-Manual/image223.png)
 
 After selecting OK, the file will be downloaded to the user's device.

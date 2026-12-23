@@ -18,8 +18,11 @@
 **Desenvolvida pela Arquiconsult**
 
 <figure>
-<img src="images/Localization-for-Brazil_Installation-Manual/image1.png" />
+
+![](./images/Localization-for-Brazil_Installation-Manual/image1.png)
+
 <figcaption><p>Microsoft Dynamics 365 Business Central</p></figcaption>
+
 </figure>
 
 companial.com
@@ -62,21 +65,21 @@ Para iniciar a instalação da Localização para o Brasil, entre no ambiente do
 
 Localize o nome do “Environment” desse ambiente. Esse nome está disponível ao acessar “?” e, em seguida, a página “Help & Support” do aplicativo Business Central:
 
-<img src="images/Localization-for-Brazil_Installation-Manual/image2.png" alt="A screenshot of a computer AI-generated content may be incorrect." />
+![A screenshot of a computer AI-generated content may be incorrect.](./images/Localization-for-Brazil_Installation-Manual/image2.png)
 
 O local onde o nome do ambiente pode ser encontrado está destacado na imagem a seguir:
 
-<img src="images/Localization-for-Brazil_Installation-Manual/image3.png" alt="A close-up of a message AI-generated content may be incorrect." />
+![A close-up of a message AI-generated content may be incorrect.](./images/Localization-for-Brazil_Installation-Manual/image3.png)
 
 Para instalar o aplicativo Localization for Brazil, localize-o em Microsoft AppSource apps:
 
 e clique na ação “Install App”:
 
-<img src="images/Localization-for-Brazil_Installation-Manual/image4.png" />
+![](./images/Localization-for-Brazil_Installation-Manual/image4.png)
 
 Revise cuidadosamente as informações apresentadas na página de instalação e selecione o ambiente identificado correspondente. Quando estiver tudo pronto, clique em “Install” para iniciar o processo de instalação. Após a conclusão da instalação e a confirmação de que ela foi bem-sucedida, você poderá fechar a janela do navegador.
 
-<img src="images/Localization-for-Brazil_Installation-Manual/image5.png" />
+![](./images/Localization-for-Brazil_Installation-Manual/image5.png)
 
 ### Ativação da chave de licença
 
@@ -86,15 +89,15 @@ Após instalar a extensão Localization for Brazil, acesse o ambiente do Busines
 
 Na extensão Localization for Brazil, acesse a página “Localization Optional Features”:
 
-<img src="images/Localization-for-Brazil_Installation-Manual/image6.png" />
+![](./images/Localization-for-Brazil_Installation-Manual/image6.png)
 
 habilite o recurso por meio da ação “Turn On”:
 
-<img src="images/Localization-for-Brazil_Installation-Manual/image7.png" />
+![](./images/Localization-for-Brazil_Installation-Manual/image7.png)
 
 e clique no botão “Yes”:
 
-<img src="images/Localization-for-Brazil_Installation-Manual/image8.png" />
+![](./images/Localization-for-Brazil_Installation-Manual/image8.png)
 
 #### Período de avaliação
 
@@ -110,51 +113,51 @@ Para ativar a licença, é necessário validá-la, inserir a chave de licença d
 
 1.  Acesse a página “Extension Management”:
 
-<img src="images/Localization-for-Brazil_Installation-Manual/image9.png" />
+![](./images/Localization-for-Brazil_Installation-Manual/image9.png)
 
 2.  Pesquise e selecione o aplicativo Companial License Management.
 
-<img src="images/Localization-for-Brazil_Installation-Manual/image10.png" />
+![](./images/Localization-for-Brazil_Installation-Manual/image10.png)
 
 3.  Habilite “Allow HttpClient Requests” para o aplicativo:
 
-<img src="images/Localization-for-Brazil_Installation-Manual/image11.png" />
+![](./images/Localization-for-Brazil_Installation-Manual/image11.png)
 
 4.  Depois que “HttpClient Requests” estiver habilitado, acesse a página “Companial Licenses”:
 
-<img src="images/Localization-for-Brazil_Installation-Manual/image12.png" />
+![](./images/Localization-for-Brazil_Installation-Manual/image12.png)
 
 Clique na ação “Validate License”:
 
-<img src="images/Localization-for-Brazil_Installation-Manual/image13.png" />
+![](./images/Localization-for-Brazil_Installation-Manual/image13.png)
 
 A janela “End User License Agreement” será exibida. Revise as condições, marque “I accept the terms and conditions” e clique em OK:
 
-<img src="images/Localization-for-Brazil_Installation-Manual/image14.png" />
+![](./images/Localization-for-Brazil_Installation-Manual/image14.png)
 
 Insira a chave de licença recebida na notificação de onboarding:
 
-<img src="images/Localization-for-Brazil_Installation-Manual/image15.png" />
+![](./images/Localization-for-Brazil_Installation-Manual/image15.png)
 
 O registro a seguir será criado na página “Companial Licenses”:
 
-<img src="images/Localization-for-Brazil_Installation-Manual/image16.png" />
+![](./images/Localization-for-Brazil_Installation-Manual/image16.png)
 
 Clique na ação “User Assignments”:
 
-<img src="images/Localization-for-Brazil_Installation-Manual/image17.png" />
+![](./images/Localization-for-Brazil_Installation-Manual/image17.png)
 
 A página “App User Assignment” será exibida. Clique em “Add All Users”:
 
-<img src="images/Localization-for-Brazil_Installation-Manual/image18.png" />
+![](./images/Localization-for-Brazil_Installation-Manual/image18.png)
 
 A lista App User Assignment será preenchida com os usuários disponíveis, e uma mensagem de notificação exibirá o número de usuários adicionados.
 
-<img src="images/Localization-for-Brazil_Installation-Manual/image19.png" />
+![](./images/Localization-for-Brazil_Installation-Manual/image19.png)
 
 Selecione o registro do usuário e clique em “Enable/Disable License”.
 
-<img src="images/Localization-for-Brazil_Installation-Manual/image20.png" />
+![](./images/Localization-for-Brazil_Installation-Manual/image20.png)
 
 O usuário estará habilitado. Depois que os usuários forem atribuídos, eles terão acesso às funcionalidades da extensão.
 
@@ -166,15 +169,15 @@ Para atualizar manualmente a Localização para o Brasil para a versão mais rec
 
 Acesse o Centro de Administração do Business Central e selecione o ambiente no qual a Localização para o Brasil está instalada:
 
-<img src="images/Localization-for-Brazil_Installation-Manual/image21.png" alt="A screenshot of a computer AI-generated content may be incorrect." />
+![A screenshot of a computer AI-generated content may be incorrect.](./images/Localization-for-Brazil_Installation-Manual/image21.png)
 
 *Observação: é sempre altamente recomendável realizar a atualização e os testes em um ambiente Sandbox antes de atualizar o ambiente de Produção.*
 
 Em seguida, acesse “Apps” -\> “Manage Apps” e selecione “App Type: Global”:
 
-<img src="images/Localization-for-Brazil_Installation-Manual/image22.png" />
+![](./images/Localization-for-Brazil_Installation-Manual/image22.png)
 
-<img src="images/Localization-for-Brazil_Installation-Manual/image23.png" alt="A screenshot of a computer AI-generated content may be incorrect." />
+![A screenshot of a computer AI-generated content may be incorrect.](./images/Localization-for-Brazil_Installation-Manual/image23.png)
 
 Localize a extensão Localization for Brazil na lista de aplicativos instalados. Se houver uma atualização disponível, selecione Localization for Brazil e escolha a ação “Update”. Siga as instruções exibidas na tela para concluir o processo de atualização.
 

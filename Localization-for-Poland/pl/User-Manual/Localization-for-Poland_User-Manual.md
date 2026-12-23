@@ -1,8 +1,11 @@
 # Polska Lokalizacja – Podręcznik użytkownika
 
 <figure>
-<img src="images/Localization-for-Poland_User-Manual/CompanialLogo.png" />
+
+![](./images/Localization-for-Poland_User-Manual/CompanialLogo.png)
+
 <figcaption><p>Microsoft Dynamics 365 Business Central</p></figcaption>
+
 </figure>
 
 companial.com
@@ -177,7 +180,7 @@ Dokument "Polska Lokalizacja dla Microsoft Dynamics 365 Business Central" jest p
 
 W celu umożliwienia korzystania z przygotowanych modyfikacji zostały stworzone specjalne zestawy uprawnień. Każdy zestaw pokrywa pewien obszar z zakresu Polskiej funkcjonalności. 
 
-<img src="images/Localization-for-Poland_User-Manual/image2.png" alt="Obraz zawierający tekst, Czcionka, numer, linia Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, Czcionka, numer, linia Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image2.png)
 
 - **EXW ALL** – zawiera wszystkie uprawnienia potrzebne do korzystania z Polskiej funkcjonalności (jak zestaw SUPER)
 
@@ -215,7 +218,7 @@ Aby włączyć funkcję, użytkownik musi posiadać jeden z poniższych zestawó
 
 Aby zarządzać funkcjami, przejdź do strony Polska lokalizacja - zarządzanie funkcjami.
 
-<img src="images/Localization-for-Poland_User-Manual/image3.png" alt="A screenshot of a computer AI-generated content may be incorrect." />
+![A screenshot of a computer AI-generated content may be incorrect.](./images/Localization-for-Poland_User-Manual/image3.png)
 
 1. Wyjaśnienie wyświetlanych pól:
 
@@ -287,9 +290,9 @@ Dodatkowa funkcjonalność w Microsoft Dynamics 365 Business Central to możliwo
 
 - ***Księgowanie na podstawie szczegółowych zapisów różnic kursowych -*** jest polem opcjonalnym, które należy ustawić jednorazowo podczas wdrożenia systemu. Zaznaczenie tego pola skutkuje księgowaniem różnic kursowych do tabeli ***Szczegółowych zapisów różnic kursowych***, czyli listy, która w szczegółowy sposób wskazuje naliczone kwoty różnic i informacje z czego one wynikają. Brak zaznaczenia tego pola powoduje, że system księguje różnice kursowe na podstawie standardowej listy ***Zapisów księgi kont bankowych***, co z kolei może skutkować brakiem szczegółowości zapisów i utrudnioną analizą obliczonych różnic.
 
-<img src="images/Localization-for-Poland_User-Manual/image4.png" alt="Pole tekstowe" />
+![Pole tekstowe](./images/Localization-for-Poland_User-Manual/image4.png)
 
-<img src="images/Localization-for-Poland_User-Manual/image5.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image5.png)
 
 ### Kalkulacja, księgowanie i raportowanie różnic kursowych
 
@@ -299,7 +302,7 @@ Do kalkulacji, księgowania i generowania raportu różnic kursowych służy fun
 
 - ***Raport różnic kursowych –*** podgląd i księgowanie skalkulowanych różnic kursowych. Różnice są obliczane w oparciu o metodę wyceny FIFO. System bierze pod uwagę kurs, po którym zostały zaksięgowane środki wchodzące na rachunek bankowy (kurs wejściowy) oraz kurs, po którym został zaksięgowany przelew wychodzący środków (kurs wyjściowy).
 
-<img src="images/Localization-for-Poland_User-Manual/image6.png" alt="Obraz zawierający tekst, linia, Czcionka, numer Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, linia, Czcionka, numer Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image6.png)
 
 **Przed uruchomieniem raportu, który automatycznie jest** zafiltrowany do wybranego konta bankowego, należy **wskazać daty** dla których ma zostać wygenerowany raport.  
 
@@ -314,15 +317,15 @@ Dzieje się tak, ponieważ niezaksięgowane korekty sprzed tego okresu zostały 
 
 **Jeśli użytkownik uruchomi raport ponownie bez wskazania daty początkowej**, raport pokaże **tylko transakcje z jednego dnia**, czyli z **daty końcowej**.
 
-<img src="images/Localization-for-Poland_User-Manual/image7.png" />
+![](./images/Localization-for-Poland_User-Manual/image7.png)
 
 Przed zaksięgowaniem dokumentu istnieje możliwość zweryfikowania poprawności wygenerowanych zapisów za pomocą funkcji **Podgląd księgowania**.
 
-<img src="images/Localization-for-Poland_User-Manual/image8.png" />
+![](./images/Localization-for-Poland_User-Manual/image8.png)
 
 Po zaksięgowaniu różnic kursowych pojawiają się one w raporcie oraz w tabeli **Zapisy kursów wymiany**.
 
-<img src="images/Localization-for-Poland_User-Manual/image9.png" />
+![](./images/Localization-for-Poland_User-Manual/image9.png)
 
 Raport różnic kursowych można wygenerować w systemie, wydrukować go lub wyeksportować do pliku. 
 
@@ -358,7 +361,7 @@ Funkcjonalność umożliwia kalkulację różnic kursowych, powstałych na otwar
 
 - ***Podgląd księgowania*** – pole jest zaznaczane wówczas, gdy użytkownik chce w sposób próbny sprawdzić, jak system naliczy różnice kursowe; po jego zaznaczeniu i uruchomieniu raportu generuje się symulacja zapisów z kalkulacji różnic, nie powstają jednak żadne księgowania na kontach.
 
-<img src="images/Localization-for-Poland_User-Manual/image10.png" alt="A screenshot of a computer AI-generated content may be incorrect." />
+![A screenshot of a computer AI-generated content may be incorrect.](./images/Localization-for-Poland_User-Manual/image10.png)
 
 Uruchomienie raportu następuje poprzez wybranie ***OK.*** 
 
@@ -370,7 +373,7 @@ Oprócz księgowań na planie kont, system tworzy także zapisy w **Rejestrze ko
 
 **→ Rejestry korekty kursu wymiany** 
 
-<img src="images/Localization-for-Poland_User-Manual/image11.png" alt="Obraz zawierający tekst, Czcionka, numer, linia Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, Czcionka, numer, linia Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image11.png)
 
 ### Zestawienie obrotów i sald kont Księgi Głównej
 
@@ -380,15 +383,15 @@ Wszystkie trzy raporty działają na podobnych zasadach – stanowią zestawieni
 
 **→ Zestawienie obrotów i sald K/G**
 
-<img src="images/Localization-for-Poland_User-Manual/image12.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, oprogramowanie Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, numer, oprogramowanie Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image12.png)
 
 **→ Obroty i saldo K/G**
 
-<img src="images/Localization-for-Poland_User-Manual/image13.png" alt="A table with numbers and lines Description automatically generated with medium confidence" />
+![A table with numbers and lines Description automatically generated with medium confidence](./images/Localization-for-Poland_User-Manual/image13.png)
 
 Dodatkowo istnieje możliwość zestawienia obrotów i sald w układzie opartym na planie kont. Należy uzupełnić daty początku i końca. Funkcjonalność ta umożliwia również przesłanie danych do Excela. Listę i sumy można filtrować według różnych kryteriów. Ponieważ w oknie tym przedstawione są konta w układzie zestawienia obrotów i sald, kolumny nie mają podsumowań. 
 
-<img src="images/Localization-for-Poland_User-Manual/image14.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, Równolegle Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, numer, Równolegle Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image14.png)
 
 ### Bilans/Rachunek Zysków i Strat
 
@@ -396,7 +399,7 @@ Podstawowym narzędziem dla sprawozdawczości finansowej jest funkcjonalność B
 
 W celu skonfigurowania raportów finansowych należy poprawnie określić typ konta. Jest to możliwe po przejściu na ***Plan Kont***, a następnie na kartotekę odpowiedniego konta. W tym miejscu należy wybrać, czy konto ma się zawierać w ***Bilansie*** czy w ***Rachunku wyników***. 
 
-<img src="images/Localization-for-Poland_User-Manual/image15.png" alt="Obraz zawierający tekst, linia, numer, Wykres Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, linia, numer, Wykres Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image15.png)
 
 **→ Bilans**
 
@@ -404,11 +407,11 @@ Dodana modyfikacja pozwala skonfigurować bilans w oparciu o tylko zapisy kredyt
 
 W celu poprawnego skonfigurowania bilansu należy przejść na ***Raporty Finansowe*** i wybrać ***Bilans***.
 
-<img src="images/Localization-for-Poland_User-Manual/image16.png" alt="Obraz zawierający tekst, numer, oprogramowanie, linia Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, numer, oprogramowanie, linia Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image16.png)
 
 **→ Definicje → Definicje wiersza**
 
-<img src="images/Localization-for-Poland_User-Manual/image17.png" alt="Obraz zawierający tekst, linia, Czcionka, zrzut ekranu Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, linia, Czcionka, zrzut ekranu Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image17.png)
 
 Zostaną wtedy wyświetlone informacje w jaki sposób wyliczane są wartości w poszczególnych wierszach. Należy wybrać: 
 
@@ -428,25 +431,25 @@ Zostaną wtedy wyświetlone informacje w jaki sposób wyliczane są wartości w 
 
 - ***Dostawca kredyt* -** określa saldo transakcji z dostawcami, wyświetla kwotę kredyt
 
-<img src="images/Localization-for-Poland_User-Manual/image18.png" alt="Obraz zawierający tekst, linia, numer, zrzut ekranu Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, linia, numer, zrzut ekranu Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image18.png)
 
 Modyfikować również można definicję kolumn.
 
-<img src="images/Localization-for-Poland_User-Manual/image19.png" alt="Obraz zawierający tekst, linia, Czcionka, numer Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, linia, Czcionka, numer Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image19.png)
 
 Można skonfigurować, jak ma się nazywać kolumna – ***Nagłówek kolumny, Typ kolumny,*** ***Typ zapisu księgi*** czy ***Typ kwoty***.
 
-<img src="images/Localization-for-Poland_User-Manual/image20.png" alt="Obraz zawierający tekst, zrzut ekranu, linia, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, linia, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image20.png)
 
 Po prawidłowym skonfigurowaniu ***Bilansu*** można wrócić na stronę ***Raportu finansowego*** i dzięki funkcji ***Oblicz ponownie*** przeliczyć sumy na raporcie, które pokażą użytkownikowi wynik skonfigurowanego bilansu.
 
-<img src="images/Localization-for-Poland_User-Manual/image21.png" alt="Obraz zawierający tekst, linia, zrzut ekranu, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, linia, zrzut ekranu, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image21.png)
 
 **→ Rachunek zysku i strat**
 
 Drugim obligatoryjnym sprawozdaniem jest ***Rachunek zysków i strat***. Do niego brane będą konta księgi głównej określone typem ***Rachunek wyników***. Proces jego tworzenia jest podobny do Bilansu. Po przejściu na Raporty finansowe należy wybrać ***RZIS***, a w kolejnych krokach zdefiniować definicję kolumn oraz wierszy. Po ponownym obliczeniu ukaże się wyliczony ***Rachunek zysków i strat***. 
 
-<img src="images/Localization-for-Poland_User-Manual/image22.png" alt="Obraz zawierający tekst, linia, numer, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, linia, numer, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image22.png)
 
 ### Szablony dzienników zapasów
 
@@ -454,11 +457,11 @@ Funkcjonalność ta przypisuje ustawioną ***Główną grupę księgową*** do w
 
 **→ Instancje dzienników zapasów**
 
-<img src="images/Localization-for-Poland_User-Manual/image23.png" />
+![](./images/Localization-for-Poland_User-Manual/image23.png)
 
 **→ Dziennik zapasów**
 
-<img src="images/Localization-for-Poland_User-Manual/image24.png" alt="Obraz zawierający tekst, zrzut ekranu, linia, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, linia, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image24.png)
 
 ## VAT – obsługa i sprawozdawczość
 
@@ -476,7 +479,7 @@ W zakładce ***Data VAT*** znajdują się pola 
 
 - ***Dozwolona data VAT do*** wskazuje datę końcową zdefiniowanego okresu, w którym dozwolone będzie księgowanie VAT. Próba zaksięgowania VAT poza tym okresem spowoduje pojawienie się błędu podczas księgowania i uniemożliwi zrobienie tego księgowania.
 
-<img src="images/Localization-for-Poland_User-Manual/image25.png" alt="Obraz zawierający tekst, zrzut ekranu, Czcionka, linia Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, Czcionka, linia Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image25.png)
 
 Pole ***Data VAT*** zostało dodane zarówno dla wprowadzanych nowych faktur sprzedażowych, faktur zakupowych, jak również w dziennikach, gdzie tworzone są zapisy na kontach K/G, kontach nabywców i dostawców.
 
@@ -486,7 +489,7 @@ Po zaksięgowaniu transakcji, ***Data VAT*** jest przenoszona do ***Zapisów VAT
 
 Oprócz ***Daty VAT*** w ***Zapisach VAT*** dodano także pola dotyczące kontrahenta: nazwa, adres, kod pocztowy, miasto. Wszystkie te dane są widoczne w generowanym później ***Rejestrze VAT Sprzedaży i Zakupu***.
 
-<img src="images/Localization-for-Poland_User-Manual/image26.png" alt="Obraz zawierający tekst, numer, Czcionka, linia Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, numer, Czcionka, linia Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image26.png)
 
 **→ Rejestr VAT Sprzedaży i Zakupu**
 
@@ -494,15 +497,15 @@ Wybierając zakres dat generujemy ***Rejestr VAT Sprzedaży i Zakupu*** dla zada
 
 Jest to podstawowy raport do kalkulacji kwoty podatku VAT należnego i naliczonego za wybrany okres rozliczeniowy. Aby dostosować raport do wymagań polskiej Ustawy o podatku od towarów i usług w raporcie możliwe jest filtrowanie rejestru VAT według daty rozliczenia VAT (***Data VAT***). Ponadto, w zakładce ***Filtr: Zapis VAT*** możemy ustawiać wydruk raportu według wielu innych filtrów, m.in. kod kraju, gosp. grupa księgowa VAT czy też gł. tow. grupa księgowa VAT. W zakładce ***Ogólne*** wybieramy czy chcemy wygenerować raport dla sprzedaży, zakupu, czy też obu rodzajów transakcji. W raporcie wyświetlana jest kwota podstawy VAT, kwota VAT, kwota VAT niezrealizowanego oraz szczegółowe informacje o nabywcy lub dostawcy dla każdego dokumentu.
 
-<img src="images/Localization-for-Poland_User-Manual/image27.png" alt="Obraz zawierający tekst, zrzut ekranu, Czcionka, numer Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, Czcionka, numer Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image27.png)
 
-<img src="images/Localization-for-Poland_User-Manual/image28.png" alt="A screenshot of a document Description automatically generated" />
+![A screenshot of a document Description automatically generated](./images/Localization-for-Poland_User-Manual/image28.png)
 
 ### Data wykonania usługi/dostawy towaru
 
 Stosując się do przepisów polskiego prawa na fakturach dokumentujących sprzedaż należy umieszczać datę dokonania dostawy towarów lub wykonania usługi. W systemie Microsoft Dynamics 365 Business Central data ta została dodana do kartotek dokumentów zakupu oraz sprzedaży oraz do wydruków dokumentów, a także jest przenoszona do **Rejestru VAT**. Dodatkowo istnieje możliwość wskazania ustawień, które będą pobierały kurs wymiary waluty bądź automatycznie ustawiały datę VAT względem daty wykonania usługi/dostawy towaru.
 
-<img src="images/Localization-for-Poland_User-Manual/image29.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image29.png)
 
 ### Szczegółowe zapisy VAT
 
@@ -530,7 +533,7 @@ W ***Szczegółowych Zapisach VAT*** należy zwrócić uwagę przede wszystkim n
 
 - ***Nr zapisu VAT –*** określa numer zapisu powiązanego dla tego konkretnego zapisu VAT.
 
-<img src="images/Localization-for-Poland_User-Manual/image30.png" alt="A screenshot of a computer Description automatically generated" />
+![A screenshot of a computer Description automatically generated](./images/Localization-for-Poland_User-Manual/image30.png)
 
 ### Mechanizm Odwrotnego Obciążenia VAT
 
@@ -554,7 +557,7 @@ Aby możliwe było poprawne zaksięgowanie faktur zakupu dotyczących wewnątrzw
 
 - Dzięki powyższym ustawieniom system podczas księgowania dokumentu/wiersza dziennika utworzy dwa wiersze VAT: należny i naliczony. Oba zapisy VAT widoczne będą także w **Rejestrze VAT**.
 
-<img src="images/Localization-for-Poland_User-Manual/image31.png" alt="Obraz zawierający tekst, numer, linia, zrzut ekranu Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, numer, linia, zrzut ekranu Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image31.png)
 
 #### Księgowanie
 
@@ -586,9 +589,9 @@ Aby możliwe było księgowanie wyłącznie podatku VAT na podstawie dokumentu z
 
 Należy zdefiniować właściwą kombinację Gospodarczej grupy księgowej VAT i Gł. towarowej grupy księgowej VAT, dla której w polu ***Typ kalkulacji VAT*** będzie wybrana opcja **Pełny VAT**, natomiast konto K/G wybrane w polu ***Konto naliczonego VAT*** będzie miało przypisaną Gł. towarową grupę księgową VAT taką samą jak ta, która użyta została w definiowanych właśnie ustawieniach. 
 
-<img src="images/Localization-for-Poland_User-Manual/image32.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, Równolegle Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, numer, Równolegle Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image32.png)
 
-<img src="images/Localization-for-Poland_User-Manual/image33.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, Równolegle Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, numer, Równolegle Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image33.png)
 
 #### Księgowanie
 
@@ -654,7 +657,7 @@ System ponadto posiada kontrolę księgowania VAT – jeśli aktywowana jest fun
 
 **→ Ustawienia VAT**
 
-<img src="images/Localization-for-Poland_User-Manual/image34.png" alt="Obraz zawierający tekst, linia, Czcionka, numer Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, linia, Czcionka, numer Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image34.png)
 
 Aby umożliwić użytkownikom korzystanie z tej modyfikacji na **Ustawieniach VAT** należy włączyć opcję **Korzystaj z przełożonego VAT**.
 
@@ -666,13 +669,13 @@ Należy również skonfigurować dedykowane konta do przełożonego VATu w karto
 
 - Konto przełożonego naliczonego VAT
 
-<img src="images/Localization-for-Poland_User-Manual/image35.png" alt="Obraz zawierający tekst, zrzut ekranu, linia, diagram Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, linia, diagram Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image35.png)
 
 #### Księgowanie
 
 Zarówno w dokumentach sprzedaży jak i zakupu pole **Przełożony VAT** jest widoczne w nagłówku. Jeśli zostanie zaznaczone VAT będzie traktowany jako przełożony i księgowany na kontach uzupełnionych w ustawieniach księgowych VAT. 
 
-<img src="images/Localization-for-Poland_User-Manual/image36.png" alt="A screenshot of a computer Description automatically generated" />
+![A screenshot of a computer Description automatically generated](./images/Localization-for-Poland_User-Manual/image36.png)
 
 ### Arkusz przełożonego VAT
 
@@ -680,7 +683,7 @@ W sytuacji, gdy już faktura jest zaksięgowana i użytkownik chce przełożyć 
 
 **→ Arkusz przełożonego VAT**
 
-<img src="images/Localization-for-Poland_User-Manual/image37.png" alt="Obraz zawierający tekst, linia, numer, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, linia, numer, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image37.png)
 
 Wybierz wiersz faktury, którego VAT ma zostać przełożony i użyj funkcji ***Aktywuj przełożony VAT***, a następnie wybierz ***Datę księgowania***. Znacznik ***Przełożony VAT*** zaznaczy się w wybranym wierszu, wartość z ***Podstawy VAT*** przejdzie do ***Podstawy przełożonego VAT***, a wartość z ***Kwoty VAT*** przesunie się do ***Kwoty przełożonego VAT.***
 
@@ -688,17 +691,17 @@ Dodatkowo, dzięki polom **Dok. z przeł. VAT otwarty** oraz **Data rozl. dok. z
 
 Przed opłaceniem:
 
-<img src="images/Localization-for-Poland_User-Manual/image38.png" />
+![](./images/Localization-for-Poland_User-Manual/image38.png)
 
 Po opłaceniu:
 
-<img src="images/Localization-for-Poland_User-Manual/image39.png" alt="A screenshot of a computer AI-generated content may be incorrect." />
+![A screenshot of a computer AI-generated content may be incorrect.](./images/Localization-for-Poland_User-Manual/image39.png)
 
 **Data rozl. dok. z przeł. VAT** to data zaksięgowania płatności.
 
 W celu zakończenia procesu przełożonego VAT należy skorzystać z funkcji ***Realizuj przełożony VAT***, a następnie wprowadzić ***Nową datę raportowania VAT***. Po potwierdzeniu operacji ***Data VAT*** na zapisach się zaktualizuje.
 
-<img src="images/Localization-for-Poland_User-Manual/image40.png" alt="Obraz zawierający tekst, linia, zrzut ekranu, numer Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, linia, zrzut ekranu, numer Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image40.png)
 
 ### Księgowanie VAT z poziomu dzienników K/G (Kontrahenci Incydentalni)
 
@@ -708,13 +711,13 @@ Utworzona została lista Kontrahentów incydentalnych, którą można uzupełni�
 
 **→ Kontrahenci incydentalni**
 
-<img src="images/Localization-for-Poland_User-Manual/image41.png" />
+![](./images/Localization-for-Poland_User-Manual/image41.png)
 
 W stworzonym wierszu ***Dziennika głównego***, aby wskazać informacje do rejestru VAT należy określić wartość w kolumnie ***Główny typ księgowania***. 
 
 W kolumnie Kwota VAT należy rozwinąć wartość (poprzez przycisk asysty) i uzupełnić dodatkowe informacje, które mają trafić do rejestru VAT. Jeśli użytkownik chce wskazać kontrahenta incydentalnego z listy, należy użyć listy rozwijanej w polu NIP lub wpisać dane kontrahenta manualnie. 
 
-<img src="images/Localization-for-Poland_User-Manual/image42.png" alt="A screenshot of a computer Description automatically generated" />
+![A screenshot of a computer Description automatically generated](./images/Localization-for-Poland_User-Manual/image42.png)
 
 ### Ulga za złe długi
 
@@ -726,7 +729,7 @@ Konfiguracja funkcjonalności polega na przygotowaniu odpowiednich Tow. grup ksi
 
 Na stronie Ustawienia księgowe VAT dodane zostały dwa znaczniki związane z ulgą za złe długi: **Pokaż nr dokumentu zewn. sprzedaży** oraz **Złe długi**. Należy je aktywować przy kombinacjach gosp. grupy księgowej VAT i tow. grupy księgowej VAT związanych z ulgą za złe długi i zmniejszeniem bądź zwiększeniem podatku VAT należnego.
 
-<img src="images/Localization-for-Poland_User-Manual/image43.png" />
+![](./images/Localization-for-Poland_User-Manual/image43.png)
 
 ## Należności i zobowiązania
 
@@ -738,11 +741,11 @@ W ustawieniach VAT została dodana funkcja, która wymusza na użytkownikach wyp
 
 Należy włączyć opcję Obowiązkowa data wpływu dokumentu.
 
-<img src="images/Localization-for-Poland_User-Manual/image44.png" alt="Obraz zawierający tekst, zrzut ekranu, linia, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, linia, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image44.png)
 
 Gdy ta opcja jest włączona system nie pozwoli zaksięgować dokumentu zakupu bez uzupełnionej ***Daty wpływu dokumentu***.
 
-<img src="images/Localization-for-Poland_User-Manual/image45.png" alt="A screenshot of a computer Description automatically generated" />
+![A screenshot of a computer Description automatically generated](./images/Localization-for-Poland_User-Manual/image45.png)
 
 ### Faktury korygujące sprzedaży
 
@@ -776,7 +779,7 @@ Dodatkową funkcjonalnością są ***Przyczyny korekty***, czyli lista edytowaln
 
 Zaksięgowaną fakturę sprzedaży, która nie została jeszcze zapłacona, można anulować lub skorygować bezpośrednio z jej karty. Na karcie ***Strona główna***, w menu ***Koryguj***, dostępne są akcje ***Koryguj*** i ***Anuluj***. Obie akcje tworzą fakturę korygującą sprzedaży, która odwraca fakturę pierwotną, i od razu ją księgują. Użytkownik nie otwiera tej faktury korygującej przed zaksięgowaniem, więc nie wskazuje na niej przyczyny korekty.
 
-<img src="images/Localization-for-Poland_User-Manual/image46.png" />
+![](./images/Localization-for-Poland_User-Manual/image46.png)
 
 Przyczyna korekty jest elementem wymaganym w strukturze KSeF dla faktury korygującej. Aby dla takiej korekty można było wygenerować dokument KSeF, Polska Lokalizacja automatycznie uzupełnia w nim przyczynę korekty wartością „Korekta”. Nie trzeba niczego ustawiać.
 
@@ -784,7 +787,7 @@ Przyczyna korekty jest elementem wymaganym w strukturze KSeF dla faktury koryguj
 
 Na stronie ***KSeF - Faktura***, w części ***Korekta***, pole ***Przyczyna korekty*** ma wartość „Korekta”.
 
-<img src="images/Localization-for-Poland_User-Manual/image47.png" />
+![](./images/Localization-for-Poland_User-Manual/image47.png)
 
 Jeżeli korekta wymaga innej przyczyny, na przykład typu DANE przy korekcie danych nabywcy, należy użyć akcji ***Utwórz fakturę korygującą*** z tego samego menu. Akcja tworzy fakturę korygującą bez księgowania, więc przed zaksięgowaniem można wybrać właściwą przyczynę korekty w części ***Szczegóły korekty***
 
@@ -804,15 +807,15 @@ Fakturę korygującą można też utworzyć na stronie listy Zaksięgowane faktu
 
 - W części ***Szczegóły korekty*** należy zaznaczyć pole ***Korekta***, wybrać ***Typ, Numer*** (faktury pierwotnej, do której odnosi się korekta), a także ***Kod,*** który wskazuje na przyczynę korekty.
 
-<img src="images/Localization-for-Poland_User-Manual/image48.png" alt="A screenshot of a computer Description automatically generated" />
+![A screenshot of a computer Description automatically generated](./images/Localization-for-Poland_User-Manual/image48.png)
 
 - W kolejnym kroku należy przejść do funkcjonalności ***Pobierz wiersze Przed/Po***, znajdującej się na wstążce w zakładce ***Strona główna***.
 
-<img src="images/Localization-for-Poland_User-Manual/image49.png" alt="A screenshot of a computer Description automatically generated" />
+![A screenshot of a computer Description automatically generated](./images/Localization-for-Poland_User-Manual/image49.png)
 
 - Następnie w nowo otwartym oknie dialogowym należy wybrać funkcję „***Pobierz wiersze korekty***”.
 
-<img src="images/Localization-for-Poland_User-Manual/image50.png" alt="Obraz zawierający tekst, zrzut ekranu, Czcionka, numer Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, Czcionka, numer Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image50.png)
 
 - W oknie ***Wiersze korekty sprzedaży*** pojawiają się po dwa wierze do każdego wiersza z pierwotnej faktury sprzedaży: wiersz ***Przed***, który pozostaje bez zmian, oraz wiersz ***Po***, na którym należy odpowiednio skorygować dane, zgodnie wprowadzoną wcześniej przyczyną korekty (na przykład ilość czy kwota). Wprowadzone zmiany zatwierdzamy przyciskiem ***OK***.
 
@@ -832,19 +835,19 @@ Fakturę korygującą można też utworzyć na stronie listy Zaksięgowane faktu
 
 W przypadku korekty sprzedaży części, jeżeli zmianie nie ulega ilość ani wartość, wiersze korekty nie generują się. Jeżeli użytkownik chce, aby takie wiersze pojawiły się na dokumencie, należy na stronie **Ustawienia sprzedaży i należności** włączyć znacznik „**Zawsze twórz wiersze korekty**”.
 
-<img src="images/Localization-for-Poland_User-Manual/image51.png" />
+![](./images/Localization-for-Poland_User-Manual/image51.png)
 
 Wiersze korekty sprzedaży (zmianie nie uległa ani ilość, ani cena jednostkowa):
 
-<img src="images/Localization-for-Poland_User-Manual/image52.png" />
+![](./images/Localization-for-Poland_User-Manual/image52.png)
 
 Wiersze dokumentu bez włączonego znacznika:
 
-<img src="images/Localization-for-Poland_User-Manual/image53.png" />
+![](./images/Localization-for-Poland_User-Manual/image53.png)
 
 Wiersze dokumentu z włączonym znacznikiem:
 
-<img src="images/Localization-for-Poland_User-Manual/image54.png" />
+![](./images/Localization-for-Poland_User-Manual/image54.png)
 
 #### ***Korekta danych nabywcy***
 
@@ -860,11 +863,11 @@ Aby wykonać korektę danych nabywcy, zaktualizuj dane na kartotece klienta i ut
 
 Na dokumencie wybierz przyczynę korekty o typie: **DANE**.
 
-<img src="images/Localization-for-Poland_User-Manual/image55.png" />
+![](./images/Localization-for-Poland_User-Manual/image55.png)
 
 Przyczyna ta jest wymagana do prawidłowego wygenerowania sekcji **Podmiot2K** w strukturze KSeF.
 
-<img src="images/Localization-for-Poland_User-Manual/image56.png" />
+![](./images/Localization-for-Poland_User-Manual/image56.png)
 
 Po zaksięgowaniu i wygenerowaniu dokumentu KSeF, system utworzy strukturę XML zawierającą sekcję Podmiot2K, prezentującą dane nabywcy zgodnie z wymaganiami KSeF.
 
@@ -900,9 +903,9 @@ Następnie na dokumencie wybrać przyczynę korekty o typie: **Dodatkowe dane do
 
 Przyczyna korekty tego typu służy do wprowadzania zmian danych opisowych dokumentu innych niż dane nabywcy. W przeciwieństwie do przyczyny korekty typu DANE, nie powoduje ona wygenerowania sekcji Podmiot2K w strukturze KSeF.
 
-<img src="images/Localization-for-Poland_User-Manual/image57.png" />
+![](./images/Localization-for-Poland_User-Manual/image57.png)
 
-<img src="images/Localization-for-Poland_User-Manual/image59.png" />
+![](./images/Localization-for-Poland_User-Manual/image59.png)
 
 Po zaksięgowaniu i wygenerowaniu dokumentu KSeF, system utworzy strukturę XML zawierającą zaktualizowane dane opisowe dokumentu zgodnie z wymaganiami KSeF.
 
@@ -912,11 +915,11 @@ Jeżeli rabat potransakcyjny jest udzielany nabywcy do wszystkich dostaw dokonan
 
 Aby taki dokument został poprawnie zaprezentowany w formie ustrukturyzowanej, na tworzonej korekcie należy wskazać dedykowaną przyczynę korekty o typie **Rabat zbiorczy:**
 
-<img src="images/Localization-for-Poland_User-Manual/image60.png" />
+![](./images/Localization-for-Poland_User-Manual/image60.png)
 
 W celu poprawnej prezentacji w księdze głównej, w Głównych Ustawieniach księgowania należy wskazać **Konto faktury korygującej rabatu** - będzie ono używane w przypadku rabatu dla zapasów:
 
-<img src="images/Localization-for-Poland_User-Manual/image61.png" />
+![](./images/Localization-for-Poland_User-Manual/image61.png)
 
 Na fakturze korygującej sprzedaży należy wybrać właściwą przyczynę korekty, a także wskazać informacje o dokumentach korygowanych:
 
@@ -928,11 +931,11 @@ Na fakturze korygującej sprzedaży należy wybrać właściwą przyczynę korek
 
 - Rabat % korekty lub Rabat kwotowy korekty
 
-<img src="images/Localization-for-Poland_User-Manual/image62.png" />
+![](./images/Localization-for-Poland_User-Manual/image62.png)
 
 Następnie należy pobrać wiersze Przed/Po dla okresu faktur, do których chce się naliczyć rabat, nie wprowadzać w nich modyfikacji i wybrać OK:
 
-<img src="images/Localization-for-Poland_User-Manual/image63.png" />
+![](./images/Localization-for-Poland_User-Manual/image63.png)
 
 Po powrocie na korektę wybrać **Alokuj % rabatu korekty** lub **Alokuj kwotę rabatu korekty** w zależności od tego, jaki rabat chce się udzielić:
 
@@ -942,7 +945,7 @@ Wygenerowane zostaną zbiorcze wiersze faktury korygującej- dla pozycji z zapas
 
 Wygenerowane zostaną zbiorcze wiersze faktury korygującej - dla pozycji z zapasami pod numerem konta K/G wskazanego w ustawieniach:
 
-<img src="images/Localization-for-Poland_User-Manual/image66.png" />
+![](./images/Localization-for-Poland_User-Manual/image66.png)
 
 #### ***Faktury zwiększające (korekty in plus)***
 
@@ -952,7 +955,7 @@ Faktura zwiększająca (korekta in plus) to faktura korygująca sprzedaży, któ
 
 **Na karcie *Ogólne* włącz pole *Pomiń sprawdzanie typu dokumentu*. Pole jest domyślnie ukryte i można je dodać na stronę za pomocą personalizacji. Włączenie parametru pozwala zaksięgować dokument korygujący, który zwiększa wartość faktury pierwotnej, bez blokady wynikającej z kontroli typu dokumentu. Ustawienie wykonuje się jednorazowo i obowiązuje w całej firmie.→ Faktury korygujące sprzedaży**
 
-<img src="images/Localization-for-Poland_User-Manual/image67.png" />
+![](./images/Localization-for-Poland_User-Manual/image67.png)
 
 - Utwórz fakturę korygującą tak, jak opisano w sekcji Faktury korygujące sprzedaży. W części ***Szczegóły korekty*** wskaż ***Typ*** i ***Nr*** dokumentu korygowanego oraz przyczynę korekty.
 
@@ -960,7 +963,7 @@ Faktura zwiększająca (korekta in plus) to faktura korygująca sprzedaży, któ
 
 - Przed zaksięgowaniem upewnij się, że w części Szczegóły korekty, pola***Typ dok. rozliczającego*** i ***Nr dok. rozliczającego*** są puste. Pola te służą do rozliczania dokumentu z innym zapisem klienta, np. faktury korygującej z fakturą pierwotną. Faktura zwiększająca podnosi należność od nabywcy tak samo jak faktura pierwotna, dlatego nie rozlicza się jej z tą fakturą. Jeżeli pola są wypełnione, w polu ***Typ dok. rozliczającego*** wybierz pustą wartość. Pole ***Nr dok. rozliczającego*** powinno wtedy wyczyścić się automatycznie. Jeżeli nadal zawiera wartość, usuń ją ręcznie.
 
-<img src="images/Localization-for-Poland_User-Manual/image68.png" />
+![](./images/Localization-for-Poland_User-Manual/image68.png)
 
 Jeżeli pola rozliczenia pozostaną wypełnione, przy księgowaniu pojawi się komunikat „Wartość pola Dodatni musi być równa „Nie” w tabeli Zapis księgi nabywców…”. W takim przypadku wyczyść pola rozliczenia i zaksięguj dokument ponownie.
 
@@ -972,11 +975,11 @@ W ramach Polskiej Lokalizacji ***Tow. grupa księgowa VAT*** na wierszach faktur
 
 Jeżeli wiersze zamówienia sprzedaży zawierają różne stawki VAT, zaliczka nie może być kompresowana. Na karcie zamówienia, w zakładce **Przedpłata**, znacznik ***Kompresuj przedpłatę*** musi być wyłączony.
 
-<img src="images/Localization-for-Poland_User-Manual/image69.png" />
+![](./images/Localization-for-Poland_User-Manual/image69.png)
 
 Na wydruku faktury końcowej wiersze odliczenia zaliczki prezentowane są ze stawką VAT z faktury zaliczkowej. W tabeli podsumowania VAT kwoty odliczenia zaliczki (ujemne) i kwoty sprzedaży (dodatnie) dla tej samej stawki wykazywane są w osobnych wierszach. Jest to standardowe działanie wydruku.
 
-<img src="images/Localization-for-Poland_User-Manual/image70.png" />
+![](./images/Localization-for-Poland_User-Manual/image70.png)
 
 ### Wydruki dokumentów sprzedaży
 
@@ -984,7 +987,7 @@ Wydruki związane ze sprzedażą w systemie zostały poprawione wizualnie oraz d
 
 Aby przypisać nowe wydruki do poszczególnych typów dokumentów należy przejść do strony **Wybór raportów – sprzedaż**, a następnie wybrać z listy odpowiednie numery ID raportów do odpowiednich typów dokumentów.
 
-<img src="images/Localization-for-Poland_User-Manual/image71.png" alt="Obraz zawierający tekst, Czcionka, linia, numer Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, Czcionka, linia, numer Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image71.png)
 
 ### Wydruk numeru konta K/G na dokumentach sprzedaży
 
@@ -992,11 +995,11 @@ Aby umożliwić użytkownikom decydowanie czy numer konta K/G ma być widoczny n
 
 → **Ustawienia sprzedaży i należności**
 
-<img src="images/Localization-for-Poland_User-Manual/image72.png" />
+![](./images/Localization-for-Poland_User-Manual/image72.png)
 
 Jego aktywacja powoduje, że numer konta K/G będzie widoczny w wierszu dokumentu na wydrukach: faktury pro-forma, zaksięgowanej faktury sprzedaży, zaksięgowanej faktury korygującej sprzedaży oraz zaksięgowanej faktury sprzedaży serwisu.
 
-<img src="images/Localization-for-Poland_User-Manual/image73.png" alt="A blue and white rectangular object with black text AI-generated content may be incorrect." />
+![A blue and white rectangular object with black text AI-generated content may be incorrect.](./images/Localization-for-Poland_User-Manual/image73.png)
 
 ### Uzgodnienie salda nabywcy i Uzgodnienie salda dostawcy
 
@@ -1004,11 +1007,11 @@ Jedną z zasad inwentaryzacji jest uzgodnienie salda należności od odbiorców 
 
 **→ Uzgodnienie salda nabywcy I Uzgodnienie salda dostawcy**
 
-<img src="images/Localization-for-Poland_User-Manual/image74.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image74.png)
 
 **→ Uzgodnienie salda dostawcy**
 
-<img src="images/Localization-for-Poland_User-Manual/image75.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image75.png)
 
 Wybierając „Podgląd” generują nam się raporty z wszystkimi otwartymi pozycjami zaksięgowanymi na koncie kontrahenta na dany dzień uzgodnienia, gotowe do wysłania do kontrahenta w celu potwierdzenia salda.
 
@@ -1022,21 +1025,21 @@ Jej celem jest zapewnienie zgodności z obowiązkami podatkowymi wynikającymi z
 
 Mechanizm można aktywować bezpośrednio na fakturze sprzedaży włączając znacznik ***Mechanizm podzielonej płatności*** znajdujący się w zakładce **Szczegóły faktury**:
 
-<img src="images/Localization-for-Poland_User-Manual/image76.png" />
+![](./images/Localization-for-Poland_User-Manual/image76.png)
 
 Alternatywnie, można go przypisać do wybranych metod płatności poprzez włączenie znacznika ***Mechanizm podzielonej płatności*** dostępnego na stronie **Metody płatności**:
 
-<img src="images/Localization-for-Poland_User-Manual/image77.png" alt="A close-up of a postcard AI-generated content may be incorrect." />
+![A close-up of a postcard AI-generated content may be incorrect.](./images/Localization-for-Poland_User-Manual/image77.png)
 
 Aktywacja znacznika spowoduje automatyczne włączenie się MPP po wybraniu danej metody płatności na fakturze sprzedaży.
 
 Wartość znacznika można zmienić także na **zaksięgowanej fakturze sprzedaży** - jest on widoczny w zakładce **Szczegóły faktury**.
 
-<img src="images/Localization-for-Poland_User-Manual/image78.png" />
+![](./images/Localization-for-Poland_User-Manual/image78.png)
 
 Jeśli mechanizm podzielonej płatności jest włączony na fakturze sprzedaży, to **informacja o tym będzie również widoczna na wydruku** zaksięgowanej faktury sprzedaży w polu ***Metoda płatności***.
 
-<img src="images/Localization-for-Poland_User-Manual/image79.png" alt="A screenshot of a computer AI-generated content may be incorrect." />
+![A screenshot of a computer AI-generated content may be incorrect.](./images/Localization-for-Poland_User-Manual/image79.png)
 
 **Mechanizm podzielonej płatności jest dostępny także na** **fakturach korygujących sprzedaży** i działa w analogiczny sposób jak na fakturach sprzedaży. 
 
@@ -1050,11 +1053,11 @@ W ramach Polskiej Lokalizacji została dodana możliwość wprowadzenia do syste
 
 Należy otworzyć stronę **PKWiU** i uzupełnić ją kodami i opisami zgodnymi z rozporządzeniem Rady Ministrów.
 
-<img src="images/Localization-for-Poland_User-Manual/image80.png" />
+![](./images/Localization-for-Poland_User-Manual/image80.png)
 
 Następnie należy przypisać kody do zapasów na ich kartotekach w polu **Kod PKWiU**.
 
-<img src="images/Localization-for-Poland_User-Manual/image81.png" />
+![](./images/Localization-for-Poland_User-Manual/image81.png)
 
 Tworząc dokument sprzedaży, kod PKWiU pobierze się z kartoteki zapasu i pojawi w kolumnie **Kod PKWiU.** Jeżeli kod nie został uzupełniony wcześniej, można go również wybrać bezpośrednio na dokumencie. Nie spowoduje to jednak automatycznej aktualizacji na kartotece zapasu.
 
@@ -1098,7 +1101,7 @@ Aby rozpocząć uzupełnianie należy kliknąć + w nagłówku strony: 
 
 - **Rozszerzenie pliku JPK** – zawiera znaki, które są dopisywane w nazwach generowanych plików
 
-<img src="images/Localization-for-Poland_User-Manual/image82.png" alt="A screenshot of a computer Description automatically generated" />
+![A screenshot of a computer Description automatically generated](./images/Localization-for-Poland_User-Manual/image82.png)
 
 #### ***Rozszerzenie filtra tekstu i obsługa znaków specjalnych***
 
@@ -1120,15 +1123,15 @@ Aktualna domyślna formuła filtra tekstu w przypadku pozostawienia pustego pola
 
 W tabeli z ustawieniami deklaracji VAT znajdują się rekordy grupujące wartości deklaracji w poszczególne sekcje. Tabela ustawień deklaracji VAT powinna zostać wygenerowana automatycznie podczas instalacji rozszerzenia Polska Lokalizacja. Gdyby jednak tak się nie stało, należy zainicjować domyślne ustawienia poprzez wybór opcji **Wygeneruj słownik ustawień deklaracji**.
 
-<img src="images/Localization-for-Poland_User-Manual/image83.png" alt="Obraz zawierający tekst, zrzut ekranu, linia, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, linia, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image83.png)
 
 #### ***Obsługa kontrahentów zagranicznych i kodów krajów VAT***
 
 Funkcjonalność umożliwia automatyczne ustalanie kodu kraju kontrahenta na potrzeby struktur elektronicznych na podstawie numeru identyfikacji podatkowej (VAT Registration No.). W przypadku kontrahentów zagranicznych system analizuje prefiks numeru VAT i wykorzystuje go jako źródło kodu kraju wykorzystywanego podczas generowania danych podatkowych.
 
-<img src="images/Localization-for-Poland_User-Manual/image84.png" />
+![](./images/Localization-for-Poland_User-Manual/image84.png)
 
-<img src="images/Localization-for-Poland_User-Manual/image85.png" />
+![](./images/Localization-for-Poland_User-Manual/image85.png)
 
 Dzięki temu możliwe jest poprawne rozpoznawanie kraju identyfikacji podatkowej nawet wtedy, gdy kraj adresowy kontrahenta różni się od kraju, w którym został nadany numer VAT.
 
@@ -1144,7 +1147,7 @@ Dzięki temu możliwe jest poprawne rozpoznawanie kraju identyfikacji podatkowej
 
 W sekcji środków trwałych należy wybrać odpowiednią księgę amortyzacji podatkową i bilansową. Ustawienia te są wymagane na potrzeby JPK CIT.
 
-<img src="images/Localization-for-Poland_User-Manual/image86.png" alt="Obraz zawierający tekst, linia, oprogramowanie, numer Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna." />
+![Obraz zawierający tekst, linia, oprogramowanie, numer Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image86.png)
 
 ### Przykłady wymiarów VAT
 
@@ -1156,11 +1159,11 @@ Aby zobaczyć wartości utworzonych kodów, edytować je, usuwać lub dodawać n
 
 Należy zaznaczyć interesujący nas wiersz i na wstążce w opcji ***Wymiar*** wybrać ***Wartości wymiaru***. Wartości wymiaru należy przed pierwszym użyciem uzupełnić kodami VAT zgodnie z obowiązującymi przepisami prawa. W czasie księgowań dokumentów zakupu i sprzedaży, wymiary przenoszą się do zapisów ksiąg, a następnie są przetwarzane i przenoszone do zapisów VAT. Zdefiniowane kody muszą pojawić się w pliku JPK.
 
-<img src="images/Localization-for-Poland_User-Manual/image87.png" />
+![](./images/Localization-for-Poland_User-Manual/image87.png)
 
-<img src="images/Localization-for-Poland_User-Manual/image88.png" alt="Obraz zawierający tekst, linia, numer, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, linia, numer, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image88.png)
 
-<img src="images/Localization-for-Poland_User-Manual/image89.png" alt="Obraz zawierający tekst, zrzut ekranu, linia, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, linia, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image89.png)
 
 ### Grupy księgowe
 
@@ -1168,7 +1171,7 @@ Na potrzeby polskiej funkcjonalności do grup księgowych zostało dodane dodatk
 
 **→ Grupy księgowe nabywców**
 
-<img src="images/Localization-for-Poland_User-Manual/image90.png" alt="Obraz zawierający tekst, numer, linia, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, numer, linia, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image90.png)
 
 W tym miejscu można definiować nowe grupy księgowe nabywców i przypisywać im kody VDEK.
 
@@ -1176,7 +1179,7 @@ Jeśli w przedsiębiorstwie istnieje oddzielna grupa klientów – klienci powi�
 
 Należy pamiętać, że przy tworzeniu nowego nabywcy, w jego kartotece w zakładce **Fakturowanie** należy wybrać grupę księgową nabywcy, dzięki czemu odpowiedni kod VDEK będzie się zaciągał przy wszystkich księgowaniach na tym kliencie w przyszłości.
 
-<img src="images/Localization-for-Poland_User-Manual/image91.png" alt="A screenshot of a computer Description automatically generated" />
+![A screenshot of a computer Description automatically generated](./images/Localization-for-Poland_User-Manual/image91.png)
 
 Analogicznie do grup księgowych nabywców można definiować grupy księgowe dostawców i przypisywać im kody VDEK, które następnie będą się pobierały przy generowaniu plików JPK.
 
@@ -1184,23 +1187,23 @@ Na takiej samej zasadzie kody VDEK przypisywane są dla innych grup księgowych:
 
 **→ Grupy księgowe nabywców**
 
-<img src="images/Localization-for-Poland_User-Manual/image92.png" alt="Obraz zawierający tekst, zrzut ekranu, linia, numer Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, linia, numer Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image92.png)
 
 **→ Główne towarowe grupy księgowe**
 
-<img src="images/Localization-for-Poland_User-Manual/image93.png" />
+![](./images/Localization-for-Poland_User-Manual/image93.png)
 
 **→ Towarowe grupy księgowe VAT**
 
-<img src="images/Localization-for-Poland_User-Manual/image94.png" alt="Obraz zawierający tekst, zrzut ekranu, linia, numer Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, linia, numer Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image94.png)
 
 **→ Główne gospodarcze grupy księgowe**
 
-<img src="images/Localization-for-Poland_User-Manual/image95.png" alt="Obraz zawierający tekst, linia, numer, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, linia, numer, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image95.png)
 
 **→ Gospodarcze grupy księgowe VAT**
 
-<img src="images/Localization-for-Poland_User-Manual/image96.png" alt="Obraz zawierający tekst, zrzut ekranu, linia, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, linia, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image96.png)
 
 ### Ustawienia księgowe VAT
 
@@ -1208,7 +1211,7 @@ W kartotece ustawień księgowych VAT należy przypisać odpowiednie wartości d
 
 **→ Ustawienia księgowe VAT**
 
-<img src="images/Localization-for-Poland_User-Manual/image97.png" alt="Obraz zawierający tekst, numer, Równolegle, zrzut ekranu Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, numer, Równolegle, zrzut ekranu Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image97.png)
 
 - ***Pole sprzedaży w deklaracji*** – w tym polu można przypisać pozycję do konkretnych kolumn części sprzedażowej deklaracji. Przykładowe przypisanie:
 
@@ -1238,7 +1241,7 @@ Podczas generowania pliku JPK istotną rolę odgrywają informacje zawarte w p
 
 - ***Pole sprzedaży w deklaracji i Pole zakupu w deklaracji*** – w tych polach można zmienić przypisanie poszczególnych kwot do kolumn na poziomie zapisu VAT. Na przykład w przypadku błędnego określenia grupy i zaksięgowania zakupu zwykłego, który powinien być w środkach trwałych, w polu ***Raport zakupu*** na wierszu dotyczącym tej faktury należy zmienić przypisany w tej kolumnie kod na taki, który jest właściwy dla środków trwałych.
 
-<img src="images/Localization-for-Poland_User-Manual/image98.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image98.png)
 
 ### Generowanie pliku JPK VAT
 
@@ -1246,7 +1249,7 @@ Pliki JPK VAT generowane są i wysyłane do Urzędu Skarbowego co miesiąc i bez
 
 **→ Ustawienia JPK**
 
-<img src="images/Localization-for-Poland_User-Manual/image99.png" alt="Obraz zawierający tekst, zrzut ekranu, Czcionka, linia Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, Czcionka, linia Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image99.png)
 
 Aby wygenerować plik JPK:
 
@@ -1262,13 +1265,13 @@ Aby wygenerować plik JPK:
 
         - ***Pokaż zagregowany raport*** – tworzona jest symulacja zapisów, które pojawią się w wygenerowanym pliku.
 
-    <img src="images/Localization-for-Poland_User-Manual/image100.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, oprogramowanie Opis wygenerowany automatycznie" />
+    ![Obraz zawierający tekst, zrzut ekranu, numer, oprogramowanie Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image100.png)
 
     - etap 2 – generowanie pliku JPK
 
         - ***Utwórz plik JPK*** – generowany jest plik JPK w oparciu o przeprowadzoną wcześniej aktualizację kodów i symulację raportu.
 
-    <img src="images/Localization-for-Poland_User-Manual/image101.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, oprogramowanie Opis wygenerowany automatycznie" />
+    ![Obraz zawierający tekst, zrzut ekranu, numer, oprogramowanie Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image101.png)
 
     - Złożenie kolejnej deklaracji za ten sam miesiąc / korekty deklaracji
 
@@ -1288,9 +1291,9 @@ Aby wygenerować plik JPK:
 
 <u>Przykładowe zapisy pliku JPK</u>: wygenerowany plik zawiera poszczególne dokumenty wraz z ich numerami, oznaczeniem czy dotyczą zakupu, czy sprzedaży, daty, numery NIP kontrahentów jak również wskazanie do jakiej kolumny trafiły kwoty. Ostatni wiersz jest Nagłówkiem, który zawiera pola z deklaracji VAT. 
 
-<img src="images/Localization-for-Poland_User-Manual/image102.png" alt="A screenshot of a computer Description automatically generated" />
+![A screenshot of a computer Description automatically generated](./images/Localization-for-Poland_User-Manual/image102.png)
 
-<img src="images/Localization-for-Poland_User-Manual/image103.png" alt="Obraz zawierający tekst, zrzut ekranu, numer Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, numer Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image103.png)
 
 ### Archiwizacja plików JPK
 
@@ -1302,7 +1305,7 @@ Zapewnia to możliwość odtworzenia deklaracji, weryfikacji danych oraz analizo
 
 Podczas generowania pliku JPK użytkownik może uzupełnić pole **Opis archiwum**.
 
-<img src="images/Localization-for-Poland_User-Manual/image104.png" />
+![](./images/Localization-for-Poland_User-Manual/image104.png)
 
 Wprowadzenie wartości w tym polu powoduje zapisanie danych w archiwum.
 
@@ -1406,13 +1409,13 @@ W trakcie obliczania raportu, do tabeli zapisów JPK trafiają rekordy, na podst
 
 Dokument deklaracji został podzielony na 5 sekcji: Nagłówek, Sprzedaż, Zakup, Stopka oraz Parametry deklaracji. Rekordy w sekcji Sprzedaż, Zakup i Stopka generowane są na podstawie ustawień deklaracji VAT. Dane w sekcji **Parametry deklaracji** są edytowalne i należy je uzupełnić przed wygenerowaniem pliku XML.
 
-<img src="images/Localization-for-Poland_User-Manual/image105.png" alt="Obraz zawierający tekst, zrzut ekranu, oprogramowanie, Ikona komputerowa Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, oprogramowanie, Ikona komputerowa Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image105.png)
 
-<img src="images/Localization-for-Poland_User-Manual/image106.png" alt="Obraz zawierający tekst, numer, Czcionka, linia Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna." />
+![Obraz zawierający tekst, numer, Czcionka, linia Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image106.png)
 
 Po dokonaniu edycji deklaracji można ją wyeksportować korzystając z funkcji na wstążce Akcje 🡪 Utwórz plik JPK.
 
-<img src="images/Localization-for-Poland_User-Manual/image107.png" alt="Obraz zawierający tekst, Czcionka, zrzut ekranu, linia Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna." />
+![Obraz zawierający tekst, Czcionka, zrzut ekranu, linia Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image107.png)
 
 ### Konfiguracja dla deklaracji JPK_KR_PD oraz JPK_ST_KR
 
@@ -1422,37 +1425,37 @@ Od 1 stycznia 2025 roku weszły w życie przepisy ustawy o CIT, które wprowadza
 
 Tabela ze słownikiem znaczników konta wykorzystywana jest w celu odpowiedniego skategoryzowania kont K/G na potrzeby JPK CIT. Tabela ta generuje się automatycznie podczas instalacji rozszerzenia Polska Lokalizacja. Gdyby jednak tak się nie stało, należy uruchomić funkcję **Wygeneruj słownik znaczników konta**, dostępną na wstążce.
 
-<img src="images/Localization-for-Poland_User-Manual/image108.png" alt="Obraz zawierający tekst, zrzut ekranu, oprogramowanie, Ikona komputerowa Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, oprogramowanie, Ikona komputerowa Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image108.png)
 
 **→ Kartoteka konta K/G**
 
 Klasyfikację konta K/G na potrzeby JPK CIT należy wybrać bezpośrednio na kartotece konta w sekcji **Raportowanie 🡪 JPK KR_PD**.
 
-<img src="images/Localization-for-Poland_User-Manual/image109.png" alt="Obraz zawierający tekst, zrzut ekranu, oprogramowanie, numer Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, oprogramowanie, numer Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image109.png)
 
 **→ Kartoteka środka trwałego**
 
 Na kartotece ŚT można uzupełnić informacje o nabyciu i/lub likwidacji środka trwałego, które nie wynikają bezpośrednio z zapisów księgowych. W przypadku wprowadzenia środka trwałego bilansem otwarcia, w systemie nie ma informacji o rzeczywistej dacie i dokumencie nabycia ŚT. W takim przypadku, konieczne jest uzupełnienie wymaganych informacji w sekcji **JPK** na kartotece ŚT.
 
-<img src="images/Localization-for-Poland_User-Manual/image110.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, oprogramowanie Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, numer, oprogramowanie Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image110.png)
 
 **→ Księga amortyzacji ŚT**
 
 W księdze amortyzacji środka trwałego należy uzupełnić informacje na temat metody i rodzaju amortyzacji środka trwałego.
 
-<img src="images/Localization-for-Poland_User-Manual/image111.png" alt="Obraz zawierający tekst, zrzut ekranu, Czcionka, linia Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, Czcionka, linia Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image111.png)
 
 **→ Klasy ŚT**
 
 Do każdej klasy środka trwałego należy przypisać odpowiedni kod klasy ŚT na potrzeby JPK CIT (Symbol klasyfikacji środków trwałych (KŚT)).
 
-<img src="images/Localization-for-Poland_User-Manual/image112.png" alt="Obraz zawierający tekst, zrzut ekranu, linia, Czcionka Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, linia, Czcionka Zawartość wygenerowana przez sztuczną inteligencję może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image112.png)
 
 **→ Grupy księgowe ŚT**
 
 Każdej grupie księgowej ŚT należy przypisać odpowiedni typ grupy księgowej ŚT na potrzeby JPK CIT.
 
-<img src="images/Localization-for-Poland_User-Manual/image113.png" />
+![](./images/Localization-for-Poland_User-Manual/image113.png)
 
 **→ Kody źródłowe**
 
@@ -1460,7 +1463,7 @@ Czasami konieczne jest wskazanie przyczyny powstania konkretnego zapisu w system
 
 Na potrzeby JPK KR PD dodana została możliwość przypisania kodu źródła oraz domyślnego typu i opisu dokumentu JPK do danego kodu źródłowego. Wartości należy wprowadzić na stronie Kody źródłowe:
 
-<img src="images/Localization-for-Poland_User-Manual/image114.png" />
+![](./images/Localization-for-Poland_User-Manual/image114.png)
 
 Wprowadzone wartości pojawią się w utworzonym pliku JPK KR PD w odpowiednich polach.
 
@@ -1472,7 +1475,7 @@ W pliku JPK_KR_PD (JPK CIT) wszyscy kontrahenci są wykazywani na jednej wspóln
 
 Na karcie Filtry włącz pole ***Dodaj prefix kontrahenta KR PD***.
 
-<img src="images/Localization-for-Poland_User-Manual/image115.png" />
+![](./images/Localization-for-Poland_User-Manual/image115.png)
 
 Gdy pole jest włączone, podczas tworzenia pliku JPK_KR_PD numer kontrahenta w dzienniku (pole D_3) oraz w sekcji Kontrahent (pole T_1) jest poprzedzony literą:
 
@@ -1496,13 +1499,13 @@ Na karcie ***ZOiS*** należy ustawić:
 
 - pole ***Pokaż tylko konta księgowe*** jako wyłączone, aby w zestawieniu były ujęte również konta syntetyczne.
 
-<img src="images/Localization-for-Poland_User-Manual/image116.png" />
+![](./images/Localization-for-Poland_User-Manual/image116.png)
 
 **→ Kartoteka konta K/G**
 
 Konto nadrzędne wskazuje się na kartotece konta, w sekcji ***Raportowanie***, w grupie ***JPK KR_PD***, w polu ***SAFT Parent*** ***Account***. Można wybrać konto typu ***Księgowalne*** lub ***Suma***. Numer wybranego konta trafia do pola S_3 w pliku JPK_KR_PD.
 
-<img src="images/Localization-for-Poland_User-Manual/image117.png" />
+![](./images/Localization-for-Poland_User-Manual/image117.png)
 
 Jeżeli pole ***SAFT Parent*** ***Account*** jest puste, system podpowiada jako konto nadrzędne najbliższe wcześniejsze konto typu ***Początek sumy*** w planie kont.
 
@@ -1518,7 +1521,7 @@ Przykład dla planu kont o strukturze 40 → 400 → 400-01. W pliku JPK_KR_PD w
 
 Oprócz JPK VAT przedsiębiorcy mogą generować inne pliki JPK, na przykład JPK dla ksiąg rachunkowych, magazynu, banku czy faktur. Wówczas, tak jak poprzednio, należy uzupełnić daty oraz wybrać jedną z poniższych opcji. Plik JPK zostanie wygenerowany automatycznie, bez dodatkowych ingerencji. Takie pliki dodatkowe generowane są na żądanie Urzędu Skarbowego.
 
-<img src="images/Localization-for-Poland_User-Manual/image118.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image118.png)
 
 # KSeF
 
@@ -1734,7 +1737,7 @@ Dodatkowe uprawnienia (np. w ramach Usług e‑dokumentów) są wymagane do popr
 
 Strona umożliwia wprowadzenie danych identyfikacyjnych firmy oraz ustawień związanych z integracją z Krajowym Systemem e-Faktur (KSeF). Poprawne wypełnienie pól na tej stronie jest warunkiem prawidłowego działania pozostałych procesów: generowania, wysyłki i odbioru faktur w KSeF.
 
-<img src="images/Localization-for-Poland_User-Manual/image119.png" alt="Obraz zawierający tekst, zrzut ekranu, Czcionka, numer Zawartość wygenerowana przez AI może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, Czcionka, numer Zawartość wygenerowana przez AI może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image119.png)
 
 #### ***Zakładki zawierające dane widoczne w fakturze ustrukturyzowanej***
 
@@ -1776,7 +1779,7 @@ Zakładka ta może zostać uzupełniona danymi kontaktowymi firmy: adresami e‑
 
 Zakładka ta może zostać uzupełniona informacjami, które firma chce wyświetlać w stopce faktury. Mogą to być standardowe informacje umieszczane w stopce wydruku faktury – np. dane rejestrowe firmy, adres strony internetowej itp. KSeF nie narzuca żadnych szczególnych wymagań w tym zakresie.
 
-<img src="images/Localization-for-Poland_User-Manual/image120.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, Równolegle Zawartość wygenerowana przez AI może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, numer, Równolegle Zawartość wygenerowana przez AI może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image120.png)
 
 #### ***Zakładki systemowe KSeF i pola konfiguracyjne***
 
@@ -1862,7 +1865,7 @@ Funkcjonalność umożliwia import własnej wizualizacji zawartej w pliku XLS:
 
 Aby zaimportować plik, wybierz Akcje → **Użyj własnego pliku XSL wizualizacji**
 
-<img src="images/Localization-for-Poland_User-Manual/image121.png" />
+![](./images/Localization-for-Poland_User-Manual/image121.png)
 
 #### ***Dodatkowe informacje w wizualizacji KSeF***
 
@@ -1888,7 +1891,7 @@ Dodatkowo wizualizacja dostępna jest bezpośrednio na dokumencie KSeF (faktury 
 
 Zakładka ta umożliwia zarządzanie użyciem wersji struktur logicznych KSeF zgodnie z wymaganiami Ministerstwa Finansów.
 
-<img src="images/Localization-for-Poland_User-Manual/image122.png" />
+![](./images/Localization-for-Poland_User-Manual/image122.png)
 
 ### Mapowanie stawek VAT KSeF
 
@@ -1902,13 +1905,13 @@ W polu **Stawka VAT KSeF** należy przypisać stawki VAT do odpowiednich kombina
 
 Poprawne przypisanie stawek VAT jest niezbędne, aby generowane faktury były zgodne z wymaganiami KSeF
 
-<img src="images/Localization-for-Poland_User-Manual/image123.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, Równolegle Zawartość wygenerowana przez AI może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, numer, Równolegle Zawartość wygenerowana przez AI może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image123.png)
 
 - Można zdefiniować pola Domyślny status KSeF zakupu oraz Domyślny status KSeF sprzedaży dla odpowiednich kombinacji. Wartość z tych pól będzie stosowana dla dokumentów, dla których status nie został określony. Mogą to być np. dokumenty nieistniejące w KSeF. Dla takich dokumentów można wybrać np. „BFK Faktura poza KSeF” lub „DI Inny dokument”. **Jeśli dokument nie będzie miał przypisanego żadnego statusu KSeF oraz nie będzie posiadał numeru KSeF ID, mogą wystąpić błędy podczas tworzenia deklaracji JPK VAT (SAFT).**
 
 - Aby zdefiniować przepis prawny stanowiący podstawę zwolnienia z VAT i wpływający na uzupełnienie pól P_19_A/B/C w KSeF, jego nazwę należy wprowadzić w odpowiedniej kolumnie dla danej kombinacji w **Ustawieniach księgowych VAT**.
 
-<img src="images/Localization-for-Poland_User-Manual/image124.png" alt="Obraz zawierający tekst, linia, numer, Czcionka Zawartość wygenerowana przez AI może być niepoprawna." />
+![Obraz zawierający tekst, linia, numer, Czcionka Zawartość wygenerowana przez AI może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image124.png)
 
 ### KSeF - odwrotne obciążenie
 
@@ -1942,7 +1945,7 @@ Pole P_18 jest w pełni obsługiwane w strukturze FA(3) KSeF. Polska Lokalizacja
 
 Jeżeli w **Ustawieniach księgowania VAT,** na poziomie kombinacji księgowych VAT, pole „KSeF Reverse Charge” ma wartość *Prawda*, to system respektuje to ustawienie i bezwarunkowo używa go przy generowaniu faktury KSeF.
 
-<img src="images/Localization-for-Poland_User-Manual/image125.png" />
+![](./images/Localization-for-Poland_User-Manual/image125.png)
 
 Oznacza to, że użytkownik może wymusić zachowanie P_18 dla konkretnych scenariuszy.
 
@@ -1968,7 +1971,7 @@ Strona **Kraje/regiony** musi być poprawnie skonfigurowana, aby funkcjonalnoś�
 
 Dla każdego kraju UE znajdującego się na liście należy ustawić odpowiedni kod w kolumnie **Kod kraju/regionu UE**.
 
-<img src="images/Localization-for-Poland_User-Manual/image126.png" />
+![](./images/Localization-for-Poland_User-Manual/image126.png)
 
 ### Konfiguracja kont bankowych i opis mechanizmu
 
@@ -2018,17 +2021,17 @@ Do KSeF zawsze przekazywany jest rachunek faktycznie użyty na fakturze, w tym �
 
 Strona **Usługa e-dokumentu** służy m in. do wyboru ustawień eksportu i importu plików do i z KSeF. Po otwarciu strony należy utworzyć nową usługę do celów **KSeF** poprzez dodanie nowego wiersza.
 
-<img src="images/Localization-for-Poland_User-Manual/image127.png" alt="Obraz zawierający tekst, zrzut ekranu, Czcionka, linia Zawartość wygenerowana przez AI może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, Czcionka, linia Zawartość wygenerowana przez AI może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image127.png)
 
 W polu **Format dokumentu** należy wskazać KSeF FA(3) oraz wybrać KSeF - Polski system e-faktur w polu **Integracja usługi**.
 
-<img src="images/Localization-for-Poland_User-Manual/image128.png" alt="Obraz zawierający tekst, zrzut ekranu, linia, Czcionka Zawartość wygenerowana przez AI może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, linia, Czcionka Zawartość wygenerowana przez AI może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image128.png)
 
 Po wybraniu opcji **Konfiguracja integracji usługi**, możliwy jest wybór środowiska: Testowego, Demo lub Produkcyjnego używając opcji **Środowisko**. Na podstawie wybranego środowiska KSeF automatycznie wybierany jest adres API w pozycji **API Base URL**.
 
 Można też pobrać certyfikaty publiczne za pomocą opcji **Pobierz certyfikaty publiczne**. Nie jest to jednak konieczne na tym etapie, ponieważ jest to jeden z kroków w ramach Kreatora konfiguracji KSeF, co zostało opisane w kolejnych rozdziałach tego podręcznika. Certyfikaty publiczne można pobierać wielokrotnie i są one nadpisywane.
 
-<img src="images/Localization-for-Poland_User-Manual/image129.png" alt="Obraz zawierający tekst, zrzut ekranu, Czcionka, oprogramowanie Zawartość wygenerowana przez AI może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, Czcionka, oprogramowanie Zawartość wygenerowana przez AI może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image129.png)
 
 **→ Usługa e-dokumentu**
 
@@ -2036,7 +2039,7 @@ Na karcie **Importowanie** znajduje się pole **Automatyczne przetwarzanie**. Ok
 
 Jeżeli w polu **Automatyczne przetwarzanie** wybrano wartość **Yes**, system bezpośrednio tworzy z e-dokumentu fakturę zakupu lub zamówienie zakupu, o ile rozpozna dane dokumentu i zmapuje jego wiersze. Jeżeli wybrano wartość **No**, system tworzy tylko e-dokument, a dokument zakupu tworzy się w kolejnym kroku, zgodnie z opisem w sekcji Przetwarzanie faktur zakupu.
 
-<img src="images/Localization-for-Poland_User-Manual/image130.png" />
+![](./images/Localization-for-Poland_User-Manual/image130.png)
 
 Pole **Automatyczne przetwarzanie** działa niezależnie od ustawień automatycznego tworzenia nagłówków dokumentów zakupu na stronie **Ustawienia KSeF** i na kartotece dostawcy (pole **Utwórz nagłówki KSeF**), opisanych w sekcji Automatyczne tworzenie nagłówków dokumentów zakupu. Jeżeli dokumenty zakupu mają być tworzone wyłącznie zgodnie z tymi ustawieniami, w polu **Automatyczne przetwarzanie** należy wybrać wartość **No**.
 
@@ -2044,11 +2047,11 @@ Pole **Automatyczne przetwarzanie** działa niezależnie od ustawień automatycz
 
 Aby poprawnie korzystać z funkcjonalności KSeF, które wymagają certyfikatu KSeF, certyfikat musi zostać najpierw wygenerowany w Aplikacji Podatnika KSeF, z nadaniem mu nazwy oraz hasła.
 
-<img src="images/Localization-for-Poland_User-Manual/image131.png" alt="Obraz zawierający tekst, zrzut ekranu, Czcionka, numer Zawartość wygenerowana przez AI może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, Czcionka, numer Zawartość wygenerowana przez AI może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image131.png)
 
 Po wygenerowaniu certyfikatu należy go pobrać. Zostaną pobrane dwa pliki - jeden w formacie .crt oraz drugi w formacie .key.
 
-<img src="images/Localization-for-Poland_User-Manual/image132.png" alt="Obraz zawierający tekst, Czcionka, linia, zrzut ekranu Zawartość wygenerowana przez AI może być niepoprawna." />
+![Obraz zawierający tekst, Czcionka, linia, zrzut ekranu Zawartość wygenerowana przez AI może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image132.png)
 
 **\*Poniższe kroki powinny być wykonywane przez administratora IT lub z jego pomocą.**
 
@@ -2058,11 +2061,11 @@ Po wygenerowaniu certyfikatu należy go pobrać. Zostaną pobrane dwa pliki - je
 
 - Jeśli **OpenSSL** jest już zainstalowany, należy otworzyć narzędzie **Windows PowerShell**.
 
-<img src="images/Localization-for-Poland_User-Manual/image133.png" alt="Obraz zawierający tekst, zrzut ekranu, oprogramowanie, Czcionka Zawartość wygenerowana przez AI może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, oprogramowanie, Czcionka Zawartość wygenerowana przez AI może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image133.png)
 
 - Po otwarciu narzędzia **Windows PowerShell** użytkownik będzie mógł wprowadzać polecenia.
 
-<img src="images/Localization-for-Poland_User-Manual/image134.png" alt="Obraz zawierający tekst, zrzut ekranu, Czcionka Zawartość wygenerowana przez AI może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, Czcionka Zawartość wygenerowana przez AI może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image134.png)
 
 - Aby poprawnie przekonwertować certyfikat, należy wpisać odpowiednie polecenie w narzędziu, a następnie nacisnąć ENTER:
 
@@ -2076,33 +2079,33 @@ Po wygenerowaniu certyfikatu należy go pobrać. Zostaną pobrane dwa pliki - je
 
 - <u>Należy pamiętać, że podczas wpisywania hasła nie będzie ono widoczne w żadnej formie</u>: ani jako litery, cyfry czy znaki specjalne, ani jako kropki, gwiazdki czy inne symbole, które zwykle pojawiają się w polach wprowadzania hasła.
 
-<img src="images/Localization-for-Poland_User-Manual/image135.png" alt="Obraz zawierający tekst, Czcionka, zrzut ekranu, Grafika Zawartość wygenerowana przez AI może być niepoprawna." />
+![Obraz zawierający tekst, Czcionka, zrzut ekranu, Grafika Zawartość wygenerowana przez AI może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image135.png)
 
 - Po wykonaniu powyższych kroków w folderze, w którym użytkownik wcześniej zapisał pliki certyfikatu pobrane z Aplikacji Podatnika KSeF, pojawi się dodatkowy plik w formacie .pem.
 
-<img src="images/Localization-for-Poland_User-Manual/image136.png" alt="Obraz zawierający tekst, zrzut ekranu, linia, Czcionka Zawartość wygenerowana przez AI może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, linia, Czcionka Zawartość wygenerowana przez AI może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image136.png)
 
 - Następnie w Microsoft Business Central należy przejść do strony **Usługi e‑dokumentu**, wybrać usługę utworzoną wcześniej dla KSEF, a następnie wybrać opcję **Konfiguracja integracji usługi**, po czym uruchomić **Kreator konfiguracji**.
 
-<img src="images/Localization-for-Poland_User-Manual/image137.png" />
+![](./images/Localization-for-Poland_User-Manual/image137.png)
 
-<img src="images/Localization-for-Poland_User-Manual/image138.png" />
+![](./images/Localization-for-Poland_User-Manual/image138.png)
 
-<img src="images/Localization-for-Poland_User-Manual/image139.png" />
+![](./images/Localization-for-Poland_User-Manual/image139.png)
 
 - W **Kreatorze konfiguracji środowiska KSeF** należy przejść do kroku „Importuj certyfikat podpisujący ECDSA”. W polu Akcja certyfikatu należy wybrać **Importuj nowy certyfikat**, a następnie kliknąć Dalej.
 
-<img src="images/Localization-for-Poland_User-Manual/image140.png" />
+![](./images/Localization-for-Poland_User-Manual/image140.png)
 
-<img src="images/Localization-for-Poland_User-Manual/image141.png" />
+![](./images/Localization-for-Poland_User-Manual/image141.png)
 
 - W kolejnym kroku należy wybrać **Kliknij tutaj, aby załadować plik certyfikatu** i wskazać plik certyfikatu z rozszerzeniem .crt, a następnie wybrać Dalej.
 
 - W następnym kroku należy użyć opcji **Kliknij tutaj, aby załadować plik klucza prywatnego**, wskazać plik certyfikatu w formacie .pem, a następnie wybrać Dalej.
 
-<img src="images/Localization-for-Poland_User-Manual/image142.png" />
+![](./images/Localization-for-Poland_User-Manual/image142.png)
 
-<img src="images/Localization-for-Poland_User-Manual/image143.png" />
+![](./images/Localization-for-Poland_User-Manual/image143.png)
 
 - Użytkownik zostanie poinformowany, że certyfikat został pomyślnie zaimportowany.
 
@@ -2110,31 +2113,31 @@ Po wygenerowaniu certyfikatu należy go pobrać. Zostaną pobrane dwa pliki - je
 
 - Następnie należy pobrać certyfikaty publiczne, klikając \>\> **Pobierz certyfikaty publiczne**. Po wykonaniu tej czynności użytkownik zostanie poinformowany, że certyfikaty publiczne zostały pomyślnie pobrane.
 
-<img src="images/Localization-for-Poland_User-Manual/image144.png" />
+![](./images/Localization-for-Poland_User-Manual/image144.png)
 
 - W ostatnim kroku użytkownik musi potwierdzić zakończenie konfiguracji. Zostanie wyświetlony komunikat informujący, że środowisko KSeF zostało pomyślnie skonfigurowane.
 
-<img src="images/Localization-for-Poland_User-Manual/image145.png" />
+![](./images/Localization-for-Poland_User-Manual/image145.png)
 
 ### Zarządzanie sesjami połączeń z KSeF i UPO
 
 Użycie przycisku **Zarządzanie sesjami** przenosi użytkownika do widoku menedżera sesji, gdzie można zobaczyć wszystkie sesje łączenia oraz ich statusy. System w czasie wysyłki pliku KSeF nawiązuje sesję, w oparciu o te sesję wysyłka pliki, pobiera UPO i zapisuje ją w tym widoku. Widok ten umożliwia sprawdzenie m.in. środowisko sesji, typ sesji, status sesji i kod statusu sesji, ile plików razem zostało wysłanych w ramach tej sesji, ile zostało wysłanych skutecznie, ile nieskutecznie, czy sesja została zakończona.
 
-<img src="images/Localization-for-Poland_User-Manual/image146.png" alt="Obraz zawierający tekst, zrzut ekranu, Czcionka, linia Zawartość wygenerowana przez AI może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, Czcionka, linia Zawartość wygenerowana przez AI może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image146.png)
 
 Aby uzyskać dostęp do podglądu UPO należy w widoku **Zarządzanie sesjami KSeF** zaznaczyć odpowiednią sesję i wybrać opcję **Wyświetl UPO.**
 
-<img src="images/Localization-for-Poland_User-Manual/image147.png" alt="Obraz zawierający tekst, zrzut ekranu, Czcionka, numer Zawartość wygenerowana przez AI może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, Czcionka, numer Zawartość wygenerowana przez AI może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image147.png)
 
-<img src="images/Localization-for-Poland_User-Manual/image148.png" alt="Obraz zawierający tekst, zrzut ekranu, Czcionka, linia Zawartość wygenerowana przez AI może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, Czcionka, linia Zawartość wygenerowana przez AI może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image148.png)
 
 UPO dla wysłanych dokumentów KSeF można też sprawdzić z poziomu konkretnego dokumentu w widoku **KSeF – Faktura** w sekcji **UPO**. Znajdują się tam informacje o tym, czy UPO zostało przeprocesowane, kiedy zostało wysłane oraz zakodowany numer UPO.
 
 W sekcji **Sesja** użytkownik może sprawdzić numer sesji, w której został wysłany dany dokument oraz datę i godzinę wysyłki.
 
-<img src="images/Localization-for-Poland_User-Manual/image149.png" alt="Obraz zawierający tekst, Czcionka, numer, linia Zawartość wygenerowana przez AI może być niepoprawna." />
+![Obraz zawierający tekst, Czcionka, numer, linia Zawartość wygenerowana przez AI może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image149.png)
 
-<img src="images/Localization-for-Poland_User-Manual/image150.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Zawartość wygenerowana przez AI może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, numer, Czcionka Zawartość wygenerowana przez AI może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image150.png)
 
 W przypadku gdy sekcje **UPO** i **Sesja** nie są widoczne dla użytkownika, należy dodać je przy pomocy opcji **Personalizuj**.
 
@@ -2150,15 +2153,15 @@ W przypadku wystąpienia niestandardowych znaków należy upewnić się, że zos
 
 Szczegółowy opis działania filtra znajduje się w rozdziale dotyczącym konfiguracji JPK.
 
-<img src="images/Localization-for-Poland_User-Manual/image151.png" />
+![](./images/Localization-for-Poland_User-Manual/image151.png)
 
 ## Generowanie i wysyłka dokumentów do KSeF
 
 Proces generowania i wysyłki dokumentów do Krajowego Systemu e-Faktur (KSeF) rozpoczyna się od wystawienia faktury sprzedaży lub faktury korygującej. Dokument można utworzyć z poziomu stron: **Zaksięgowana faktura sprzedaży**, **Zaksięgowane faktury sprzedaży**, **KSeF - Lista faktur,** **Zamówienie sprzedaży**, **Zamówienie zwrotu sprzedaży** lub **Faktura korygująca sprzedaży**. Faktura wystawiana jest w standardowy sposób, poprzez uzupełnienie wszystkich wymaganych pól i zaksięgowanie dokumentu. Samo zaksięgowanie dokumentu nie powoduje automatycznego przesłania do KSeF, chyba że skonfigurowano automatyczną wysyłkę do KSeF każdorazowo po zaksięgowaniu faktury. Jednak w każdym przypadku księgowanie i wysyłka do KSeF są całkowicie odrębnymi procesami w Business Central.
 
-<img src="images/Localization-for-Poland_User-Manual/image152.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, oprogramowanie Zawartość wygenerowana przez AI może być niepoprawna." /><img src="images/Localization-for-Poland_User-Manual/image153.png" />
+![Obraz zawierający tekst, zrzut ekranu, numer, oprogramowanie Zawartość wygenerowana przez AI może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image152.png)![](./images/Localization-for-Poland_User-Manual/image153.png)
 
-<img src="images/Localization-for-Poland_User-Manual/image154.png" />
+![](./images/Localization-for-Poland_User-Manual/image154.png)
 
 ### Dodatkowe pola na zaksięgowanych fakturach sprzedaży
 
@@ -2186,7 +2189,7 @@ Po zaksięgowaniu faktury należy utworzyć dokument KSeF. W tym celu z zaksięg
 
 **Powiązane → KSeF**
 
-<img src="images/Localization-for-Poland_User-Manual/image155.png" alt="Obraz zawierający tekst, zrzut ekranu, Czcionka, numer Zawartość wygenerowana przez AI może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, Czcionka, numer Zawartość wygenerowana przez AI może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image155.png)
 
 - **Otwórz dokument KSeF** – jeśli dokument KSeF został już wcześniej utworzony, zostaje on wyświetlony.
 
@@ -2196,17 +2199,17 @@ Po wybraniu akcji Otwórz/Utwórz dokument KSeF otwiera się strona **KSeF - Fak
 
 Do strony **KSeF – Faktura** można również uzyskać dostęp poprzez stronę **KSeF – Lista faktur**, wybierając dany dokument poprzez kliknięcie na jego numer w kolumnie Nr.
 
-<img src="images/Localization-for-Poland_User-Manual/image156.png" />
+![](./images/Localization-for-Poland_User-Manual/image156.png)
 
 Na stronie **KSeF – Faktura** możliwe jest edytowanie wybranych pól przed wysyłką dokumentu. Zawarte tam dane odpowiadają strukturze pliku XML, który zostanie przekazany do systemu KSeF.
 
 Jeżeli dla zaksięgowanej faktury został wybrany typ wysyłki **Utwórz i edytuj**, dokument KSeF otrzymuje początkowy status **Nowy**. W takiej sytuacji użytkownik ma możliwość zmiany statusu dokumentu na **Gotowy do wysyłki** lub **Anulowany** po wybraniu **Akcje → Status**.
 
-<img src="images/Localization-for-Poland_User-Manual/image157.png" />
+![](./images/Localization-for-Poland_User-Manual/image157.png)
 
 Dodatkowo z poziomu KSeF – Faktura dostępne są operacje związane z plikiem XML, takie jak: utworzenie dokumentu XML, eksport pliku, import pliku zewnętrznego, weryfikacja poprawności struktury oraz podgląd pliku XML.
 
-<img src="images/Localization-for-Poland_User-Manual/image158.png" />
+![](./images/Localization-for-Poland_User-Manual/image158.png)
 
 ### Podgląd dokumentu KSeF i weryfikacja pliku XML przed zaksięgowaniem faktury
 
@@ -2216,11 +2219,11 @@ Aby sprawdzić dokument KSeF przed zaksięgowaniem:
 
 - na stronie **Faktura sprzedaży**, na karcie **Strona główna**, należy rozwinąć menu **Księguj** i wybrać **Podgląd księgowania**,
 
-<img src="images/Localization-for-Poland_User-Manual/image159.png" />
+![](./images/Localization-for-Poland_User-Manual/image159.png)
 
 - otwiera się strona **Podgląd księgowania**. Pod zapisami K/G i zapisami VAT znajduje się część **Powiązane zapisy**, w której jest wiersz **Nagłówek KSeF**. Należy kliknąć liczbę w kolumnie **Liczba zapisów** w tym wierszu,
 
-<img src="images/Localization-for-Poland_User-Manual/image160.png" />
+![](./images/Localization-for-Poland_User-Manual/image160.png)
 
 - otwiera się strona **Faktura KSeF (podgląd)** z danymi dokumentu KSeF, które trafią do pliku XML. W menu **Akcje → XML** dostępne są akcje:
 
@@ -2230,15 +2233,15 @@ Aby sprawdzić dokument KSeF przed zaksięgowaniem:
 
     - **Weryfikuj XML** - sprawdza, czy plik XML jest zgodny ze schematem struktury FA(3).
 
-<img src="images/Localization-for-Poland_User-Manual/image161.png" />
+![](./images/Localization-for-Poland_User-Manual/image161.png)
 
 Akcja **Podgląd** otwiera okno **Podgląd dokumentu KSeF** z wizualizacją faktury przygotowaną na podstawie danych z pliku XML. Jest to wizualizacja pomocnicza - dokumentem o mocy prawnej pozostaje plik XML. Wizualizację można zapisać jako plik PDF przyciskiem **Pobierz PDF** na dole okna.
 
-<img src="images/Localization-for-Poland_User-Manual/image162.png" />
+![](./images/Localization-for-Poland_User-Manual/image162.png)
 
 Weryfikacja nie uruchamia się automatycznie przy podglądzie księgowania - należy ją wybrać ręcznie akcją **Weryfikuj XML**. Jeżeli plik jest poprawny, system wyświetla komunikat „Wynik walidacji - OK”.
 
-<img src="images/Localization-for-Poland_User-Manual/image163.png" />
+![](./images/Localization-for-Poland_User-Manual/image163.png)
 
 Jeżeli plik zawiera błędy, system wyświetla komunikat **Błąd walidacji XML** z opisem elementu, którego dotyczy błąd. W takim przypadku należy zamknąć podgląd, poprawić dane na fakturze sprzedaży lub w miejscu, z którego są pobierane (np. **Dane firmy**, kartoteka nabywcy, **Ustawienia KSEF**) i ponownie uruchomić **Podgląd księgowania**.
 
@@ -2250,9 +2253,9 @@ Weryfikacja przed zaksięgowaniem nie zastępuje weryfikacji w KSeF. Po wysłani
 
 - Jeżeli w **Ustawieniach KSeF** zaznaczona jest **Dozwolona edycja sposobu przetw. dok.**, wówczas z poziomu faktury sprzedaży lub zaksięgowanej faktury sprzedaży (ale jeszcze nie wysłanej do KSeF) w polu **Przetwarzanie dokumentu KSeF** dostępna jest opcja **Pomiń w KSeF**. Pozwala ona pominąć dany dokument w procesie wysyłki do KSeF.
 
-<img src="images/Localization-for-Poland_User-Manual/image164.png" alt="Obraz zawierający tekst, zrzut ekranu, Czcionka, numer Zawartość wygenerowana przez AI może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, Czcionka, numer Zawartość wygenerowana przez AI może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image164.png)
 
-<img src="images/Localization-for-Poland_User-Manual/image165.png" alt="Obraz zawierający tekst, numer, oprogramowanie, Czcionka Zawartość wygenerowana przez AI może być niepoprawna." />
+![Obraz zawierający tekst, numer, oprogramowanie, Czcionka Zawartość wygenerowana przez AI może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image165.png)
 
 Możliwe jest także zdefiniowanie sposobu przetwarzania faktur na kartotece Nabywcy. Dla wybranego kontrahenta można określić, że jego dokumenty mają być pomijane w KSeF – wówczas opcja Pomiń w KSeF przenosi się automatycznie na wszystkie wystawiane dla niego faktury.
 
@@ -2274,7 +2277,7 @@ Sekcja **Podmiot2K**:
 
 - zapewnia zgodność dokumentu z wymaganiami struktury KSeF FA(3).
 
-<img src="images/Localization-for-Poland_User-Manual/image166.png" />
+![](./images/Localization-for-Poland_User-Manual/image166.png)
 
 #### ***Wykonanie korekty***
 
@@ -2324,21 +2327,21 @@ Widok listy umożliwia szybkie sprawdzenie statusów dokumentów i zawiera m.in.
 
 - **Nr nabywcy / Nazwa Nabywcy / Adres nabywcy / Kod kraju/regionu nabywcy** – dane kontrahenta.
 
-<img src="images/Localization-for-Poland_User-Manual/image167.png" />
+![](./images/Localization-for-Poland_User-Manual/image167.png)
 
 Dzięki temu widokowi można w jednym miejscu monitorować wszystkie faktury zgłoszone do KSeF, kontrolować ich statusy oraz identyfikować dokumenty wymagające wysyłki.
 
 W przypadku, gdy dokument w widoku **KSeF – Lista faktur** ma status *Błąd* *walidacji* oznacza to, że dokument nie przeszedł prawidłowo walidacji i wygenerowany został błąd. Opis tego błędu można sprawdzić po kliknięciu na numerze dokumentu w oknie **KSeF – Faktura** w sekcji **Szczegóły błędu.**
 
-<img src="images/Localization-for-Poland_User-Manual/image168.png" alt="Obraz zawierający tekst, zrzut ekranu, Czcionka, numer Zawartość wygenerowana przez AI może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, Czcionka, numer Zawartość wygenerowana przez AI może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image168.png)
 
-<img src="images/Localization-for-Poland_User-Manual/image169.png" alt="Obraz zawierający tekst, zrzut ekranu, Czcionka, numer Zawartość wygenerowana przez AI może być niepoprawna." />
+![Obraz zawierający tekst, zrzut ekranu, Czcionka, numer Zawartość wygenerowana przez AI może być niepoprawna.](./images/Localization-for-Poland_User-Manual/image169.png)
 
 ### KSeF – Lista faktur – QR Code II
 
 Na stronie listy faktur KSeF dodano dodatkową akcję „Generuj Kody QR II dla daty roboczej”. Akcja ta umożliwia jednoczesne wygenerowanie kodów QR II dla wszystkich dokumentów KSeF jednym kliknięciem, na podstawie daty roboczej.
 
-<img src="images/Localization-for-Poland_User-Manual/image170.png" />
+![](./images/Localization-for-Poland_User-Manual/image170.png)
 
 W przypadku gdy faktura nie posiada identyfikatora KSeF (tryb offline), należy ją wydrukować ręcznie, ponieważ w przeciwnym razie dokument zostałby wysłany bez kodu QR II.
 
@@ -2352,7 +2355,7 @@ Przed pierwszą wysyłką warto sprawdzić ustawienie pola **Przechowuj paczkę 
 
 Gdy pole jest włączone, archiwum ZIP wysłane w sesji wsadowej jest zapisywane w bazie danych. Archiwum zawiera plik XML każdej faktury z paczki i można je później pobrać ze strony **Paczki wsadowe KSeF**. Dane o samej paczce i jej częściach są zapisywane niezależnie od tego ustawienia.
 
-<img src="images/Localization-for-Poland_User-Manual/image171.png" />
+![](./images/Localization-for-Poland_User-Manual/image171.png)
 
 Aby wysłać dokumenty wsadowo:
 
@@ -2360,15 +2363,15 @@ Aby wysłać dokumenty wsadowo:
 
 - wybrać akcję **Wyślij wsadowo**,
 
-<img src="images/Localization-for-Poland_User-Manual/image172.png" />
+![](./images/Localization-for-Poland_User-Manual/image172.png)
 
 - poczekać na zakończenie przetwarzania - w tym czasie otwarte jest okno **Przetwarzanie danych faktury**, którego nie należy zamykać,
 
-<img src="images/Localization-for-Poland_User-Manual/image173.png" />
+![](./images/Localization-for-Poland_User-Manual/image173.png)
 
 - po zakończeniu system wyświetla komunikat z wynikiem wysyłki. Jeżeli wszystkie dokumenty zostały przyjęte, pojawia się komunikat „Wszystkie dokumenty wysłano wsadowo i pomyślnie pobrano UPO.”
 
-<img src="images/Localization-for-Poland_User-Manual/image174.png" />
+![](./images/Localization-for-Poland_User-Manual/image174.png)
 
 Dokumenty przyjęte przez KSeF otrzymują **Id KSeF** tak samo jak przy wysyłce pojedynczej. Przy wysyłce wsadowej nie jest natomiast uzupełniane pole **Numer referencyjny KSeF** - jego brak na dokumencie wysłanym wsadowo jest prawidłowy.
 
@@ -2380,15 +2383,15 @@ Sesje wsadowe są widoczne na stronie **Zarządzanie sesjami KSeF** z wartości�
 
 **→ Ustawienia połączenia KSeF → Zarządzanie sesjami**
 
-<img src="images/Localization-for-Poland_User-Manual/image175.png" />
+![](./images/Localization-for-Poland_User-Manual/image175.png)
 
 Strona **Paczki wsadowe KSeF** pokazuje m.in. numer referencyjny sesji, środowisko, datę utworzenia paczki i zakończenia przesyłania, liczbę faktur oraz liczbę części paczki i przesłanych części. Szczegóły poszczególnych części są dostępne po wybraniu **Nawiguj** → **Części paczki**.
 
-<img src="images/Localization-for-Poland_User-Manual/image176.png" />
+![](./images/Localization-for-Poland_User-Manual/image176.png)
 
 Akcja **Pobierz paczkę wsadową** na karcie **Strona główna** pozwala pobrać archiwum ZIP z plikami XML faktur wysłanych w paczce. Archiwum jest dostępne, jeżeli w momencie wysyłki było włączone pole **Przechowuj paczkę wsadową**.
 
-<img src="images/Localization-for-Poland_User-Manual/image177.png" />
+![](./images/Localization-for-Poland_User-Manual/image177.png)
 
 ## Automatyczna wysyłka dokumentów do KSeF
 
@@ -2580,7 +2583,7 @@ W module odbierania i przetwarzania dokumentów z KSeF, system umożliwia pobier
 
 Aby móc pobierać faktury zakupu z KSEF, konieczne jest wcześniejsze skonfigurowanie ustawień połączenia na stronie **Ustawienia połączenia KSEF**. Należy tam wkleić wygenerowany token autoryzacyjny. W sekcji **Odbieranie** należy wskazać, dla którego podmiotu będą pobierane faktury – dla faktur zakupu należy wybrać **Podmiot 2**.
 
-<img src="images/Localization-for-Poland_User-Manual/image178.png" /> 
+![](./images/Localization-for-Poland_User-Manual/image178.png) 
 
 W polu **Dni początkowej synchronizacji** jest opcja określenia liczby dni, od których ma rozpocząć się synchronizacja w przypadku pierwszego pobrania dokumentów. Umożliwia to określenie, ile dni wstecz system sprawdzi i pobierze faktury z KSEF.
 
@@ -2588,17 +2591,17 @@ Pole **Rozmiar strony zapytania** określa, ile dokumentów zostanie pobranych i
 
 ### Wysłanie zapytania do MF
 
-<img src="images/Localization-for-Poland_User-Manual/image179.png" />
+![](./images/Localization-for-Poland_User-Manual/image179.png)
 
 Aby wysłać zapytanie o pobranie faktur z KSeF, należy przejść do strony **Usługa e-dokumentu** i wybrać przycisk **Odbierz**.
 
-<img src="images/Localization-for-Poland_User-Manual/image180.png" />
+![](./images/Localization-for-Poland_User-Manual/image180.png)
 
 Alternatywnie, można skorzystać z poziomu menu **E-dokumenty** i wybrać opcję **Pobierz dokumenty KSeF**. W obu przypadkach system rozpocznie proces komunikacji z KSeF i pobierze dostępne dokumenty zgodnie z ustawieniami połączenia oraz zakresem synchronizacji określonym w konfiguracji.
 
 Pobrane dokumenty będą widoczne na stronie **Dokumenty przychodzące**.
 
-<img src="images/Localization-for-Poland_User-Manual/image181.png" />
+![](./images/Localization-for-Poland_User-Manual/image181.png)
 
 ### Import paczkowy faktur zakupu z KSeF
 
@@ -2612,19 +2615,19 @@ Ustawienia importu paczkowego znajdują się w sekcji **Odbieranie**.
 
 Pole **Tryb importu pakietów** określa, czy po pobraniu paczki system od razu przetwarza ją na e-dokumenty (wartość **Pobierz i przetwórz**), czy kończy import na etapie pobrania danych, tak aby dalsze przetwarzanie mogło zostać wykonane przez zewnętrzny proces uruchamiany w kolejce (wartość **Tylko pobierz**). Pole **Data i godzina końcowa importu pakietów** uzupełnia system. Pokazuje ono datę i godzinę, do której zaimportowano faktury ostatnim importem paczkowym.
 
-<img src="images/Localization-for-Poland_User-Manual/image182.png" />
+![](./images/Localization-for-Poland_User-Manual/image182.png)
 
 Import paczkowy uruchamia się akcją **Odbierz dokumenty KSeF w pakietach**, dostępną na stronie **E-dokumenty** (karta **Strona główna**), na karcie e-dokumentu (w menu akcji **Pobierz dokumenty KSeF**) oraz na stronie **Usługa e-dokumentu**.
 
-<img src="images/Localization-for-Poland_User-Manual/image183.png" />
+![](./images/Localization-for-Poland_User-Manual/image183.png)
 
 Po uruchomieniu akcji w oknie **Importuj pakiet KSeF** należy podać zakres dat w polach **Początkowa data i godzina** i **Końcowa data i godzina**. Jeżeli pole **Końcowa data i godzina** pozostanie puste, system zaimportuje wszystkie faktury dostępne w KSeF od daty i godziny początkowej do momentu wysłania takiego żądania importu.
 
-<img src="images/Localization-for-Poland_User-Manual/image184.png" />
+![](./images/Localization-for-Poland_User-Manual/image184.png)
 
 Po zakończeniu importu system wyświetla podsumowanie: liczbę przetworzonych paczek, liczbę faktur w paczkach, liczbę nowych e-dokumentów, liczbę faktur zaimportowanych wcześniej oraz liczbę faktur pominiętych z powodu braku pliku XML. Faktury, które zostały już wcześniej zaimportowane jako e-dokumenty, nie są tworzone ponownie.
 
-<img src="images/Localization-for-Poland_User-Manual/image185.png" />
+![](./images/Localization-for-Poland_User-Manual/image185.png)
 
 Każdy import jest rejestrowany na stronie **Importy paczek faktur KSeF** wraz z numerem referencyjnym eksportu, statusem, datami rozpoczęcia i zakończenia oraz zakresem dat, którego dotyczył. Z tej strony można również uruchomić nowy import akcją **Importuj paczkę**, a na karcie **Nawiguj** przejść do powiązanych **E-dokumentów** oraz **Części paczki**.
 
@@ -2638,23 +2641,23 @@ Po otwarciu wybranego dokumentu z poziomu strony **Dokumenty przychodzące**, u�
 
 W tym miejscu prezentowane są kluczowe **dane nagłówkowe** pochodzące z faktury, takie jak: numer dokumentu, numer dokumentu KSeF, data wystawienia, termin płatności, kwota netto, kwota brutto, kod waluty, numer i nazwa dostawcy oraz **wiersze faktury**.
 
-<img src="images/Localization-for-Poland_User-Manual/image186.png" />
+![](./images/Localization-for-Poland_User-Manual/image186.png)
 
 Aby przetworzyć całą fakturę – nagłówek i wiersze, konieczne jest stworzenie mapowań opisu pozycji do odpowiednich kont księgowych poprzez funkcję **Mapuj tekst na konto**.
 
-<img src="images/Localization-for-Poland_User-Manual/image187.png" />
+![](./images/Localization-for-Poland_User-Manual/image187.png)
 
 Jeżeli któraś z pozycji na fakturze nie zostanie prawidłowo zmapowana, podczas przetwarzania dokumentu pojawi się błąd widoczny w sekcji **Komunikaty o błędzie**.
 
-<img src="images/Localization-for-Poland_User-Manual/image188.png" />
+![](./images/Localization-for-Poland_User-Manual/image188.png)
 
 Następnie należy wybrać opcję **Przetwórz dokument** **ponownie**. Jeśli w trakcie ponownego przetwarzania nie zostaną wykryte żadne błędy, system utworzy fakturę zakupu na podstawie przetworzonego e-dokumentu.
 
-<img src="images/Localization-for-Poland_User-Manual/image189.png" />
+![](./images/Localization-for-Poland_User-Manual/image189.png)
 
 Po prawidłowym przetworzeniu dokumentu jego status zostanie automatycznie zmieniony na „**przetworzony**”. W widoku dokumentu pojawi się również **odnośnik do utworzonej faktury zakupu** z uzupełnionymi danymi nagłówkowymi oraz wierszami.
 
-<img src="images/Localization-for-Poland_User-Manual/image190.png" />
+![](./images/Localization-for-Poland_User-Manual/image190.png)
 
 ### Korekty z wierszami „przed/po” – zachowanie przy imporcie z KSeF
 
@@ -2682,15 +2685,15 @@ W celu uniknięcia niepoprawnych kalkulacji kwot, zaburzenia wartości dokumentu
 
 Aby utworzyć tylko nagłówek faktury zakupu bez wierszy, należy na e-dokumencie wybrać opcję **Utwórz nagłówek dokumentu zakupu**. Po jej kliknięciu pojawi się możliwość wyboru typu dokumentu – **faktura zakupu**, **zamówienie zakupu** lub **korekta faktury zakupu**. Po zatwierdzeniu wyboru utworzony zostanie dokument z uzupełnionymi danymi nagłówkowymi.
 
-<img src="images/Localization-for-Poland_User-Manual/image191.png" />
+![](./images/Localization-for-Poland_User-Manual/image191.png)
 
-<img src="images/Localization-for-Poland_User-Manual/image192.png" />  
+![](./images/Localization-for-Poland_User-Manual/image192.png)  
 
 ### Automatyczne tworzenie nagłówków dokumentów zakupu
 
 W przypadku dużych wolumenów dokumentów przychodzących, ręczne tworzenie nagłówka dla każdego dokumentu staje się nieefektywne. W celu automatyzacji tego procesu na stronie **Ustawienia KSeF** należy określić sposób przetwarzania importowanych dokumentów:
 
-<img src="images/Localization-for-Poland_User-Manual/image193.png" />
+![](./images/Localization-for-Poland_User-Manual/image193.png)
 
 Dostępne są następujące opcje w polu Przetwarzanie:
 
@@ -2702,7 +2705,7 @@ Dostępne są następujące opcje w polu Przetwarzanie:
 
 Jeżeli automatyczne tworzenie dokumentów zakupu ma odbywać się wyłącznie dla wybranych dostawców, należy wybrać opcję **Według ustawień dostawcy**, a następnie na kartotece danego dostawcy ustawić wartość **Automatycznie** w polu **Utwórz nagłówki KSeF**:
 
-<img src="images/Localization-for-Poland_User-Manual/image194.png" />
+![](./images/Localization-for-Poland_User-Manual/image194.png)
 
 W celu automatycznego utworzenia nagłówków zakupu dla dokumentów, które zostały już zaimportowane, należy na stronie **E-dokumenty** wybrać akcję **Utwórz dokument zakupu.**
 
@@ -2712,19 +2715,19 @@ Nagłówki dokumentów zakupu są tworzone zgodnie z powyższymi ustawieniami, j
 
 Na e-dokumencie dostępna jest opcja **Podgląd**, która umożliwia wizualizację faktury KSeF na podstawie danych z faktury ustrukturyzowanej XML. Dodatkowo użytkownik ma możliwość wyświetlenia pliku XML.
 
-<img src="images/Localization-for-Poland_User-Manual/image195.png" /> 
+![](./images/Localization-for-Poland_User-Manual/image195.png) 
 
 ### Podgląd dokumentu KSeF na fakturze zakupu
 
 Podgląd PDF dokumentu KSeF jest również dostępny z poziomu strony faktury zakupu. Aby go otworzyć, przejdź do sekcji „Przygotuj” i wybierz opcję „Podgląd dokumentu KSeF”.
 
-<img src="images/Localization-for-Poland_User-Manual/image196.png" />
+![](./images/Localization-for-Poland_User-Manual/image196.png)
 
 ### Podgląd dokumentu KSeF na zaksięgowanej fakturze zakupu
 
 Na stronie zaksięgowanej faktury zakupu przejdź do sekcji „Faktura” i wybierz opcję „Podgląd dokumentu KSeF”.
 
-<img src="images/Localization-for-Poland_User-Manual/image197.png" />
+![](./images/Localization-for-Poland_User-Manual/image197.png)
 
 ### Monitorowanie importu dokumentów KSeF
 
@@ -2736,13 +2739,13 @@ W celu zwiększenia niezawodności procesu synchronizacji dokumentów z KSeF ora
 
 Aby włączyć funkcję logowania pobierania z KSeF, należy przejść do strony Ustawienia KSeF i w polu: "Log importu E-Dokumentów" ustawić wartość na Prawda. Po włączeniu tej opcji system rejestruje szczegółowe informacje dotyczące procesu pobierania dokumentów z KSeF.
 
-<img src="images/Localization-for-Poland_User-Manual/image198.png" />
+![](./images/Localization-for-Poland_User-Manual/image198.png)
 
 #### ***Logi KSeF***
 
 Na stronie Logi KSeF można śledzić i analizować przebieg synchronizacji dokumentów.
 
-<img src="images/Localization-for-Poland_User-Manual/image199.png" />
+![](./images/Localization-for-Poland_User-Manual/image199.png)
 
 Dla każdej operacji rejestrowane są między innymi:
 
@@ -2828,7 +2831,7 @@ Pole Partner 3 - identyfikator wewnętrzny na karcie klienta służy do przechow
 
 Wartość z tego pola jest przenoszona do struktury NSEI, do sekcji \<Podmiot3\>.
 
-<img src="images/Localization-for-Poland_User-Manual/image200.png" />
+![](./images/Localization-for-Poland_User-Manual/image200.png)
 
 ### Nieprawidłowe aktywne sesje
 
@@ -2864,7 +2867,7 @@ Raporty działają na podobnych zasadach – stanowią zestawienie obrotów i sa
 
 **→ Zestawienie obrotów i sald Nabywców**
 
-<img src="images/Localization-for-Poland_User-Manual/image201.png" />
+![](./images/Localization-for-Poland_User-Manual/image201.png)
 
 Filtr „**Grupa księgowa nabywcy**” w zakładce „Filtr: **Nabywca**” odnosi się do grup księgowych nabywców przypisanych na ich kartotekach.
 
@@ -2874,11 +2877,11 @@ Oznacza to, że jeżeli zostanie użyty pierwszy filtr, a nabywca ma przypisaną
 
 Natomiast jeśli zostanie użyty drugi filtr, wówczas w raporcie zostaną wyświetlone **wyłącznie zapisy przypisane do grupy KRAJ** (czyli nie wszystkie zapisy danego nabywcy).
 
-<img src="images/Localization-for-Poland_User-Manual/image202.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, Równolegle Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, numer, Równolegle Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image202.png)
 
 **→ Zestawienie obrotów i sald dostawców gg**
 
-<img src="images/Localization-for-Poland_User-Manual/image203.png" />
+![](./images/Localization-for-Poland_User-Manual/image203.png)
 
 Filtr **„Grupa księgowa dostawcy”** w zakładce **„Filtr: Dostawca”** odnosi się do grup księgowych dostawców przypisanych na ich kartotekach.
 
@@ -2888,7 +2891,7 @@ Oznacza to, że jeżeli zostanie użyty pierwszy filtr, a dostawca ma przypisan�
 
 Natomiast jeśli zostanie użyty drugi filtr, wówczas w raporcie zostaną wyświetlone **wyłącznie zapisy przypisane do grupy KRAJ** (czyli nie wszystkie zapisy danego dostawcy).
 
-<img src="images/Localization-for-Poland_User-Manual/image204.png" alt="Obraz zawierający tekst, numer, Równolegle, zrzut ekranu Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, numer, Równolegle, zrzut ekranu Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image204.png)
 
 ### Import kursów walut z NBP
 
@@ -2902,31 +2905,31 @@ W oknie pojawiają się wszystkie wprowadzone do systemu waluty.
 
 - Aby zobaczyć szczegóły dotyczące danej waluty, należy zaznaczyć wybraną (kliknąć w wiersz danej waluty) i na wstążce wybrać opcję ***Widok***. Aby edytować – opcję ***Edytuj***, lub też w kartotece waluty kliknąć w ikonę ołówka, który wprowadza opcję edycji.
 
-<img src="images/Localization-for-Poland_User-Manual/image205.png" alt="Obraz zawierający tekst, linia, Czcionka, numer Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, linia, Czcionka, numer Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image205.png)
 
 - W kartotekach walut można znaleźć ich opis, kody, numery kont zysków i strat zrealizowanych i niezrealizowanych, dokładność zaokrągleń i wiele innych informacji.
 
-<img src="images/Localization-for-Poland_User-Manual/image206.png" alt="Obraz zawierający tekst, linia, numer, zrzut ekranu Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, linia, numer, zrzut ekranu Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image206.png)
 
 - Aby zobaczyć historię kursów wymiany dla danej waluty, należy zaznaczyć linię wybranej waluty (ustawić się na niej kursorem) i na wstążce w opcji ***Strona główna*** wybrać ***Kursy wymiany***. Następnie, sortując je malejąco, otrzymamy listę kursów dla wybranej waluty od bieżącego dnia do najstarszych.
 
-<img src="images/Localization-for-Poland_User-Manual/image207.png" alt="Obraz zawierający tekst, linia, Czcionka, numer Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, linia, Czcionka, numer Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image207.png)
 
-<img src="images/Localization-for-Poland_User-Manual/image208.png" alt="Obraz zawierający tekst, numer, Równolegle, zrzut ekranu Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, numer, Równolegle, zrzut ekranu Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image208.png)
 
 - Jeżeli w systemie nie mamy aktualnej listy kursów wymiany walut, możemy ją zaktualizować, wybierając na wstążce opcję Serwis kursów wymiany walut lub ‘…’ i uruchamiając funkcję ***Zaktualizuj kurs wymiany (NBP)***.
 
-<img src="images/Localization-for-Poland_User-Manual/image209.png" alt="Obraz zawierający tekst, linia, Czcionka, numer Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, linia, Czcionka, numer Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image209.png)
 
 - W kolejnym kroku należy wybrać z jakiego przedziału czasu system ma pobrać kursy walut ze strony Narodowego Banku Polskiego – czy ma to być dla bieżącego dnia, ostatniego tygodnia, miesiąca, roku, czy też od danej daty do dnia bieżącego.
 
-<img src="images/Localization-for-Poland_User-Manual/image210.png" alt="Obraz zawierający tekst, zrzut ekranu, Czcionka, numer Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, Czcionka, numer Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image210.png)
 
 - Po zakończonej operacji system poinformuje nas w komunikacie, że import kursów został zakończony.
 
 Możliwe jest też skonfigurowanie kolejki zleceń, która będzie automatycznie aktualizowała kursy walut z dziś na podstawie danych NBP. W tym celu można wykorzystać dedykowany codeunit 72271786 - EXW EX Imp. Curr. Exch. Rates.
 
-<img src="images/Localization-for-Poland_User-Manual/image211.png" alt="Obraz zawierający tekst, zrzut ekranu, Czcionka, linia Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, Czcionka, linia Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image211.png)
 
 ### Roczny plan amortyzacji
 
@@ -2940,9 +2943,9 @@ W celu uruchomienia raportu należy wyszukać ***Roczny plan amortyzacji***.
 
 W ustawieniach przed wygenerowaniem raportu należy podać rok, którego raport ma dotyczyć. Dodatkowo, w zakładce ***Filtr: Środek trwały*** możemy użyć odpowiednich filtrów do personalizacji raportu. M. in. możemy wygenerować plan amortyzacji dla jednego lub kilku Środków trwałych – filtrując po ich numerze i oddzielając poszczególne numery pionową kreską.
 
-<img src="images/Localization-for-Poland_User-Manual/image212.png" alt="A screenshot of a computer Description automatically generated" />
+![A screenshot of a computer Description automatically generated](./images/Localization-for-Poland_User-Manual/image212.png)
 
-<img src="images/Localization-for-Poland_User-Manual/image213.png" alt="Obraz zawierający tekst, zrzut ekranu, linia, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, linia, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image213.png)
 
 ## VAT – obsługa i sprawozdawczość
 
@@ -2954,7 +2957,7 @@ Weryfikacji statusu VAT dokonuje się dla danego dostawcy lub nabywcy z poziomu 
 
 Aktualny status, jaki posiada dostawca w księgach jednostki, można sprawdzić w zakładce Fakturowanie, gdzie zostały dodane dwa pola: ***Status VAT*** oraz ***Data statusu VAT***. Wskazują one jaki jest status VAT danego dostawcy na dzień weryfikacji.
 
-<img src="images/Localization-for-Poland_User-Manual/image214.png" alt="A screenshot of a computer Description automatically generated" />
+![A screenshot of a computer Description automatically generated](./images/Localization-for-Poland_User-Manual/image214.png)
 
 Aby sprawdzić lub zaktualizować status VAT należy wybrać ze wstążki ***Strona główna*** zakładkę ***Zweryfikuj status VAT***.
 
@@ -2964,7 +2967,7 @@ Funkcjonalność weryfikacji statusu VAT dostępna jest również z poziomu fakt
 
 Możliwe jest skonfigurowanie kolejki zleceń opartej na codeunit ***EXW EX VAT Status Verify*** ***Vend.*** która na podstawie ustawień automatycznie będzie weryfikowała kartoteki dostawców:
 
-<img src="images/Localization-for-Poland_User-Manual/image215.png" alt="Obraz zawierający tekst, numer, linia, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, numer, linia, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image215.png)
 
 Analogicznie można weryfikować konta bankowe nabywców. Nie ma tam jednak możliwości automatyzacji tego procesu poprzez kolejki.
 
@@ -2978,17 +2981,17 @@ W celu przeprowadzenia weryfikacji należy przejść na kartotekę dostawcy, nas
 
 W celu uruchomienia należy wybrać funkcję ***Weryfikuj konto bankowe***.
 
-<img src="images/Localization-for-Poland_User-Manual/image216.png" alt="Obraz zawierający tekst, Czcionka, numer, oprogramowanie Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, Czcionka, numer, oprogramowanie Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image216.png)
 
 W polu ***Ostatnia data weryfikacji*** podpowie się aktualna data, a w polu ***Ostatni stan*** pojawi się stan weryfikacji. Podstawowym statusem jest Niezweryfikowane, natomiast po przeprowadzonej weryfikacji może się zmienić na Zgłoszone, Niezgłoszone lub Nie dotyczy w zależności od wyniku weryfikacji.
 
 Użytkownik może sprawdzić historię weryfikacji konta bankowego otwierając ***Rejestr weryfikacji rachunku bankowego***. Wyświetli się lista przeprowadzonych akcji wraz z ich datą i stanem.
 
-<img src="images/Localization-for-Poland_User-Manual/image217.png" alt="Obraz zawierający tekst, zrzut ekranu, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image217.png)
 
 Podobnie do rozwiązania weryfikacji statusu VAT dostawcy i tutaj istnieje możliwość ustawienia kolejki zleceń, której zadaniem będzie automatyczna weryfikacja statusu konta bankowego dostawców. Kiedy i w jakich odstępach czasu będzie się to odbywało zależy od ustawień na kartotece. Codeunit za to odpowiedzialny to EXW EX VTR Verify Vend. Bank.
 
-<img src="images/Localization-for-Poland_User-Manual/image218.png" alt="Obraz zawierający tekst, Czcionka, linia, numer Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, Czcionka, linia, numer Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image218.png)
 
 Analogicznie można weryfikować konta bankowe nabywców. Nie ma tam jednak możliwości automatyzacji tego procesu.
 
@@ -3010,13 +3013,13 @@ Pierwszym krokiem jest przejście na ***Ustawienia zakupu i zobowiązań*** i pr
 
 **→ Ustawienia zakupu i zobowiązań→ Numeracja → Seria num. deklaracji VAT UE**
 
-<img src="images/Localization-for-Poland_User-Manual/image219.png" alt="Obraz zawierający tekst, zrzut ekranu, linia, numer Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, linia, numer Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image219.png)
 
 W kolejnym kroku należy przejść do ***Ustawień księgowych VAT***, gdzie użytkownik powinien wskazać, dla których kombinacji ***Gosp. grup księgowych VAT*** i ***Tow. grup księgowych VAT*** zapisy mają wskakiwać do tabeli sprzedaży (***Sprzedaż EU***), zakupu (***Zakup EU***) lub usług (***Usługi EU***) w deklaracji VAT-EU.
 
 **→ Ustawienia księgowe VAT**
 
-<img src="images/Localization-for-Poland_User-Manual/image220.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, diagram Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, numer, diagram Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image220.png)
 
 #### ***Uwzględnianie transakcji w deklaracji VAT-UE***
 
@@ -3032,7 +3035,7 @@ Aby wygenerować deklarację VAT EU należy za pomocą wyszukiwarki przejść do
 
 **→ Deklaracja VAT EU**
 
-<img src="images/Localization-for-Poland_User-Manual/image221.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, linia Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, numer, linia Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image221.png)
 
 Na deklaracji należy wybrać w jaki sposób ma zostać wygenerowana deklaracja:
 
@@ -3046,15 +3049,15 @@ Na deklaracji należy wybrać w jaki sposób ma zostać wygenerowana deklaracja:
 
 - **Rok** - określa rok danych branych do deklaracji
 
-<img src="images/Localization-for-Poland_User-Manual/image221.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, linia Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, numer, linia Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image221.png)
 
 Po wstępnej konfiguracji deklaracji należy wybrać ***Akcje -\> Sugeruj wiersze deklaracji.***
 
-<img src="images/Localization-for-Poland_User-Manual/image222.png" alt="Obraz zawierający tekst, zrzut ekranu, linia, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, linia, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image222.png)
 
 System pobierze dane z zapisów VAT dla wskazanego okresu oraz przypisze je do odpowiednich pozycji deklaracji. Dane prezentowane są w podziale na kraje, co umożliwia ich weryfikację przed wysyłką.
 
-<img src="images/Localization-for-Poland_User-Manual/image223.png" alt="A screenshot of a computer Description automatically generated" />
+![A screenshot of a computer Description automatically generated](./images/Localization-for-Poland_User-Manual/image223.png)
 
 Po sprawdzeniu poprawności danych należy zwolnić dokument za pomocą ***Zwolnij*** z zakładki Akcje i wygenerować plik XML przy użyciu funkcji ***Wygeneruj*** ***plik XML***.
 
@@ -3076,7 +3079,7 @@ Na stronie Nagłówek deklaracji VAT UE po wybraniu w polu Typ deklaracji warto�
 
 Wygenerowany plik XML jest zgodny z wymaganiami dla korekt deklaracji VAT-UE i może zostać wykorzystany do elektronicznego złożenia korekty.
 
-<img src="images/Localization-for-Poland_User-Manual/image224.png" />
+![](./images/Localization-for-Poland_User-Manual/image224.png)
 
 #### ***Dodatkowe pola w wierszach deklaracji***
 
@@ -3086,7 +3089,7 @@ W celu prawidłowego prezentowania wartości korygowanych dostępne są dwie dod
 
 **Handel 3-stronny UE Przed -** wskazuje, czy dana pozycja była oznaczona jako transakcja w ramach handlu trójstronnego UE przed dokonaniem korekty.
 
-<img src="images/Localization-for-Poland_User-Manual/image225.png" />
+![](./images/Localization-for-Poland_User-Manual/image225.png)
 
 Te pola umożiwiają użytkownikowi sprawdzenie korekty deklaracji VAT-UE i porównanie wartości pierwotnych z wartościami aktualnymi prezentowanymi w kolumnach Kwota (PLN) oraz Handel 3-stronny UE.
 
@@ -3100,11 +3103,11 @@ Jest to funkcjonalność, która ułatwia zakładanie nowych oraz aktualizacje i
 
 Po utworzeniu nowego nabywcy lub dostawcy, albo w celu aktualizacji istniejącego, należy uzupełnić numer NIP w zakładce **Fakturowanie** na kartotece danego kontrahenta, a następnie przejść do funkcji w zakładce **Strona** **główna** na wstążce na górze, gdzie wybieramy akcję **Pobierz dane z bazy REGON**.
 
-<img src="images/Localization-for-Poland_User-Manual/image226.png" alt="Obraz zawierający tekst, zrzut ekranu, numer, Równolegle Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, numer, Równolegle Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image226.png)
 
 Na ekranie pojawia się nowe okno z danymi adresowymi rozpoznanego dostawcy lub nabywcy. Po akceptacji przyciskiem ***OK*** system zapyta, czy zaktualizować dane nabywcy/dostawcy. Po ponownym zatwierdzeniu system zaktualizuje kartotekę kontrahenta danymi pobranymi z serwisu REGON.
 
-<img src="images/Localization-for-Poland_User-Manual/image227.png" alt="Obraz zawierający tekst, zrzut ekranu, Czcionka Opis wygenerowany automatycznie" />
+![Obraz zawierający tekst, zrzut ekranu, Czcionka Opis wygenerowany automatycznie](./images/Localization-for-Poland_User-Manual/image227.png)
 
 #### ***Kontrahenci incydentalni***
 
@@ -3138,10 +3141,10 @@ W celu odpowiedniej konfiguracji systemu należy w pierwszej kolejności wykona�
 
 **→ Konfiguracja raportów VAT**
 
-<img src="images/Localization-for-Poland_User-Manual/image228.png" alt="A screenshot of a computer AI-generated content may be incorrect." />
+![A screenshot of a computer AI-generated content may be incorrect.](./images/Localization-for-Poland_User-Manual/image228.png)
 
 Po przygotowaniu raportu za wybrany okres, należy wybrać na nim **Utwórz plik**, a następnie wskazać dane potrzebne do poprawnego wygenerowania pliku, tj. typ deklaracji, kod urzędu skarbowego oraz dane kontaktowe osoby generującej dokument.
 
-<img src="images/Localization-for-Poland_User-Manual/image229.png" alt="A screenshot of a computer AI-generated content may be incorrect." />
+![A screenshot of a computer AI-generated content may be incorrect.](./images/Localization-for-Poland_User-Manual/image229.png)
 
 Po wybraniu OK, plik zostanie pobrany na urządzenie użytkownika.
